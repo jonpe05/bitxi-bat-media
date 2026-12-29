@@ -1,3 +1,5 @@
 Partes 2 a 5: importar los dibujos propios de este vídeo con `from peces import *` (en lugar de decor): angula(c,x,y,L,t,rot,dirn,a), anguila(c,x,y,L,t,rot,dirn,a), hondo(c,t) bajo el mar, rio(c,t,y) agua en corte, moneda, equis, sello(c,'TEXTO',x,y,z,a). En p1.py hay además Grecia, sabio, balanza y mapa del Adriático.
 Freud y Aristóteles: siluetas o figuras sin rasgos. Gente de época: vecino(k=2); gente() es actual.
 Guion validado por Jon con el nombre de Álvaro Azpeitia y el euskera tal cual.
+Añadido a peces.py en la parte 2: larva(c,x,y,L,t,rot,dirn,a,m,cl) hoja transparente (m=1 ya es angula; sobre fondo crema, cl='sea'), vapor(c,x,y,s,t,dirn) barco de 1900, y mapa del Atlántico: m=Atl(z,lon,lat);m.draw(c,alga);m(p);m.punto(c,p,'NOMBRE',a);m.ruta(SARG,EURO,RUTA,k). En p2.py hay además orilla (angulero de noche con farol y cedazo, enlaza con la parte 3), alga y sargazos.
+Parte 2 validada por Jon. Dijo que no le queda claro qué tiene que ver el vídeo con la cultura vasca: lo vasco no entra hasta el final de la parte 2. En las partes 3 a 5, que lo vasco se vea y se rotule desde la primera escena.
