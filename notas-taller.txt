@@ -1,0 +1,3 @@
+- Musica nueva (validada por Jon): musica2.py. En cada pP.py, tras "from tarta import *", poner "import musica2". MUS se usa igual.
+- La z del euskera suena como la de "jazz" (ni "s" corta ni la z de "zapato"). "Gazta" (v35.wav) y "Zuberoa" (v45.wav) ya estan corregidas en t3.json y t4.json: no repetir la voz.
+- Ayudas de dibujo reutilizables en p2.py y p3.py (lc, tx, pop_, fachada, maleta, NYC, mini, tienda, ESTB, LON, TOKB...).

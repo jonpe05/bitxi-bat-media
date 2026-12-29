@@ -1,4 +1,5 @@
 from tarta import *
+import musica2
 def tacha(c,x,y,w,k): k>0 and c.drawLine(x,y+8,x+w*k,y-10*k,P('red',1,18))
 def fiesta(c,t):
     c.save();cam(c,1.02+.012*t,960,620);img(c,BAR);bandera(c,t,40);cocinero(c,960,1010,1.75,1,0,.6*abs(math.sin(t*1.5)))

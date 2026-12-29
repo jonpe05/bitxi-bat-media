@@ -1,4 +1,5 @@
 from tarta import *
+import musica2
 def lc(c,s,x,y,z,a,f='ink'): label(c,s,x-ancho(s,z)/2,y,z,a,f)
 def tx(c,s,x,y,z,cl='ink',al='c'): RELOJ.texto and text(c,s,x,y,z,cl,align=al)
 def pop_(c,x,y,a,f):
