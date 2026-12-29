@@ -92,6 +92,10 @@ Las fuentes no se ponen de acuerdo ni en cómo se escribía su apellido.
 > Iturriak ez datoz bat, ezta haren abizena idazteko moduan ere.
 Pero aquel arreglo de emergencia es el origen de la cesta punta.
 > Baina larrialdiko konponketa hura da zesta-puntaren jatorria.
+Hoy se siguen haciendo a mano, con un armazón de madera y mimbre tejido.
+> Gaur egun ere eskuz egiten dira, egurrezko egitura eta zumitz ehunarekin.
+En Bidart, los hermanos Tambourindeguy tardan unas treinta horas en cada una. {En Bidart, los hermanos Tamburindegui tardan unas treinta horas en cada una.}
+> Bidarten, Tambourindeguy anaiek hogeita hamar bat ordu behar dituzte bakoitzeko.
 [1.0]
 Faltaba un nombre.
 > Izen bat falta zen.
@@ -101,191 +105,181 @@ En euskera, fiesta alegre.
 > Euskaraz, festa alaia.
 Era el nombre de un frontón, y acabó siendo el de un deporte en medio mundo.
 > Frontoi baten izena zen, eta mundu erdian kirol baten izena izaten amaitu zuen.
-La fiesta cruzó el Atlántico y se instaló en La Habana.
-> Festak Atlantikoa zeharkatu eta Habanan jarri zen.
-Y desde allí, a un paso, brillaban las luces de Florida.
-> Eta handik, urrats batera, Floridako argiak ikusten ziren dirdiraz.
-## 3 Fiebre en Miami
-El primer frontón de Florida se abrió en 1924, junto a un hipódromo. {El primer frontón de Florida se abrió en mil novecientos veinticuatro, junto a un hipódromo.}
-> Floridako lehen frontoia 1924an ireki zen, hipodromo baten ondoan.
-Dos años después, Miami estrenó el que se haría famoso.
-> Bi urte geroago, Miamik ospetsu egingo zena estreinatu zuen.
-Y en 1934 llegó la chispa: se legalizaron las apuestas. {Y en mil novecientos treinta y cuatro llegó la chispa: se legalizaron las apuestas.}
-> Eta 1934an txinparta iritsi zen: apustuak legeztatu ziren.
-[0.9]
-Para apostar, el partido de toda la vida resultaba lento.
-> Apustuetarako, betiko partida motela zen.
-En América lo convirtieron en una especie de rey de la pista.
-> Amerikan pistako errege moduko bat bihurtu zuten.
-Compiten ocho equipos, pero solo dos juegan a la vez.
-> Zortzi taldek lehiatzen dute, baina bik bakarrik jokatzen dute aldi berean.
-Quien gana el punto se queda; quien lo pierde, vuelve a la cola.
-> Puntua irabazten duena geratu egiten da; galtzen duena, ilarara itzultzen da.
-Suele ganar el primero que llega a siete.
-> Normalean, zazpira iristen den lehenak irabazten du.
-Rápido, claro y con un final cada pocos minutos.
-> Azkarra, argia eta minutu gutxiro amaiera batekin.
 [1.0]
-En los años setenta, aquello era una fiebre.
-> Hirurogeita hamarreko hamarkadan, hura sukarra zen.
-La gente iba arreglada, como quien va a la ópera.
-> Jendea dotore joaten zen, operara doanaren antzera.
-Según una infografía de Iberdrola, el jai alai llegó a ser el mayor negocio de apuestas del país. {Según una infografía de Iberdrola, el jai alai llegó a ser el mayor negocio de apuestas del país.}
-> Iberdrolaren infografia baten arabera, jai alaia herrialdeko apustu-negozio handiena izatera iritsi zen.
-Hubo frontones hasta en los casinos de Las Vegas y de Reno. {Hubo frontones hasta en los casinos de Las Vegas y de Rino.}
-> Las Vegasko eta Renoko kasinoetan ere izan ziren frontoiak.
-El 27 de diciembre de 1975, el frontón de Miami reunió a 15.502 personas. {El veintisiete de diciembre de mil novecientos setenta y cinco, el frontón de Miami reunió a quince mil quinientas dos personas.}
-> 1975eko abenduaren 27an, Miamiko frontoiak 15.502 lagun bildu zituen.
-Es el récord que más se repite.
-> Gehien errepikatzen den errekorra da.
+Había cesta, había pelota y había nombre.
+> Bazegoen saskia, bazegoen pilota eta bazegoen izena.
+Faltaba un lugar donde aprender a jugar como nadie.
+> Inork ez bezala jokatzen ikasteko leku bat falta zen.
+Y estaba en un pueblo pequeño de Bizkaia.
+> Eta Bizkaiko herri txiki batean zegoen.
+## 3 La Universidad de la Pelota
+En Markina, la pelota se jugaba contra la muralla.
+> Markinan, harresiaren kontra jokatzen zen pilotan.
+Su primer frontón documentado es de 1702 y aprovechaba el muro de la villa. {Su primer frontón documentado es de mil setecientos dos y aprovechaba el muro de la villa.}
+> Dokumentatutako lehen frontoia 1702koa da, eta hiribilduko horma baliatzen zuen.
+En 1798 hicieron otro más grande, en el mismo sitio donde hoy se sigue jugando. {En mil setecientos noventa y ocho hicieron otro más grande, en el mismo sitio donde hoy se sigue jugando.}
+> 1798an handiagoa egin zuten, gaur egun oraindik jokatzen den leku berean.
+Una piedra grabada prohibía allí una forma de jugar: lanzar la pelota contra la pared del fondo.
+> Harri grabatu batek jokatzeko modu bat debekatzen zuen han: pilota hondoko hormaren kontra jaurtitzea.
+Con el tiempo, justo eso sería el deporte.
+> Denborarekin, hori bera izango zen kirola.
+A finales del siglo diecinueve se vieron allí los primeros partidos del pueblo con la cesta grande.
+> Hemeretzigarren mendearen amaieran ikusi ziren han herriko lehen partidak saski handiarekin.
+La Guerra Civil lo dejó muy dañado, y la afición lo levantó otra vez.
+> Gerra Zibilak oso kaltetuta utzi zuen, eta zaletasunak berriro altxatu zuen.
+Desde 1955, de aquella cancha salió tanto talento que le pusieron un apodo. {Desde mil novecientos cincuenta y cinco, de aquella cancha salió tanto talento que le pusieron un apodo.}
+> 1955etik aurrera, hainbeste talentu atera zen kantxa hartatik, non ezizena jarri zioten.
+La Universidad de la Pelota.
+> Pilotaren Unibertsitatea.
+No daba títulos: daba cestas.
+> Ez zuen titulurik ematen: saskiak ematen zituen.
+[1.1]
+A pocos kilómetros, en Gernika, la historia es más dura.
+> Kilometro gutxira, Gernikan, historia gogorragoa da.
+En 1925 estrenaron un frontón con suelo de asfalto, según se cuenta el primero del mundo. {En mil novecientos veinticinco estrenaron un frontón con suelo de asfalto, según se cuenta el primero del mundo.}
+> 1925ean asfaltozko zorua zuen frontoi bat estreinatu zuten, diotenez munduko lehena.
+Doce años después, el bombardeo de 1937 lo arrasó. {Doce años después, el bombardeo de mil novecientos treinta y siete lo arrasó.}
+> Hamabi urte geroago, 1937ko bonbardaketak suntsitu zuen.
+Gernika pasó veinticinco años sin frontón cubierto.
+> Gernikak hogeita bost urte eman zituen frontoi estalirik gabe.
 [1.0]
-¿Y de dónde salían los jugadores?
-> Eta nondik ateratzen ziren jokalariak?
-Muchos, de un mismo rincón de Bizkaia: Markina.
-> Asko, Bizkaiko txoko beretik: Markinatik.
-La llamaban la Universidad de la Pelota.
-> Pilotaren Unibertsitatea deitzen zioten.
-Las empresas americanas pagaban allí dos escuelas para formar a sus futuras estrellas.
-> Enpresa amerikarrek bi eskola ordaintzen zituzten han, etorkizuneko izarrak prestatzeko.
-Félix Espilla, de Berriatua, hizo la maleta en 1978. {Félix Espilla, de Berriatua, hizo la maleta en mil novecientos setenta y ocho.}
-> Félix Espillak, Berriatuakoak, 1978an egin zuen maleta.
-Tenía unos dieciséis años.
-> Hamasei bat urte zituen.
+Entonces los vecinos hicieron algo poco común.
+> Orduan, herritarrek ezohiko zerbait egin zuten.
+Crearon una sociedad y pusieron a la venta acciones de mil pesetas.
+> Sozietate bat sortu eta mila pezetako akzioak jarri zituzten salgai.
+Se podía comprar un trocito de frontón.
+> Frontoi zatitxo bat eros zitekeen.
+El 29 de junio de 1963 abrió sus puertas el Jai Alai de Gernika. {El veintinueve de junio de mil novecientos sesenta y tres abrió sus puertas el Jai Alai de Guernica.}
+> 1963ko ekainaren 29an ireki zituen ateak Gernikako Jai Alaik.
+Cincuenta y siete metros de cancha, revestida de mármol negro de Markina.
+> Berrogeita hamazazpi metroko kantxa, Markinako marmol beltzez estalia.
+Lo llaman la Catedral de la Cesta Punta.
+> Zesta Puntaren Katedrala deitzen diote.
+[1.0]
+Pero el frontón costó veinticinco millones de pesetas, y los vecinos no estaban solos.
+> Baina frontoiak hogeita bost milioi pezeta balio izan zuen, eta herritarrak ez zeuden bakarrik.
+Una empresa había puesto cinco de esos millones.
+> Enpresa batek milioi horietako bost jarri zituen.
+No era de Bilbao, ni de Madrid.
+> Ez zen Bilbokoa, ezta Madrilekoa ere.
+Se llamaba Miami Jai-Alai. {Se llamaba Miami Jai Alai.}
+> Miami Jai-Alai zuen izena.
+¿Qué se le había perdido a Miami en Gernika? {¿Qué se le había perdido a Miami en Guernica?}
+> Zer galdu zitzaion Miamiri Gernikan?
+## 4 La aventura americana
+Buscaba jugadores.
+> Jokalariak bilatzen zituen.
+Miami tenía un gran frontón desde los años veinte y, desde 1934, apuestas legales. {Miami tenía un gran frontón desde los años veinte y, desde mil novecientos treinta y cuatro, apuestas legales.}
+> Miamik frontoi handi bat zuen hogeiko hamarkadatik eta, 1934tik, legezko apustuak.
+El público ya estaba; faltaban artistas.
+> Publikoa bazegoen; artistak falta ziren.
+Así que las empresas americanas pagaron dos escuelas en Markina.
+> Beraz, enpresa amerikarrek bi eskola ordaindu zituzten Markinan.
+Félix Espilla, de Berriatua, hizo la maleta en 1978, con unos dieciséis años. {Félix Espilla, de Berriatua, hizo la maleta en mil novecientos setenta y ocho, con unos dieciséis años.}
+> Félix Espillak, Berriatuakoak, 1978an egin zuen maleta, hamasei bat urterekin.
 Contaría después que allí se sentían como dioses, aunque nadie se hizo rico.
 > Gero kontatuko zuenez, han jainkoak bezala sentitzen ziren, inor aberastu ez zen arren.
-[1.0]
 Pasaban del caserío a los neones.
 > Baserritik neoietara pasatzen ziren.
 Por la grada desfilaban actores de Hollywood y políticos. {Por la grada desfilaban actores de Jóligud y políticos.}
 > Harmailetatik Hollywoodeko aktoreak eta politikariak igarotzen ziren.
-Todo parecía ir bien.
-> Dena ondo zihoala zirudien.
-Hasta que los dioses miraron su contrato.
-> Jainkoek beren kontratuari begiratu zioten arte.
-## 4 El día que pararon
-En 1988, los pelotaris se plantaron. {En mil novecientos ochenta y ocho, los pelotaris se plantaron.}
-> 1988an, pilotariek planto egin zuten.
-Pedían mejores condiciones de trabajo.
-> Lan-baldintza hobeak eskatzen zituzten.
-También poder residir legalmente en el país donde llenaban las gradas.
-> Baita harmailak betetzen zituzten herrialdean legez bizi ahal izatea ere.
-¿Cuántos eran?
-> Zenbat ziren?
-Depende de quién lo cuente: unas fuentes hablan de cuatrocientos profesionales y otras, de seiscientos huelguistas.
-> Nork kontatzen duen: iturri batzuek laurehun profesional aipatzen dituzte, eta beste batzuek, seiehun grebalari.
-Los vascos eran entre la mitad y nueve de cada diez, también según la fuente.
-> Euskaldunak erdiak eta hamarretik bederatzi bitartean ziren, hori ere iturriaren arabera.
+Según una infografía de Iberdrola, en los años setenta el jai alai fue el mayor negocio de apuestas del país.
+> Iberdrolaren infografia baten arabera, hirurogeita hamarreko hamarkadan jai alaia herrialdeko apustu-negozio handiena izan zen.
 [1.0]
-Los dueños no cedieron: ofrecieron las condiciones de siempre.
-> Jabeek ez zuten amore eman: betiko baldintzak eskaini zituzten.
-Buscaron sustitutos entre jugadores locales, con mucha menos experiencia.
-> Ordezkoak bilatu zituzten bertako jokalarien artean, esperientzia askoz gutxiagokoak.
-Y el público lo notó.
-> Eta ikusleek nabaritu zuten.
-En la puerta, los mejores del mundo llevaban pancartas en lugar de cestas.
-> Atean, munduko onenek pankartak zeramatzaten saskien ordez.
-Pasó un mes, pasó un año, pasaron dos.
-> Hilabete bat igaro zen, urte bat, bi.
-Duró casi tres.
-> Ia hiru iraun zuen.
-Se la recuerda como la huelga más larga del deporte profesional en Estados Unidos.
-> Estatu Batuetako kirol profesionaleko grebarik luzeena bezala gogoratzen da.
-[1.1]
-Al final hubo acuerdo.
-> Azkenean, akordioa egon zen.
-Los pelotaris consiguieron su contrato y volvieron a la cancha.
-> Pilotariek beren kontratua lortu eta kantxara itzuli ziren.
-Pero, al levantar la vista, la grada estaba medio vacía.
-> Baina, begirada altxatzean, harmailak erdi hutsik zeuden.
+Para apostar, el partido de siempre resultaba lento, así que lo cambiaron.
+> Apustuetarako, betiko partida motela zen, eta aldatu egin zuten.
+Ocho equipos, y solo dos en la cancha.
+> Zortzi talde, eta bi bakarrik kantxan.
+Quien gana el punto se queda; quien lo pierde, vuelve a la cola.
+> Puntua irabazten duena geratu egiten da; galtzen duena, ilarara itzultzen da.
+Eran las quinielas, y volvieron locos a los apostantes.
+> Kinielak ziren, eta apustulariak zoratu zituzten.
 [1.0]
-Mientras ellos estaban fuera, el mundo había cambiado.
-> Haiek kanpoan zeuden bitartean, mundua aldatu egin zen.
-Florida ya tenía lotería.
-> Floridak bazuen loteria.
-Los casinos de las tribus nativas ofrecían apuestas a todas horas.
-> Jatorrizko tribuen kasinoek apustuak eskaintzen zituzten ordu guztietan.
-Y Miami estrenaba equipo de baloncesto en la NBA. {Y Miami estrenaba equipo de baloncesto en la ene be a.}
-> Eta Miamik saskibaloi-taldea estreinatu zuen NBAn.
-Quien quería apostar ya no necesitaba una cesta de mimbre.
-> Apustu egin nahi zuenak ez zuen zumezko saskirik behar jada.
-[1.0]
-Los frontones fueron cayendo uno tras otro.
-> Frontoiak bata bestearen atzetik erortzen joan ziren.
-El de Bridgeport, en Connecticut, acabó convertido en canódromo. {El de Brichport, en Conéticat, acabó convertido en canódromo.}
-> Bridgeportekoa, Connecticuten, zakur-lasterketetarako pista bihurtu zen.
+Hasta que, en 1988, los pelotaris se plantaron. {Hasta que, en mil novecientos ochenta y ocho, los pelotaris se plantaron.}
+> Harik eta, 1988an, pilotariek planto egin zuten arte.
+Pedían mejores condiciones y poder residir legalmente en el país.
+> Baldintza hobeak eta herrialdean legez bizi ahal izatea eskatzen zuten.
+Las empresas los sustituyeron por jugadores con menos experiencia.
+> Enpresek esperientzia gutxiagoko jokalariekin ordezkatu zituzten.
+Los mejores del mundo cambiaron la cesta por la pancarta.
+> Munduko onenek saskiaren ordez pankarta hartu zuten.
+La huelga duró casi tres años, la más larga del deporte profesional en Estados Unidos.
+> Grebak ia hiru urte iraun zuen, Estatu Batuetako kirol profesionaleko luzeena.
+Lograron su contrato.
+> Beren kontratua lortu zuten.
+Pero, al volver, el público se había ido.
+> Baina, itzultzean, publikoa joana zen.
+Florida ya tenía lotería, y los casinos ofrecían juego a todas horas.
+> Floridak bazuen loteria, eta kasinoek jokoa eskaintzen zuten ordu guztietan.
+Los frontones cayeron uno tras otro.
+> Frontoiak bata bestearen atzetik erori ziren.
+Uno acabó convertido en canódromo.
+> Bat zakur-lasterketetarako pista bihurtu zen.
 Newport, el del récord, dejó de jugar en 2003. {Niúport, el del récord, dejó de jugar en dos mil tres.}
 > Newportek, errekorrarenak, 2003an utzi zion jokatzeari.
-Donde se juntaban hasta cinco mil personas, en 2017 había días con cincuenta. {Donde se juntaban hasta cinco mil personas, en dos mil diecisiete había días con cincuenta.}
-> Bost mila lagun ere biltzen ziren lekuan, 2017an berrogeita hamar zeuden egun batzuetan.
-Se oía el golpe de la pelota contra la pared, y después, nada.
-> Pilotaren kolpea entzuten zen horman, eta gero, ezer ez.
-Al jai alai solo le quedaba una cosa que nadie podía quitarle: el récord.
-> Jai alaiari inork kendu ezin zion gauza bakarra geratzen zitzaion: errekorra.
-O eso creían.
-> Edo hori uste zuten.
-## 5 ¿Sigue siendo la más rápida?
-En 2007, un programa de televisión americano quiso desmontar el mito. {En dos mil siete, un programa de televisión americano quiso desmontar el mito.}
-> 2007an, telebista-saio amerikar batek mitoa hankaz gora jarri nahi izan zuen.
-Llamó al canadiense Jason Zuback, campeón de golpes largos de golf. {Llamó al canadiense Yéison Súbac, campeón de golpes largos de golf.}
-> Jason Zuback kanadarrari deitu zion, golfeko kolpe luzeen txapeldunari.
-Zuback le dio a la bola: 328 kilómetros por hora. {Súbac le dio a la bola: trescientos veintiocho kilómetros por hora.}
-> Zubackek pilota jo zuen: 328 kilometro orduko.
-Veintiséis más que Areitio.
-> Areitiok baino hogeita sei gehiago.
-[1.0]
-En el País Vasco aquello pedía revancha.
-> Euskal Herrian, horrek errebantxa eskatzen zuen.
-Llegó en el verano de 2010, en las fiestas de Hondarribia. {Llegó en el verano de dos mil diez, en las fiestas de Ondarribia.}
-> 2010eko udan iritsi zen, Hondarribiko jaietan.
-A un lado, el pelotari Imanol López, con su cesta.
-> Alde batean, Imanol López pilotaria, bere saskiarekin.
-Al otro, el golfista Txema Olazabal, con su palo. {Al otro, el golfista Chema Olasábal, con su palo.}
-> Bestean, Txema Olazabal golflaria, bere makilarekin.
-Dentro de un frontón, y por una buena causa.
-> Frontoi baten barruan, eta kausa on baten alde.
-No se acercaron a los récords, pero fue un duelo de infarto.
-> Ez ziren errekorretara hurbildu, baina bihotzekoa emateko moduko lehia izan zen.
-La pelota alcanzó 243 kilómetros por hora. {La pelota alcanzó doscientos cuarenta y tres kilómetros por hora.}
-> Pilotak 243 kilometro orduko lortu zituen.
-¿Y el golf?
-> Eta golfak?
-[1.2]
-244. {Doscientos cuarenta y cuatro.}
-> 244.
-Un solo kilómetro por hora de diferencia.
-> Kilometro bakar bateko aldea orduko.
-[1.0]
-Entonces, ¿es la más rápida del mundo?
-> Orduan, munduko azkarrena al da?
-La bola de golf la ha superado, eso está claro.
-> Golf-pilotak gainditu du, hori argi dago.
-Pero la web de Guinness sigue dando al jai alai el título de juego de pelota más rápido. {Pero la web de Guines sigue dando al jai alai el título de juego de pelota más rápido.}
-> Baina Guinnessen webguneak jai alaiari ematen dio oraindik pilota-jokorik azkarrenaren titulua.
-Y hay una diferencia que ningún radar mide.
-> Eta bada inongo radarrek neurtzen ez duen alde bat.
-En el golf, la bola se va, y nadie la espera.
-> Golfean, pilota joan egiten da, eta inork ez dio itxaroten.
-En el jai alai, vuelve de la pared, y alguien tiene que atraparla.
-> Jai alaian, hormatik itzultzen da, eta norbaitek harrapatu behar du.
 [1.1]
-¿Y Miami?
-> Eta Miami?
-En febrero de 2026, su viejo frontón volvió a abrir con partidos y nombre nuevo. {En febrero de dos mil veintiséis, su viejo frontón volvió a abrir con partidos y nombre nuevo.}
-> 2026ko otsailean, bertako frontoi zaharrak berriro ireki zuen, partidekin eta izen berriarekin.
-Cumplía cien años.
-> Ehun urte betetzen zituen.
-Ahora la cancha es más corta, los puntos son más locos y buscan un público más joven.
-> Orain kantxa laburragoa da, puntuak zoroagoak dira, eta ikusle gazteagoen bila dabiltza.
-Allí juegan tres hermanos, los Goitiandia.
-> Han hiru anaiak jokatzen dute, Goitiandiatarrek.
-Su abuelo ya había sido pelotari en Miami.
-> Haien aitona ere pilotaria izan zen Miamin.
-Y cada verano, en Gernika, en Markina o en Hondarribia, la cesta vuelve a sonar en casa. {Y cada verano, en Guernica, en Markina o en Ondarribia, la cesta vuelve a sonar en casa.}
-> Eta udero, Gernikan, Markinan edo Hondarribian, saskiak berriro jotzen du etxean.
+El sueño americano se apagaba.
+> Amets amerikarra itzaltzen ari zen.
+Y el golpe se notó también en casa.
+> Eta kolpea etxean ere nabaritu zen.
+A comienzos de este siglo, hasta la Catedral de Gernika estuvo amenazada de derribo. {A comienzos de este siglo, hasta la Catedral de Guernica estuvo amenazada de derribo.}
+> Mende honen hasieran, Gernikako Katedrala bera ere eraisteko arriskuan egon zen.
+¿Y si el jai alai se acababa también donde había nacido?
+> Eta jai alaia jaio zen lekuan ere amaitzen bazen?
+## 5 La pelota siempre vuelve
+Los vecinos dijeron que no.
+> Herritarrek ezetz esan zuten.
+Se movilizaron, y el frontón se salvó.
+> Mobilizatu egin ziren, eta frontoia salbatu zen.
+En 2008 lo rehabilitaron entero. {En dos mil ocho lo rehabilitaron entero.}
+> 2008an osorik birgaitu zuten.
+Y en febrero de 2026, mil ochocientas personas lo llenaron para una final. {Y en febrero de dos mil veintiséis, mil ochocientas personas lo llenaron para una final.}
+> Eta 2026ko otsailean, mila eta zortziehun lagunek bete zuten final baterako.
 [1.0]
-Así que aquel juego que empezó con un chaval y un cesto de fruta no ha desaparecido.
-> Beraz, mutil batekin eta fruta-saski batekin hasi zen joko hura ez da desagertu.
-Solo está haciendo lo que mejor sabe hacer una pelota.
-> Pilota batek ondoen dakiena egiten ari da, besterik ez.
-Volver.
-> Itzultzen.
+¿Cómo funciona hoy?
+> Nola funtzionatzen du gaur egun?
+Se juega dos contra dos: un delantero y un zaguero por equipo.
+> Biko bitan jokatzen da: aurrelari bat eta atzelari bat talde bakoitzeko.
+Gana quien se lleva dos juegos: los dos primeros, a quince tantos; el desempate, a cinco.
+> Bi joko irabazten dituenak irabazten du: lehen biak hamabost tantora; berdinketa haustekoa, bostera.
+En invierno, el gran torneo se juega en Gernika. {En invierno, el gran torneo se juega en Guernica.}
+> Neguan, txapelketa nagusia Gernikan jokatzen da.
+En verano, el circuito recorre Markina, Hondarribia y la costa vascofrancesa. {En verano, el circuito recorre Markina, Ondarribia y la costa vascofrancesa.}
+> Udan, zirkuituak Markina, Hondarribia eta Ipar Euskal Herriko kostaldea zeharkatzen ditu.
+Y en 2026, Gernika hizo un guiño a América: noches de quiniela, con apuestas de dos euros. {Y en dos mil veintiséis, Guernica hizo un guiño a América: noches de quiniela, con apuestas de dos euros.}
+> Eta 2026an, Gernikak keinu bat egin zion Amerikari: kiniela-gauak, bi euroko apustuekin.
+Desde 2023, las mujeres tienen también su torneo de invierno, en Durango. {Desde dos mil veintitrés, las mujeres tienen también su torneo de invierno, en Durango.}
+> 2023tik, emakumeek ere badute neguko txapelketa, Durangon.
+Erika Mugartegi, de Markina, ya lo ha ganado tres veces.
+> Erika Mugartegik, Markinakoak, hiru aldiz irabazi du dagoeneko.
+La Federación de Bizkaia habla de un boom. {La Federación de Bizkaia habla de un bum.}
+> Bizkaiko Federazioak boom batez hitz egiten du.
+Y en 2026 también reabrió, con otro nombre, el viejo frontón de Miami. {Y en dos mil veintiséis también reabrió, con otro nombre, el viejo frontón de Miami.}
+> Eta 2026an Miamiko frontoi zaharrak ere berriro ireki zuen, beste izen batekin.
+[1.1]
+Queda la pregunta del principio: ¿sigue siendo la pelota más rápida?
+> Hasierako galdera geratzen da: pilotarik azkarrena al da oraindik?
+En 2007, un golfista lanzó una bola a 328 kilómetros por hora. {En dos mil siete, un golfista lanzó una bola a trescientos veintiocho kilómetros por hora.}
+> 2007an, golflari batek pilota bat 328 kilometro orduko abiaduran jaurti zuen.
+Tres años después, en Hondarribia, se midieron cara a cara el golf y la cesta. {Tres años después, en Ondarribia, se midieron cara a cara el golf y la cesta.}
+> Hiru urte geroago, Hondarribian, aurrez aurre neurtu ziren golfa eta zesta.
+Txema Olazabal, 244; el pelotari Imanol López, 243. {Chema Olasábal, doscientos cuarenta y cuatro; el pelotari Imanol López, doscientos cuarenta y tres.}
+> Txema Olazabalek, 244; Imanol López pilotariak, 243.
+Perdió por un solo kilómetro por hora.
+> Orduko kilometro bakar batengatik galdu zuen.
+Aquel pelotari se retiró en febrero de 2026, en el mismo frontón donde había debutado: el de Gernika. {Aquel pelotari se retiró en febrero de dos mil veintiséis, en el mismo frontón donde había debutado: el de Guernica.}
+> Pilotari hura 2026ko otsailean erretiratu zen, debuta egin zuen frontoi berean: Gernikakoan.
+[1.0]
+Así que no, ya no es la más rápida.
+> Beraz, ez, jada ez da azkarrena.
+Pero una bola de golf se va, y nadie la espera.
+> Baina golf-pilota joan egiten da, eta inork ez dio itxaroten.
+Esta golpea la pared y vuelve, y alguien tiene que atraparla.
+> Honek horma jo eta itzuli egiten da, eta norbaitek harrapatu behar du.
+[1.0]
+Quizá esa sea la lección del jai alai.
+> Agian hori da jai alaiaren irakaspena.
+Se fue lejos, brilló y casi se apaga, pero en casa siempre hubo alguien con la cesta preparada.
+> Urrutira joan zen, distiratu zuen eta ia itzali zen, baina etxean beti egon zen norbait saskia prest zuela.
+Y la pelota volvió.
+> Eta pilota itzuli zen.
