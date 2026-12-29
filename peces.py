@@ -69,3 +69,11 @@ class Atl:                                                     # mapa del Atlant
         a,b,m=s(a),s(b),s(m);f=lambda k:[(1-k)**2*a[i]+2*k*(1-k)*m[i]+k*k*b[i] for i in(0,1)];p,q=f(k),f(min(1,k+.02)) if k<.98 else f(1);o=f(max(0,k-.02));return p[0],p[1],math.degrees(math.atan2(q[1]-o[1],q[0]-o[0]))
     def punto(s,c,p,name,a,z=60,side=1,dy=0,cl='red'):
         if a>0: x,y=s(p);c.drawCircle(x,y,20*a,P('ink'));c.drawCircle(x,y,12*a,P(cl));label(c,name,x+50 if side>0 else x-ancho(name,z)-50,y+z*.36+dy,z,a)
+def angulero(c,t,k=1):                                         # orilla de noche: farol encendido con k
+    c.save();cam(c,1.02+.02*t,1240,700);grad(c,'#07090C','#1C2730',0,760);r=random.Random(4);[c.drawCircle(r.uniform(0,W),r.uniform(0,400),r.uniform(1,2.6),P('paper',.5)) for _ in range(80)]
+    for y,cl in((560,'#121c1e'),(680,'#0e1617')): q=skia.Path();q.moveTo(-20,1100);q.lineTo(-20,y);[q.quadTo(i*320+160,y-110,i*320+320,y+10) for i in range(7)];q.lineTo(2200,1100);q.close();c.drawPath(q,P(cl))
+    rio(c,t,790,'#14303A');[angula(c,-60+i*150+95*t,860+(i%4)*52,200,t+i,-3) for i in range(8)]
+    q=skia.Path();q.moveTo(1300,1100);q.cubicTo(1380,900,1420,770,1560,760);q.lineTo(1960,750);q.lineTo(1960,1100);q.close();c.drawPath(q,P('#1A231C'))
+    if k>0: glow(c,1370,600,560*ease(k),.55,'amber')
+    vecino(c,1640,772,1.75,2,0,-1);c.drawLine(1590,470,1370,500,P('wood',1,12));c.drawLine(1370,500,1370,540,P('ink',1,5));rrect(c,1338,540,64,92,10,P('ink'));rrect(c,1348,554,44,64,6,P('amber' if k>0 else 'night2'));c.drawLine(1338,540,1402,540,P('ink',1,10))
+    c.drawLine(1600,520,1290,770,P('wood',1,12));oval(c,1130,744,200,64,P('wood'));oval(c,1144,752,172,46,P('stone2'));[c.drawLine(1160+i*28,756,1160+i*28,794,P('wood',.6,3)) for i in range(6)];c.restore()
