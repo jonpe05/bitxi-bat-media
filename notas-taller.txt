@@ -1,0 +1,6 @@
+Video 04 jai alai. Notas para los chats siguientes:
+- Dibujos propios en jai.py: empezar pP.py con «from jai import *». Hay FRONTON, pelotari, cesta, casco, pelota, golf, estela, grada, cabezas, Usa (mapa), FRONTONES, MIAMIN, edificio (neon JAI ALAI, on=0 apagado), palmera, neon, lluvia, cruz.
+- tag(c,texto,x,y,tx,ty,a): el punto rojo va en (x,y) y el rotulo en (tx,ty).
+- Frase de las muertes por pelotazo, quitada del guion (solo Wikipedia).
+- La voz total suma 8:45; con el cierre, 8:55.
+- En la parte 5 van personas reales (Zuback, Olazabal, Lopez, Goitiandia): siluetas o munecos sin parecido.
