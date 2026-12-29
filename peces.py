@@ -94,3 +94,32 @@ def cazuela(c,x,y,s=1,t=0,aceite=1,ajo=1,guin=1,ang=1):       # cazuela de barro
     for i in range(9): a=i*.7+.3;d=95+(i%3)*68;ajo>i/9 and (oval(c,d*math.cos(a)-25,d*math.sin(a)-17,50,34,P('#C9A55A')),oval(c,d*math.cos(a)-20,d*math.sin(a)-13,40,25,P('#F1E2B4')))
     for i in range(8): a=i*.8;d=60+(i%3)*80;guin>i/8 and (c.drawCircle(d*math.cos(a),d*math.sin(a),17,P('red',1,9)))
     c.restore()
+# ---- añadido en la parte 4
+def camino(c,pts,k,cl='red',w=9):
+    if k<=0: return
+    q=skia.Path();q.moveTo(*pts[0]);q.quadTo(*pts[1],*pts[2]);m=skia.PathMeasure(q,False);L=m.getLength();d=0
+    while d<L*k: o=skia.Path();m.getSegment(d,min(d+30,L*k),o,True);c.drawPath(o,P(cl,1,w));d+=52
+    return m.getPosTan(L*k)
+def falsa(c,x,y,L=300,rot=0,t=0,on=7,a=1):               # imitación: tira blanca de lomo gris, sin ojos
+    c.save();c.translate(x,y);c.rotate(rot);w=L*.03;q=skia.Path();q.moveTo(-L/2,math.sin(-t)*L*.04)
+    for i in range(1,31): s=i/30;q.lineTo(-L/2+s*L,L*.05*math.sin(s*on-t))
+    c.drawPath(q,P('#EFEADB',a,w*2));c.save();c.translate(0,-w*.5);c.drawPath(q,P('#8F9292',a,w*.75));c.restore();c.restore()
+def plato(c,x,y,s=1,falsas=1,n=60):                      # cazuela con la imitación
+    c.save();c.translate(x,y);c.scale(s,s);cazuela(c,0,0,1,0,1,0,0,0);c.save();o=skia.Path();o.addCircle(0,0,274);c.clipPath(o,skia.ClipOp.kIntersect,True);r=random.Random(8)
+    for i in range(n): a=r.uniform(0,6.28);d=230*r.uniform(0,1)**.5;falsa(c,d*math.cos(a),d*math.sin(a),190,r.uniform(0,360),i)
+    c.restore();[(oval(c,d*math.cos(a)-25,d*math.sin(a)-17,50,34,P('#C9A55A')),oval(c,d*math.cos(a)-20,d*math.sin(a)-13,40,25,P('#F1E2B4'))) for a,d in((.3,95),(1.5,163),(2.9,150),(4.2,170),(5.4,120))];[c.drawCircle(d*math.cos(a),d*math.sin(a),17,P('red',1,9)) for a,d in((.9,190),(2.2,90),(3.5,200),(4.8,80),(5.9,205))];c.restore()
+def lado(c,x,y,s=1,t=0):                                 # cazuela de perfil
+    c.save();c.translate(x,y);c.scale(s,s);q=skia.Path();q.moveTo(-100,-44);q.quadTo(0,-92,100,-44);q.close();c.drawPath(q,P('#D8D4C4'));[falsa(c,-50+i*34,-54-(i%2)*7,80,(-1)**i*8,i) for i in range(4)];q=skia.Path();q.moveTo(-116,-48);q.lineTo(116,-48);q.cubicTo(106,0,64,0,54,0);q.lineTo(-54,0);q.cubicTo(-64,0,-106,0,-116,-48);q.close();c.drawPath(q,P('#9C4F2C'));smoke(c,0,-84,t,.45,'paper',.22,5);c.restore()
+def avion(c,x,y,s=1,rot=0):
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);poly(c,[(-120,-8),(-168,-74),(-134,-74),(-76,-10)],P('red'));rrect(c,-150,-26,300,52,26,P('paper'));poly(c,[(20,4),(-60,84),(-22,84),(76,4)],P('stone2'));[c.drawCircle(-80+i*30,-6,6,P('sea')) for i in range(6)];poly(c,[(118,-18),(142,-6),(112,-4)],P('ink'));c.restore()
+def interior(c,t): img(c,PARED);vel(c,.12);rect(c,-60,960,2040,220,P('#4d3827'));rect(c,-60,956,2040,10,P('#6d4b30'))
+def conta(c,x,y,s,d=1,br=0,ph=0,k=0,pelo='#2b221e'):          # hombre de pelo corto, sin mochila
+    a,b=GC[k%6];c.save();c.translate(x,y);c.scale(s*d,s)
+    for q in(-1,1): c.drawLine(0,-122,q*4,-8,P(b,1,21));c.drawLine(q*6-2,-4,q*6+16,-4,P('paper',1,10))
+    rrect(c,-27,-218,50,108,14,P(a));oval(c,-14,-262,34,40,P('skin'));q=skia.Path();q.moveTo(-16,-236);q.cubicTo(-26,-276,24,-280,21,-252);q.quadTo(4,-256,-4,-246);q.lineTo(-8,-232);q.close();c.drawPath(q,P(pelo))
+    if br: c.drawLine(-2,-202,26,-202-20*br,P(a,1,16));c.drawLine(26,-202-20*br,44,-202-70*br,P(a,1,14));c.drawCircle(46,-206-74*br,7,P('skin'))
+    else: c.drawLine(-2,-202,-4,-160,P(a,1,16));c.drawLine(-4,-160,8,-128,P(a,1,14));c.drawCircle(9,-124,7,P('skin'))
+    c.restore()
+def txoko(c,t,z=1,n=4,arr=0):                              # comedor de una sociedad gastronómica
+    c.save();cam(c,z,960,760);interior(c,t);rect(c,-60,120,2040,34,P('wood'));[(c.drawLine(x,150,x,200,P('ink',1,5)),oval(c,x-26,196,52,84,P('#8A3B24')),oval(c,x-20,204,20,60,P('#A95232'))) for x in range(150,560,90)];[(c.drawCircle(1450+i*170,340,78,P('wood')),c.drawCircle(1450+i*170,340,62,P('#8a6240')),c.drawCircle(1450+i*170,340,10,P('ink'))) for i in range(3)];rect(c,1330,416,560,20,P('wood'));[(c.drawLine(x,0,x,150,P('ink',1,5)),poly(c,[(x-60,190),(x-24,140),(x+24,140),(x+60,190)],P('red')),glow(c,x,220,420,.35)) for x in(700,1180)]
+    [(gente(c,x,1000,2.05,k,0,d,None,arr) if i==1 else conta(c,x,1000,2.05,d,arr*(i==3),0,k,('#8f897c','','#2b221e','#6B3B32')[i])) for i,(x,k,d) in enumerate(((330,2,1),(700,4,1),(1210,0,-1),(1590,2,-1))[:n])];rect(c,120,770,1680,40,P('#7a5535'));rect(c,140,810,1640,300,P('#5a4030'));[(rrect(c,x-13,650,26,120,8,P('#2F5B3A')),rect(c,x-6,618,12,40,P('#2F5B3A'))) for x in(520,1400)];[(poly(c,[(x-20,700),(x+20,700),(x+12,770),(x-12,770)],P('paper',.5)),poly(c,[(x-16,730),(x+16,730),(x+12,768),(x-12,768)],P('#7E1F2B'))) for x in(440,840,1080,1480)];c.restore()
