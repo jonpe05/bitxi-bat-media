@@ -176,7 +176,7 @@ Solo había un problema.
 Cuando una receta es de todos, cada uno hace con ella lo que quiere.
 > Errezeta bat guztiona denean, bakoitzak nahi duena egiten du harekin.
 ## 4 Ya no la controla nadie
-En 2023 había mochis con su sabor en Hong Kong. {En dos mil veintitrés había mochis con su sabor en Jong Kong.}
+En 2023 había mochis con su sabor en Hong Kong. {En dos mil veintitrés había mochis con su sabor en Hong Kong.}
 > 2023an haren zaporeko motxiak zeuden Hong Kongen.
 Caramelos en Japón.
 > Karameluak Japonian.
@@ -221,7 +221,7 @@ En Oiartzun, el restaurante Zuberoa tenía otra tarta de queso muy admirada. {En
 Aquella llevaba masa debajo y un toque de queso azul.
 > Hark orea zuen azpian, eta gazta urdin ukitu bat.
 [1.2]
-Luego está la pastelería Otaegui, abierta en 1886. {Luego está la pastelería Otaegui, abierta en mil ochocientos ochenta y seis.}
+Luego está la pastelería Otaegui, abierta en 1886. {Luego está la pastelería /otaˈeɣi/, abierta en mil ochocientos ochenta y seis.}
 > Gero, 1886an irekitako Otaegui gozotegia dago.
 Su orgullo es la pantxineta: hojaldre, crema y almendra. {Su orgullo es la panchineta: hojaldre, crema y almendra.}
 > Haren harrotasuna pantxineta da: hostorea, krema eta almendra.
