@@ -8,3 +8,5 @@ Parte 3 validada por Jon.
 Añadido a peces.py en la parte 4: conta(c,x,y,s,dirn,brazo,ph,k,pelo) hombre actual de pelo corto (gente() con k par sale con melena; conta con k=0 es Azpeitia, jersey rojo), falsa(c,x,y,L,rot,t) angula de imitación sin ojos, plato(c,x,y,s) cazuela de falsas desde arriba, lado(c,x,y,s,t) cazuela de perfil, txoko(c,t,z,n,arr) comedor de sociedad gastronómica, interior(c,t), avion(c,x,y,s,rot) y camino(c,[p1,curva,p2],k) ruta a trazos. En p4.py hay además monedas en pila (30 € frente a 1.000 €), mapa pequeño de Irura y fabrica. La parte 4 acaba en rojo con una flecha negra que sube: enlaza con «cuantas menos angulas, más se pagaba».
 Rótulos de la última palabra de una frase: adelantarlos con o=-.3 o más, o no se llegan a leer.
 Parte 4 validada por Jon.
+En p5.py hay además (dibujos solo de la parte 5): satelite, emisor, remolino, persona (angulero de hoy con farol), sabio en silueta y algas_mar. Para la miniatura sirven: remolino (0:14), dos calles con meta (1:42) y pantalla partida larva / angula en el río Oria (1:47).
+Parte 5 validada por Jon. Las 5 partes están validadas: falta el cierre.
