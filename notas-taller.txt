@@ -1,0 +1,3 @@
+Partes 2 a 5: importar los dibujos propios de este vídeo con `from peces import *` (en lugar de decor): angula(c,x,y,L,t,rot,dirn,a), anguila(c,x,y,L,t,rot,dirn,a), hondo(c,t) bajo el mar, rio(c,t,y) agua en corte, moneda, equis, sello(c,'TEXTO',x,y,z,a). En p1.py hay además Grecia, sabio, balanza y mapa del Adriático.
+Freud y Aristóteles: siluetas o figuras sin rasgos. Gente de época: vecino(k=2); gente() es actual.
+Guion validado por Jon con el nombre de Álvaro Azpeitia y el euskera tal cual.
