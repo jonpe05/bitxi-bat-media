@@ -10,3 +10,4 @@ Rótulos de la última palabra de una frase: adelantarlos con o=-.3 o más, o no
 Parte 4 validada por Jon.
 En p5.py hay además (dibujos solo de la parte 5): satelite, emisor, remolino, persona (angulero de hoy con farol), sabio en silueta y algas_mar. Para la miniatura sirven: remolino (0:14), dos calles con meta (1:42) y pantalla partida larva / angula en el río Oria (1:47).
 Parte 5 validada por Jon. Las 5 partes están validadas: falta el cierre.
+LOGO: parte1.mp4 a parte5.mp4 YA llevan el logo fijo arriba a la derecha (logo-fijo.png, 238x72 en x 1654, y 9). En el cierre, montar tal cual y NO volver a ponerlo, aunque la skill nueva lo ponga sola. Si se repite `final` de una parte, sale sin logo: superponer logo-fijo.png despues.

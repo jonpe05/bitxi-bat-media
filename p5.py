@@ -108,7 +108,7 @@ def solouna(c,t):
     z=1+.05*t;m=Atl(33*z,-46-1.2*t,33-.7*t);m.draw(c,1);islas(c,m);S=(-65,26.6);k=seg(t,0,1.1);[(lambda p:(c.drawCircle(p[0],p[1],11,P('paper',.8)),))(m.ruta(AZ,e,(-42,36+j),k)) for j,e in enumerate(((-54,29),(-52.5,27.2),(-53,25.4),(-55,24.2)))]
     K=.62*k+.38*seg(RELOJ.t,at(19,'llegó')-.3,at(19,'zona')+.3);q=skia.Path();[(q.moveTo if j==0 else q.lineTo)(*m.ruta(AZ,S,(-46,37),K*j/40)[:2]) for j in range(41)];c.drawPath(q,P('red',1,9));a=u(19,'zona',.5,-.2);x,y=m(S)
     if a>0: [c.drawArc(skia.Rect.MakeXYWH(x-130,y-90,260,180),i*30+t*12,18,False,P('amber',a,10)) for i in range(12)]
-    x1,y1,r=m.ruta(AZ,S,(-46,37),max(.03,K));anguila(c,x1,y1,190,t*2,r,1,1,'#59626B','#C9CDC6');label(c,'SOLO UNA',900,960,170,u(19,'solo',.4,-.1),'red');label(c,'LA ZONA DE SCHMIDT',130,1000 if 0 else 200,96,u(19,'schmidt',.4,-.2));x,y=m(AZ);label(c,'AZORES',x-60,y-60,56,seg(t,.1,.4))
+    x1,y1,r=m.ruta(AZ,S,(-46,37),max(.03,K));anguila(c,x1,y1,190,t*2,r,1,1,'#59626B','#C9CDC6');label(c,'SOLO UNA',900,960,170,u(19,'solo',.4,-.1),'red');label(c,'LA ZONA DE SCHMIDT',130,1000 if 0 else 200,96,u(19,'schmidt',.4,-.2));x,y=m(AZ);label(c,'AZORES',x-60,y+120,56,seg(t,.1,.4))
 def razon(c,t):
     b=math.sin(t*.9)*10;c.save();cam(c,1.06,960,640,dy=b);mar(c,t);ship(c,1560,700,.3,t) if 0 else vapor(c,1500,690,.5,t);c.restore();c.save();cam(c,1.03+.02*t,760,760);[rect(c,q,690,14,220,P('paper')) for q in range(20,1960,190)];rect(c,-60,680,2100,20,P('red'));rect(c,-60,780,2100,10,P('paper'));rect(c,-60,890,2100,260,P('#7A5A40'));[rect(c,-60,q,2100,5,P('wood',.7)) for q in(930,985,1050)];vecino(c,640,1010,2.7,2,0,1);c.restore();label(c,'SCHMIDT',930,250,120,seg(t,.05,.35));label(c,'TENÍA RAZÓN',930,490,170,u(20,'tenía',.4,-.1),'red')
 def ninada(c,t):
