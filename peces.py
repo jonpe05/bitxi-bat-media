@@ -69,11 +69,28 @@ class Atl:                                                     # mapa del Atlant
         a,b,m=s(a),s(b),s(m);f=lambda k:[(1-k)**2*a[i]+2*k*(1-k)*m[i]+k*k*b[i] for i in(0,1)];p,q=f(k),f(min(1,k+.02)) if k<.98 else f(1);o=f(max(0,k-.02));return p[0],p[1],math.degrees(math.atan2(q[1]-o[1],q[0]-o[0]))
     def punto(s,c,p,name,a,z=60,side=1,dy=0,cl='red'):
         if a>0: x,y=s(p);c.drawCircle(x,y,20*a,P('ink'));c.drawCircle(x,y,12*a,P(cl));label(c,name,x+50 if side>0 else x-ancho(name,z)-50,y+z*.36+dy,z,a)
-def angulero(c,t,k=1):                                         # orilla de noche: farol encendido con k
-    c.save();cam(c,1.02+.02*t,1240,700);grad(c,'#07090C','#1C2730',0,760);r=random.Random(4);[c.drawCircle(r.uniform(0,W),r.uniform(0,400),r.uniform(1,2.6),P('paper',.5)) for _ in range(80)]
-    for y,cl in((560,'#121c1e'),(680,'#0e1617')): q=skia.Path();q.moveTo(-20,1100);q.lineTo(-20,y);[q.quadTo(i*320+160,y-110,i*320+320,y+10) for i in range(7)];q.lineTo(2200,1100);q.close();c.drawPath(q,P(cl))
-    rio(c,t,790,'#14303A');[angula(c,-60+i*150+95*t,860+(i%4)*52,200,t+i,-3) for i in range(8)]
-    q=skia.Path();q.moveTo(1300,1100);q.cubicTo(1380,900,1420,770,1560,760);q.lineTo(1960,750);q.lineTo(1960,1100);q.close();c.drawPath(q,P('#1A231C'))
-    if k>0: glow(c,1370,600,560*ease(k),.55,'amber')
-    vecino(c,1640,772,1.75,2,0,-1);c.drawLine(1590,470,1370,500,P('wood',1,12));c.drawLine(1370,500,1370,540,P('ink',1,5));rrect(c,1338,540,64,92,10,P('ink'));rrect(c,1348,554,44,64,6,P('amber' if k>0 else 'night2'));c.drawLine(1338,540,1402,540,P('ink',1,10))
-    c.drawLine(1600,520,1290,770,P('wood',1,12));oval(c,1130,744,200,64,P('wood'));oval(c,1144,752,172,46,P('stone2'));[c.drawLine(1160+i*28,756,1160+i*28,794,P('wood',.6,3)) for i in range(6)];c.restore()
+# ---- añadido en la parte 3
+def lomas(c,ys=((560,'#121c1e'),(680,'#0e1617')),dx=0):       # montes en silueta
+    for y,cl in ys: q=skia.Path();q.moveTo(-60,1100);q.lineTo(-60,y);[q.quadTo(i*320+160+dx,y-110,i*320+320+dx,y+10) for i in range(-1,8)];q.lineTo(2300,1100);q.close();c.drawPath(q,P(cl))
+def cielo(c,n=90,arriba='#07090C',abajo='#1C2730'):           # noche con estrellas
+    grad(c,arriba,abajo,0,760);r=random.Random(4);[c.drawCircle(r.uniform(-40,W+40),r.uniform(-20,420),r.uniform(1,2.8),P('paper',.5)) for _ in range(n)]
+def farol(c,x,y,s=1,luz=1):                                   # cuelga de (x,y)
+    if luz>0: glow(c,x,y+100*s,430*s*luz,.5*luz)
+    c.save();c.translate(x,y);c.scale(s,s);c.drawCircle(0,14,14,P('ink',1,5));poly(c,[(-22,28),(22,28),(38,56),(-38,56)],P('ink'));rrect(c,-34,54,68,96,6,P('ink'));rrect(c,-25,62,50,78,5,P(mix('night2','amber',luz)));luz>0 and oval(c,-8,84,16,40,P('paper',luz));c.drawLine(0,60,0,144,P('ink',.7,4));rect(c,-42,146,84,14,P('ink'));c.restore()
+def cedazo(c,x,y,s=1,carga=0,t=0):                            # aro con red, visto de lado; centro en (x,y)
+    c.save();c.translate(x,y);c.scale(s,s);oval(c,-150,-48,300,96,P('wood'));oval(c,-132,-37,264,74,P('stone2'));[c.drawLine(-120+i*24,-34*(1-((i-5)/6)**2)**.5,-120+i*24,34*(1-((i-5)/6)**2)**.5,P('wood',.55,3)) for i in range(11)];[c.drawLine(-125,q,125,q,P('wood',.4,3)) for q in(-16,0,16)]
+    [angula(c,-60+(i%4)*40,-14+(i//4)*16,120,t*2+i,(-1)**i*9,(-1)**i,min(1,carga)) for i in range(int(12*carga+.01))];q=skia.Path();q.moveTo(-150,0);q.cubicTo(-145,66,145,66,150,0);q.lineTo(150,22);q.cubicTo(145,92,-145,92,-150,22);q.close();c.drawPath(q,P('#5a4030'));c.restore()
+def angulero(c,x,y,s=1,t=0,dirn=-1,luz=1,ph=0,k=2):           # pescador con farol y cedazo; pies en (x,y); s=1 mide 280
+    c.save();c.translate(x,y);c.scale(-dirn*s,s);vecino(c,0,0,1,k,ph,-1);b=math.sin(t*1.6)*4;c.drawLine(-28,-172,-155,-160,P('wood',1,7));farol(c,-155,-162,.52,luz);c.drawLine(-22,-144,-190,-6+b,P('wood',1,7));cedazo(c,-238,-2+b,.42);c.restore()
+def monton(c,x,y,w,h,n,t=0,sd=1):                             # montón de angulas; base en y
+    q=skia.Path();q.moveTo(x-w/2,y);q.cubicTo(x-w*.3,y-h*1.25,x+w*.3,y-h*1.25,x+w/2,y);q.close();c.save();c.drawPath(q,P('#B9B7A6'));c.clipPath(q,skia.ClipOp.kIntersect,True);r=random.Random(sd)
+    for i in range(n): f=r.uniform(-.5,.5);angula(c,x+f*w,y-r.uniform(0,1)*h*(1-(2*f)**2),r.uniform(.2,.3)*max(w,300),t*.6+i,r.uniform(-28,28),(-1)**i,1,'paper' if i%3 else '#D9D5C2')
+    c.restore()
+def cazuela(c,x,y,s=1,t=0,aceite=1,ajo=1,guin=1,ang=1):       # cazuela de barro desde arriba
+    c.save();c.translate(x,y);c.scale(s,s);c.drawCircle(12,22,330,P('ink',.35));rrect(c,-392,-46,784,92,40,P('#7E3F24'));c.drawCircle(0,0,330,P('#9C4F2C'));c.drawCircle(0,0,296,P('#6B3420'));c.drawCircle(0,0,284,P('#8A4527'));c.drawCircle(0,0,280*ease(aceite),P('#D9A441',.85))
+    c.save();o=skia.Path();o.addCircle(0,0,276);c.clipPath(o,skia.ClipOp.kIntersect,True);r=random.Random(8)
+    for i in range(int(70*ang)): a=r.uniform(0,6.28);d=230*r.uniform(0,1)**.5;angula(c,d*math.cos(a),d*math.sin(a),190,i,r.uniform(0,360),1,1,'paper',1,16)
+    c.restore();r=random.Random(5)
+    for i in range(9): a=i*.7+.3;d=95+(i%3)*68;ajo>i/9 and (oval(c,d*math.cos(a)-25,d*math.sin(a)-17,50,34,P('#C9A55A')),oval(c,d*math.cos(a)-20,d*math.sin(a)-13,40,25,P('#F1E2B4')))
+    for i in range(8): a=i*.8;d=60+(i%3)*80;guin>i/8 and (c.drawCircle(d*math.cos(a),d*math.sin(a),17,P('red',1,9)))
+    c.restore()

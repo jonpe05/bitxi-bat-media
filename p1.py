@@ -31,11 +31,11 @@ def cartel(c,x,y,s,a):
     if a>0: a=ease(a);c.save();c.translate(x,y+(1-a)*160);rect(c,-9,-190,18,220,P('wood'));w=ancho(s,60)+60;rrect(c,-w/2,-280,w,104,10,P('paper'));RELOJ.texto and text(c,s,0,-206,60,'ink',align='c');c.restore()
 def rios(c,t):
     c.save();cam(c,1.08,960,600,dx=-14*t+30);img(c,PRADO);[arbol(c,x,770,s) for x,s in((160,1),(880,.8),(1720,1.1))];c.restore()
-    for x,s,w in((430,'EBRO','ríos'),(1000,'LOIRA','ríos'),(1520,'TÁMESIS','ríos')): cartel(c,x,790,s,u(9,w,.4,-.7+(x-430)/1800))
-    rio(c,t);[anguila(c,(x+t*v)%2500-250,y,L,t+i) for i,(x,y,L,v) in enumerate(((200,880,520,90),(980,960,640,70),(1600,870,460,110)))];tit(c,'NO ES UN ANIMAL EXÓTICO',u(9,'exótico',.5,-.4))
+    for x,s,w in((430,'EBRO','ríos'),(1000,'LOIRA','ríos'),(1520,'TÁMESIS','ríos')): cartel(c,x,790,s,u(7,w,.4,-.7+(x-430)/1800))
+    rio(c,t);[anguila(c,(x+t*v)%2500-250,y,L,t+i) for i,(x,y,L,v) in enumerate(((200,880,520,90),(980,960,640,70),(1600,870,460,110)))];tit(c,'NO ES UN ANIMAL EXÓTICO',u(7,'exótico',.5,-.4))
 def casa(c,t):
     c.save();cam(c,1.05+.015*t,960,700);img(c,HOY,0,-130);gente(c,1240,850,1.05,0,0,-1);gente(c,1340,850,.95,3,0,-1);rect(c,0,846,W,60,P('stone'));rect(c,0,846,W,10,P('stone2'));rio(c,t,900);anguila(c,300+330*t,985,760,t);c.restore()
-    bocadillo(c,'¿AQUÍ?',1200,520,u(10,'cerca'))
+    bocadillo(c,'¿AQUÍ?',1200,520,u(8,'cerca'))
 def balanza(c,t):
     fondo(c);k=seg(t,.3,3.6);g=7*k-2;c.save();c.translate(960,0);poly(c,[(-120,960),(120,960),(20,900),(-20,900)],P('ink'));rect(c,-14,400,28,520,P('ink'));c.save();c.translate(0,400);c.rotate(g);rect(c,-520,-11,1040,22,P('ink'));c.restore();c.drawCircle(0,400,30,P('red'))
     for sg in(-1,1):
@@ -47,7 +47,7 @@ def balanza(c,t):
                 f=(t-.2-i*.13)/.35
                 if f>0: rw=(0,7,13,18,21,24);j=next(j for j in range(5) if i<rw[j+1]);n=rw[j+1]-rw[j];moneda(c,x+(i-rw[j]-(n-1)/2)*54,y+222-j*46-(1-min(1,f))**2*300)
         c.drawPath(q,P('green' if sg<0 else 'red'))
-    c.restore();tit(c,'¿POR QUÉ PAGAMOS TANTO',u(11,'pagamos'));tit(c,'POR UN PEZ CASI DESCONOCIDO?',u(11,'pez'),1)
+    c.restore();tit(c,'¿POR QUÉ PAGAMOS TANTO',u(9,'pagamos'));tit(c,'POR UN PEZ CASI DESCONOCIDO?',u(9,'pez'),1)
 def _grecia(c):
     grad(c,'#AFC6C4','#F3E6C6',0,800);c.drawCircle(1560,220,70,P('#F9F0D8'));rect(c,0,640,W,440,P('sea2'));poly(c,[(0,1080),(0,700),(500,660),(1250,690),(1500,860),(1920,900),(1920,1080)],P('#B9A777'));poly(c,[(0,1080),(0,900),(900,880),(1920,980),(1920,1080)],P('#9C8D60'))
     rect(c,90,660,860,30,P('stone'));rect(c,60,690,920,30,P('stone2'))
@@ -59,37 +59,37 @@ def sabio(c,x,y,s,t=0,sil=None):
     oval(c,-20,-266,42,48,P(Q('skin')));q=skia.Path();q.moveTo(-6,-234);q.lineTo(26,-238);q.cubicTo(30,-200,10,-176,-2,-190);q.close();c.drawPath(q,P(Q('#D8D3C6')));q=skia.Path();q.moveTo(-22,-226);q.cubicTo(-34,-284,26,-286,22,-258);q.lineTo(-4,-250);q.close();c.drawPath(q,P(Q('#D8D3C6')));a=math.sin(t*2)*4;c.drawLine(0,-190,46,-168+a,P(Q('paper'),1,20));c.drawLine(46,-168+a,78,-182+a,P(Q('skin'),1,13));c.restore()
 def grecia(c,t):
     c.save();cam(c,1.02+.012*t,1300,700);img(c,GRECIA);sabio(c,1130,960,1.75,t);oval(c,1330,930,460,90,P('roof'));oval(c,1350,936,420,62,P('sea'));c.save();q=skia.Path();q.addOval(skia.Rect.MakeXYWH(1350,936,420,62));q.addRect(skia.Rect.MakeXYWH(1300,700,560,265));c.clipPath(q);anguila(c,1560,942,330,t,-4,-1);c.restore();c.restore()
-    tit(c,'ARISTÓTELES',u(13,'aristóteles'));tit(c,'ANTIGUA GRECIA',u(13,'fijó'),1);bocadillo(c,['¿Y LOS HUEVOS?','¿Y LAS CRÍAS?'],1230,480,u(14,'encontraba'))
+    tit(c,'ARISTÓTELES',u(11,'aristóteles'));tit(c,'ANTIGUA GRECIA',u(11,'fijó'),1);bocadillo(c,['¿Y LOS HUEVOS?','¿Y LAS CRÍAS?'],1230,480,u(12,'encontraba'))
 def barro(c,t):
     grad(c,'#C9B98E','#EADFBF',0,700)
     for i,(x,h) in enumerate(((330,250),(720,330),(1130,290),(1540,350))):
         k=seg(t,.9+i*.3,1.9+i*.3);k>0 and anguila(c,x,760-h*k+240,560,t*1.4+i,-90+(-1)**i*8,1,1,amp=26)
     q=skia.Path();q.moveTo(-20,1100);q.lineTo(-20,760);[q.quadTo(i*240+120,700+(i%2)*60,i*240+240,760+math.sin(t+i)*5) for i in range(9)];q.lineTo(2200,1100);q.close();c.drawPath(q,P('#6B4B32'));q=skia.Path();q.moveTo(-20,1100);q.lineTo(-20,900);[q.quadTo(i*300+150,850,i*300+300,900) for i in range(7)];q.lineTo(2200,1100);q.close();c.drawPath(q,P('#573B27'))
     for i in range(12): f=(t*.7+i*.37)%1;x=90+i*160;oval(c,x-26*f,800-20*f+(i%3)*30,52*f,40*f,P('#8A6545',1-f))
-    label(c,'«NACEN DEL BARRO»',560,1000,130,u(15,'barro',.5,-.3),'red')
+    label(c,'«NACEN DEL BARRO»',560,1000,130,u(13,'barro',.5,-.3),'red')
 def siglos(c,t):
     fondo(c);k=seg(t,.1,3.6);x0,x1=300,1620;c.drawLine(x0,600,x0+(x1-x0)*k,600,P('ink',1,12))
     for i,(a,s) in enumerate((('SIGLO IV A. C.','DEL BARRO'),('SIGLO V','¿?'),('SIGLO XV','¿?'),('1876','¿?'))):
         x=x0+i*(x1-x0)/3;q=seg(t,.1+i*1.05,.5+i*1.05);c.drawCircle(x,600,26*q,P('ink'));c.drawCircle(x,600,15*q,P('red'))
         if RELOJ.texto: text(c,a,x,530,72,'ink',a=q,align='c');text(c,s,x,710,64 if i==0 else 100,'red',a=q,align='c')
-    anguila(c,x0-120+(x1-x0)*k,860,520,t*1.6);tit(c,'MÁS DE DOS MIL AÑOS SIN RESPUESTA',u(16,'siglos'))
+    anguila(c,x0-120+(x1-x0)*k,860,520,t*1.6);tit(c,'MÁS DE DOS MIL AÑOS SIN RESPUESTA',u(14,'siglos'))
 def encargo(c,t):
-    c.save();cam(c,1.02+.015*t);img(c,DESK);carta(c,1230,600,900,820,3);RELOJ.texto and text(c,'ENCARGO',70,150,96,'red');escribe(c,70,230,740,3,seg(t,.4,2.4),3,56);k=u(17,'estudiante');RELOJ.texto and (text(c,'ESTUDIANTE',70,470,80,'ink',a=k),text(c,'20 AÑOS',70,570,80,'ink',a=u(17,'veinte')));escribe(c,70,650,740,2,seg(t,3.6,5),5,56);c.restore();pluma(c,1700,900)
-    angula(c,430,860,440,t,-14);c.restore();RELOJ.texto and text(c,'1876',160,560,300,'paper',a=u(17,'mil' if 0 else '1876'))
+    c.save();cam(c,1.02+.015*t);img(c,DESK);carta(c,1230,600,900,820,3);RELOJ.texto and text(c,'ENCARGO',70,150,96,'red');escribe(c,70,230,740,3,seg(t,.4,2.4),3,56);k=u(15,'estudiante');RELOJ.texto and (text(c,'ESTUDIANTE',70,470,80,'ink',a=k),text(c,'20 AÑOS',70,570,80,'ink',a=u(15,'veinte')));escribe(c,70,650,740,2,seg(t,3.6,5),5,56);c.restore();pluma(c,1700,900)
+    angula(c,430,860,440,t,-14);c.restore();RELOJ.texto and text(c,'1876',160,560,300,'paper',a=u(15,'mil' if 0 else '1876'))
 def trieste(c,t):
     K=128+3*t;f=lambda p:(960+(p[0]-14.6)*.7*K,520-(p[1]-45.2)*K);c.drawPaint(P('sand'));r=random.Random(3)
     for i in range(26): x,y=f((r.uniform(6.5,14),r.uniform(46.1,47.3)));poly(c,[(x-30,y+18),(x,y-36),(x+30,y+18)],P('hill',.8));poly(c,[(x,y-36),(x+30,y+18),(x+5,y+18)],P('hill2',.8))
     for S in([(12.3,45.3),(13.1,45.65),(13.77,45.66),(13.5,45.2),(13.9,44.8),(14.4,45.3),(15.2,44.2),(16.4,43.5),(18.1,42.6),(19.4,41.9),(19.4,40.4),(20,37),(17,37),(16.9,40.4),(18.4,39.8),(18.5,40.2),(17,41.1),(16.2,41.8),(15.2,42.0),(14.2,42.5),(13.5,43.6),(12.4,44.3)],[(8.9,44.4),(10.2,43.9),(10.6,42.9),(12.2,41.7),(14.2,40.8),(15.7,40),(16,37),(0,37),(0,43.2),(6.5,43.1),(7.6,43.8)]): poly(c,[f(p) for p in S],P('#5E7F7F',1,22));poly(c,[f(p) for p in S],P('#3B585C'))
-    V=f((16.37,48.2));T=f((13.77,45.66));flecha(c,[V,(V[0]-60,V[1]+190),(T[0]+26,T[1]-18)],u(18,'destino',.9))
-    for (x,y),s,a,z in((V,'VIENA',1,60),(T,'TRIESTE',u(18,'trieste'),84)):
+    V=f((16.37,48.2));T=f((13.77,45.66));flecha(c,[V,(V[0]-60,V[1]+190),(T[0]+26,T[1]-18)],u(16,'destino',.9))
+    for (x,y),s,a,z in((V,'VIENA',1,60),(T,'TRIESTE',u(16,'trieste'),84)):
         if a>0: c.drawCircle(x,y,20*a,P('ink'));c.drawCircle(x,y,12*a,P('red'));w=ancho(s,z);label(c,s,x+56 if s=='VIENA' else x-w-60,y+z*.36,z,a)
-    k=u(18,'mar');x,y=f((15.55,43.05));RELOJ.texto and (c.save(),c.translate(x,y),c.rotate(38),text(c,'MAR ADRIÁTICO',0,0,54,'paper',a=k,align='c',track=3),c.restore())
+    k=u(16,'mar');x,y=f((15.55,43.05));RELOJ.texto and (c.save(),c.translate(x,y),c.rotate(38),text(c,'MAR ADRIÁTICO',0,0,54,'paper',a=k,align='c',track=3),c.restore())
 def mision(c,t):
     c.save();cam(c,1.04+.015*t,960,760);img(c,SALA);vecino(c,520,1010,2.1,2,0,1);mesa(c,1080,800,1240);[(rrect(c,x,680,70,120,12,P('paper',.3)),rect(c,x+6,730,58,66,P(q,.8)),rect(c,x+14,664,42,18,P('wood'))) for x,q in((1490,'green'),(1580,'amber'))]
-    rrect(c,760,776,640,26,12,P('paper'));anguila(c,1080,752,560,t*.4,0,1,amp=10);lupa(c,1080+130*math.sin(t*1.6),735,1.05);c.restore();tit(c,'MISIÓN:',u(19,'misión'));tit(c,'ENCONTRAR LOS TESTÍCULOS DE LA ANGUILA',u(19,'testículos',.6,-.4),1)
+    rrect(c,760,776,640,26,12,P('paper'));anguila(c,1080,752,560,t*.4,0,1,amp=10);lupa(c,1080+130*math.sin(t*1.6),735,1.05);c.restore();tit(c,'MISIÓN:',u(17,'misión'));tit(c,'ENCONTRAR LOS TESTÍCULOS DE LA ANGUILA',u(17,'testículos',.6,-.4),1)
 def cuatro(c,t):
-    img(c,DESK);n=1 if RELOJ.t<at(21) else 2 if RELOJ.t<at(21,'otra más') else 3
-    k=(RELOJ.t-at(22))/1.25
+    img(c,DESK);n=1 if RELOJ.t<at(19) else 2 if RELOJ.t<at(19,'otra más') else 3
+    k=(RELOJ.t-at(20))/1.25
     if k<0:
         for i in range(n): anguila(c,960,330+i*210,1000,t*.6+i*2,0,-1 if i%2 else 1,amp=22)
         RELOJ.texto and text(c,str(n),1700,980,300,'paper',align='c')
@@ -99,29 +99,23 @@ def cuatro(c,t):
         vel(c,.62*min(1,k*2));cuenta(c,400,min(1,k),'ANGUILAS ABIERTAS',620,420,de=3)
 def informe(c,t):
     c.save();cam(c,1.02+.015*t);img(c,DESK);carta(c,960,560,1060,900,-2);RELOJ.texto and text(c,'INFORME',90,160,110,'ink');escribe(c,90,260,860,9,seg(t,.1,3),7,62);c.restore();pluma(c,1640,840);c.restore()
-    sello(c,'¡ENCONTRADOS!',960,480,130,u(23,'encontrado',.3),'green');sello(c,'SIN CONFIRMAR',960,800,150,u(24,'confirmó',.3),'red',5)
+    sello(c,'¡ENCONTRADOS!',960,480,130,u(21,'encontrado',.3),'green');sello(c,'SIN CONFIRMAR',960,800,150,u(22,'confirmó',.3),'red',5)
 def adios(c,t):
     c.save();cam(c,1.09,960,700,dx=-16*t+20);img(c,SALA);mesa(c,560,800,760);[anguila(c,430+i*110,785-i*16,420,t*.3+i,0,1,amp=8) for i in range(3)];x=1000+190*t;vecino(c,x,1010,2,2,t*8,1);c.restore()
-    label(c,'OTROS MISTERIOS',1060,300,96,u(25,'otros'),'red');flecha(c,[(1240,400),(1480,400)],u(25,'misterios'),'paper')
+    label(c,'OTROS MISTERIOS',1060,300,96,u(23,'otros'),'red');flecha(c,[(1240,400),(1480,400)],u(23,'misterios'),'paper')
 def mente(c,t):
     fondo(c,'#D9CDAF');c.save();cam(c,1+.02*t,1080,540);q=skia.Path();q.moveTo(420,1100);q.cubicTo(450,960,440,900,380,800);q.cubicTo(250,560,330,190,680,180);q.cubicTo(960,180,1040,360,1010,480);q.lineTo(1080,610);q.quadTo(1080,645,1020,645);q.lineTo(1020,700);q.quadTo(1035,725,1005,745);q.quadTo(1030,770,1000,790);q.cubicTo(1000,880,930,890,850,870);q.cubicTo(820,930,850,1010,880,1100);q.close();c.drawPath(q,P('ink'))
     glow(c,670,440,300,.3,'amber');k=skia.Path()
     for i in range(150): a=i*.13+t*.9;r=230-i*1.45;p=(670+r*math.cos(a),440+r*.85*math.sin(a));k.moveTo(*p) if i==0 else k.lineTo(*p)
     c.drawPath(k,P('red',1,17));a=t*.9;x,y=670+230*math.cos(a),440+195*math.sin(a);c.drawCircle(x,y,17,P('red'));c.drawCircle(x,y-4,6,P('paper'));c.restore()
-    label(c,'LA MENTE HUMANA',1180,360,86,u(26,'mente'));label(c,'SIGMUND',1180,640,170,u(27,'sigmund'),'red');label(c,'FREUD',1180,890,170,u(27,'freud',.4,-.2),'red')
+    label(c,'LA MENTE HUMANA',1180,360,86,u(24,'mente'));label(c,'SIGMUND',1180,640,170,u(25,'sigmund'),'red');label(c,'FREUD',1180,890,170,u(25,'freud',.4,-.2),'red')
 def marcador(c,t):
     hondo(c,t,.8,'#0E5A3C','#062418');anguila(c,300+150*t,900,900,t,-3);rrect(c,310,230,1300,480,24,P('ink'));rect(c,958,260,4,420,P('paper',.3))
-    if RELOJ.texto: a=u(28,'aristóteles',.3);b=u(28,'freud',.3);text(c,'ANGUILA',635,340,84,'amber',align='c');text(c,'SABIOS',1285,340,84,'amber',align='c');n='2' if b>0 else '1' if a>0 else '0';p=b if b>0 else a;text(c,n,635,640,300*(1.25-.25*ease(p)) if p>0 else 300,'paper',align='c');text(c,'0',1285,640,300,'paper',align='c')
+    if RELOJ.texto: a=u(26,'aristóteles',.3);b=u(26,'freud',.3);text(c,'ANGUILA',635,340,84,'amber',align='c');text(c,'SABIOS',1285,340,84,'amber',align='c');n='2' if b>0 else '1' if a>0 else '0';p=b if b>0 else a;text(c,n,635,640,300*(1.25-.25*ease(p)) if p>0 else 300,'paper',align='c');text(c,'0',1285,640,300,'paper',align='c')
 def dentro(c,t):
-    hondo(c,t);anguila(c,960,580,1500,t*.7,0,1);lupa(c,820,570,2.1);equis(c,820,570,170,u(29,'dentro'));label(c,'DENTRO DEL PEZ, NO',150,260,96,u(29,'dentro'))
+    hondo(c,t);anguila(c,960,580,1500,t*.7,0,1);lupa(c,820,570,2.1);equis(c,820,570,170,u(27,'dentro'));label(c,'DENTRO DEL PEZ, NO',150,260,96,u(27,'dentro'))
 def oceano(c,t):
-    c.save();cam(c,1.35-.32*seg(t,0,2.4),960,640);mar(c,t);ship(c,1000+16*t,700,.62,t);anguila(c,560+30*t,930,460,t,0,1,.45,'#16272b','#16272b');c.restore();grande(c,'TODO UN OCÉANO','',u(30,'todo'),None,300,210,'ink')
-def farol(c,t):
-    c.save();cam(c,1.2+.02*t,1400,760,dx=-190);angulero(c,t,u(7,'pescaba',.7));c.restore();label(c,'RÍOS VASCOS',130,220,110,u(7,'ríos vascos'),'red')
-def falsa(c,t):
-    fondo(c);rect(c,956,280,8,640,P('stone2',.8));k=u(8,'alguien');angula(c,480,560,620,t,-4,1,1,'#6E726B');label(c,'LA AUTÉNTICA',285,860,84,u(8,'fue'))
-    if k>0: angula(c,1440,560,620,t+1,-4,1,2*k,'ink',0);RELOJ.texto and text(c,'?',1440,480,240,'red',a=k,align='c');label(c,'LA INVENTADA',1240,860,84,k,'red')
-    tit(c,'SE INVENTÓ AQUÍ',u(8,'atrevió'))
-SC=[(palma,1),(nadie,2),(luna,4),(huevos,5),(cria,6),(farol,7),(falsa,8),(rios,9),(casa,10),(balanza,11),(grecia,12),(barro,15),(siglos,16),(encargo,17),(trieste,18),(mision,19),(cuatro,20),(informe,23),(adios,25),(mente,26),(marcador,28),(dentro,29),(oceano,30)]
-MUS=[(1,'misterio'),(12,'curioso'),(26,'nada'),(28,'curioso')]
-SON=[('ding',(1,'mil euros')),('boom',3),('shot',(4,'cara'),0,.03),('pop',(6,'cría')),('swish',11),('pop',(15,'barro')),('swish',(18,'destino')),('pop',(19,'testículos')),('wood',(23,'encontrado')),('wood',(24,'confirmó')),('bell',(27,'freud')),('ding',(28,'aristóteles')),('ding',(28,'freud')),('boom',30),('swish',7),('pop',(8,'alguien'))]
+    c.save();cam(c,1.35-.32*seg(t,0,2.4),960,640);mar(c,t);ship(c,1000+16*t,700,.62,t);anguila(c,560+30*t,930,460,t,0,1,.45,'#16272b','#16272b');c.restore();grande(c,'TODO UN OCÉANO','',u(28,'todo'),None,300,210,'ink')
+SC=[(palma,1),(nadie,2),(luna,4),(huevos,5),(cria,6),(rios,7),(casa,8),(balanza,9),(grecia,10),(barro,13),(siglos,14),(encargo,15),(trieste,16),(mision,17),(cuatro,18),(informe,21),(adios,23),(mente,24),(marcador,26),(dentro,27),(oceano,28)]
+MUS=[(1,'misterio'),(10,'curioso'),(24,'nada'),(26,'curioso')]
+SON=[('ding',(1,'mil euros')),('boom',3),('shot',(4,'cara'),0,.03),('pop',(6,'cría')),('swish',9),('pop',(13,'barro')),('swish',(16,'destino')),('pop',(17,'testículos')),('wood',(21,'encontrado')),('wood',(22,'confirmó')),('bell',(25,'freud')),('ding',(26,'aristóteles')),('ding',(26,'freud')),('boom',28)]
