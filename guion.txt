@@ -15,10 +15,8 @@ Por dentro lleva goma enrollada a mano; por fuera, dos capas de piel de cabra.
 > Barrutik eskuz bildutako goma darama; kanpotik, ahuntz-larruzko bi geruza.
 Pesa casi el triple que una bola de golf.
 > Golf-pilota batek baino ia hiru aldiz gehiago pisatzen du.
-Es tan dura que, desde los años veinte, ha matado al menos a cuatro jugadores.
-> Hain da gogorra, ezen, hogeiko hamarkadatik, gutxienez lau jokalari hil dituen.
-Hoy se juega con casco.
-> Gaur egun kaskoarekin jokatzen da.
+Por algo se juega con casco.
+> Arrazoiren batengatik jokatzen da kaskoarekin.
 Recibe tal castigo que, según el libro Guinness, hay que cambiarle la piel tras quince minutos de juego. {Recibe tal castigo que, según el libro Guines, hay que cambiarle la piel tras quince minutos de juego.}
 > Hainbesteko zigorra jasotzen du, non, Guinness liburuaren arabera, hamabost minutu jokatu ondoren larrua aldatu behar zaion.
 [1.0]
