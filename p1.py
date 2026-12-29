@@ -57,7 +57,7 @@ def plan(c,t):
     if b>0: label(c,'UN LABORATORIO',650,760,86,b);tacha(c,630,732,ancho('UN LABORATORIO',86)+40,u(18,'laboratorio',.4,.3))
 def cocina(c,t):
     k=seg(RELOJ.t,at(20)-.2,at(20)+.6);c.save();cam(c,1.0+.25*k+.008*t,960-200*k,640+110*k);img(c,COC);horno(c,1290,1010,1.0,t,.8);tarta(c,420,652,.7,t);cocinero(c,820,1050,1.95,-1 if k>.5 else 1);c.restore()
-    tit(c,'LA COCINA DE UN BAR',u(19,'cocina'));bocadillo(c,'¿YO, AQUÍ?',800,500,u(20,'quería'),80)
+    tit(c,'LA COCINA DE UN BAR',u(19,'cocina'));bocadillo(c,'¿YO, AQUÍ?',830,425,u(20,'quería'),80)
 def suenos(c,t):
     grad(c,'#33525a','#16262b');c.save();cam(c,1.0+.02*t,960,900);cocinero(c,960,1130,2.1,1);c.restore();a=u(21,'electricidad');b=u(21,'misionero')
     for x,k in((480,a),(1440,b)):
@@ -85,7 +85,7 @@ NYC=cache(_ny)
 def nuevayork(c,t):
     k=u(26,'quitarle',1.0,.25);c.save();cam(c,1.0+.014*t,960,700);img(c,NYC);rect(c,0,900,W,180,P('#8a5d3b'));rect(c,0,900,W,14,P('#a47c55'));plato(c,960,960,1.9)
     x=960;gx=560*k;c.save();c.translate(x+gx,948);c.rotate(8*k);c.scale(1.9,1.9);poly(c,[(-150,-22),(140,-22),(140,8),(-150,8)],P('#A8743A'));[c.drawCircle(-130+i*28,-8+(i%2)*6,4,P('#7d5326')) for i in range(10)];c.restore();trozo(c,x,948-44*(1-k),1.9,t,.5*k,0,'#FBF3D8');c.restore()
-    tit(c,'TARTA DE NUEVA YORK',u(26,'tarta'));tag(c,'¿Y SI ESTO SOBRA?',1500,930,1390,700,seg(RELOJ.t,at(26,'quitarle')+.7,at(26,'quitarle')+1.1))
+    tit(c,'TARTA DE NUEVA YORK',u(26,'tarta'));tag(c,'¿Y SI ESTO SOBRA?',1470,930,1490,690,seg(RELOJ.t,at(26,'quitarle')+.7,at(26,'quitarle')+1.1))
 SC=[(fiesta,1),(secreto,3),(retrato,5),(errorr,9),(nombre,10),(mundo,11),(congela,12),(madrid,14),(valencia,15),(egipto,16),(plan,17),(cocina,19),(suenos,21),(vina,22),(donosti,23),(salto,24),(quien,25),(nuevayork,26)]
 MUS=[(1,'alegre'),(3,'curioso'),(10,'alegre'),(17,'curioso'),(24,'misterio')]
 SON=[('ding',(1,'jubiló')),('pop',(2,'propia')),('txala',3,-.1,.05),('pop',(6,'quemada')),('pop',(8,'galleta')),('swish',11,-.2),('pop',(13,None),.1),('ding',(14,'99')),('swish',15,-.2),('bell',(16,'teléfono'),0,.05),('pop',(18,'marca'),.4),('pop',(18,'laboratorio'),.4),('pop',(21,'misionero')),('swish',(24,'congeladores'),-.4),('wood',(26,'quitarle'),.4)]
