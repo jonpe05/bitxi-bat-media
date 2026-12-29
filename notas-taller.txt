@@ -9,3 +9,5 @@ Video 04 jai alai. Notas para los chats siguientes:
 - Parte 2 validada (29-12-2026). En p2.py hay mas dibujos que se pueden importar (from p2 import pel, PLAZA, cestaK, chica, cesto, tejido, TALLER, SAM, AFR, EUR): pel = pelotari de epoca con boina y la herramienta que se le pase; PLAZA = fronton de pueblo al aire libre; cestaK = cesta que crece; tejido = cesta a medio tejer. Melchor va de azul (#3C4A5A) y Gantxiki de marron (#7A6A4B).
 - SC solo admite numeros de frase enteros. m.pin(c,sitio,'NOMBRE',a,color,side,sz).
 - La parte 2 acaba con el mapa de Bizkaia y un «?» rojo donde esta Markina: la 3 puede empezar resolviendolo.
+- Parte 3 validada (29-12-2026). En p3.py hay mas dibujos que se pueden importar (from p3 import NEGRO, MURA, RUINA, no, moneda, accion, uni, MK, GK): NEGRO = cancha de Gernika de marmol negro; no = senal de prohibido; moneda = moneda plana; apertura(c,t) = fachada del Jai Alai de Gernika (usa los tiempos de la parte 3: copiarla, no importarla).
+- La parte 3 acaba con el mapa Miami -> Gernika y un «?» rojo: la 4 empieza respondiendo «Buscaba jugadores».
