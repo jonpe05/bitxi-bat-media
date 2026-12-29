@@ -1,0 +1,12 @@
+EL INVENTOR DE LA TARTA / NO QUERÍA SU TARTA
+1@7.6,1120 | El inventor de una de las tartas más copiadas del mundo no quería la suya en su fiesta de despedida.
+1@20.3 | Es la tarta de queso vasca, la que parece quemada.
+2@4 | Nació en un bar pequeño de San Sebastián.
+2@41,1080 | La base de galleta daba trabajo, así que la quitó.
+2@43.3 | Y subió el horno más de lo normal.
+3@19 | Cuando le pidieron la receta, él la envió.
+3@60.2 | En Japón, una cadena vendió un millón en tres días.
+5@42.6,1430 | Le ofrecieron franquicias, y dijo que no.
+5@95.2 | Su hijo pensó hasta en una estatua.
+1@13.2 | Pero su tarta favorita es otra. ¿Cuál?
+fin | El vídeo entero está en YouTube. Busca Bitxi Bat. {El vídeo entero está en YouTube. Busca Bichi Bat.}
