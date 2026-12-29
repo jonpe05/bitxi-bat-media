@@ -2,5 +2,7 @@ Video 04 jai alai. Notas para los chats siguientes:
 - Dibujos propios en jai.py: empezar pP.py con «from jai import *». Hay FRONTON, pelotari, cesta, casco, pelota, golf, estela, grada, cabezas, Usa (mapa), FRONTONES, MIAMIN, edificio (neon JAI ALAI, on=0 apagado), palmera, neon, lluvia, cruz.
 - tag(c,texto,x,y,tx,ty,a): el punto rojo va en (x,y) y el rotulo en (tx,ty).
 - Frase de las muertes por pelotazo, quitada del guion (solo Wikipedia).
-- La voz total suma 8:45; con el cierre, 8:55.
+- Guion cambiado el 29-12-2026 a peticion de Jon: Miami solo en la parte 4; partes 3 (Markina y Gernika) y 5 (actualidad y conclusion) centradas en el Pais Vasco. Validado por Jon. Voz de las partes 2 a 5 ya hecha.
 - En la parte 5 van personas reales (Zuback, Olazabal, Lopez, Goitiandia): siluetas o munecos sin parecido.
+- Parte 3: el bombardeo de 1937 se cuenta con sobriedad (ruinas, sin victimas ni aviones en accion); sin musica alegre ahi.
+- Parte 5: Erika Mugartegi tambien va como muneca sin parecido. La respuesta a la pregunta de la parte 1 (¿la mas rapida?) y la conclusion van al final.

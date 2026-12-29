@@ -134,13 +134,13 @@ La Universidad de la Pelota.
 No daba títulos: daba cestas.
 > Ez zuen titulurik ematen: saskiak ematen zituen.
 [1.1]
-A pocos kilómetros, en Gernika, la historia es más dura.
+A pocos kilómetros, en Gernika, la historia es más dura. {A pocos kilómetros, en Guernica, la historia es más dura.}
 > Kilometro gutxira, Gernikan, historia gogorragoa da.
 En 1925 estrenaron un frontón con suelo de asfalto, según se cuenta el primero del mundo. {En mil novecientos veinticinco estrenaron un frontón con suelo de asfalto, según se cuenta el primero del mundo.}
 > 1925ean asfaltozko zorua zuen frontoi bat estreinatu zuten, diotenez munduko lehena.
 Doce años después, el bombardeo de 1937 lo arrasó. {Doce años después, el bombardeo de mil novecientos treinta y siete lo arrasó.}
 > Hamabi urte geroago, 1937ko bonbardaketak suntsitu zuen.
-Gernika pasó veinticinco años sin frontón cubierto.
+Gernika pasó veinticinco años sin frontón cubierto. {Guernica pasó veinticinco años sin frontón cubierto.}
 > Gernikak hogeita bost urte eman zituen frontoi estalirik gabe.
 [1.0]
 Entonces los vecinos hicieron algo poco común.
@@ -250,7 +250,7 @@ Y en 2026, Gernika hizo un guiño a América: noches de quiniela, con apuestas d
 > Eta 2026an, Gernikak keinu bat egin zion Amerikari: kiniela-gauak, bi euroko apustuekin.
 Desde 2023, las mujeres tienen también su torneo de invierno, en Durango. {Desde dos mil veintitrés, las mujeres tienen también su torneo de invierno, en Durango.}
 > 2023tik, emakumeek ere badute neguko txapelketa, Durangon.
-Erika Mugartegi, de Markina, ya lo ha ganado tres veces.
+Erika Mugartegi, de Markina, ya lo ha ganado tres veces. {Erika Mugartegui, de Markina, ya lo ha ganado tres veces.}
 > Erika Mugartegik, Markinakoak, hiru aldiz irabazi du dagoeneko.
 La Federación de Bizkaia habla de un boom. {La Federación de Bizkaia habla de un bum.}
 > Bizkaiko Federazioak boom batez hitz egiten du.
