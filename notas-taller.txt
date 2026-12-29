@@ -3,3 +3,4 @@
 - Ayudas de dibujo reutilizables en p2.py y p3.py (lc, tx, pop_, fachada, maleta, NYC, mini, tienda, ESTB, LON, TOKB...).
 - "Hong Kong" (v46.wav) y "Otaegui" sin u (v47.wav) ya estan corregidas en t4.json: no repetir la voz. Truco: el fonetico entre barras funciona, p. ej. /otaˈeɣi/.
 - Parte 4 validada. Dibujos reutilizables en p4.py: pasteleria, pantx, movil, balanza, resto, palmera, mochi, helado, cartel.
+- Parte 5 validada. Dibujos nuevos en p5.py: choco (tarta de chocolate), campana, corona, estatua, sara, ismael, mikel, llave, instrumento.
