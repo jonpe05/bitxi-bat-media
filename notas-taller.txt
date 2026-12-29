@@ -6,3 +6,6 @@ Video 04 jai alai. Notas para los chats siguientes:
 - En la parte 5 van personas reales (Zuback, Olazabal, Lopez, Goitiandia): siluetas o munecos sin parecido.
 - Parte 3: el bombardeo de 1937 se cuenta con sobriedad (ruinas, sin victimas ni aviones en accion); sin musica alegre ahi.
 - Parte 5: Erika Mugartegi tambien va como muneca sin parecido. La respuesta a la pregunta de la parte 1 (¿la mas rapida?) y la conclusion van al final.
+- Parte 2 validada (29-12-2026). En p2.py hay mas dibujos que se pueden importar (from p2 import pel, PLAZA, cestaK, chica, cesto, tejido, TALLER, SAM, AFR, EUR): pel = pelotari de epoca con boina y la herramienta que se le pase; PLAZA = fronton de pueblo al aire libre; cestaK = cesta que crece; tejido = cesta a medio tejer. Melchor va de azul (#3C4A5A) y Gantxiki de marron (#7A6A4B).
+- SC solo admite numeros de frase enteros. m.pin(c,sitio,'NOMBRE',a,color,side,sz).
+- La parte 2 acaba con el mapa de Bizkaia y un «?» rojo donde esta Markina: la 3 puede empezar resolviendolo.
