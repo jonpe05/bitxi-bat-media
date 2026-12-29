@@ -21,8 +21,8 @@ Parece un error de cocina.
 > Sukaldeko akats bat dirudi.
 Es la tarta de queso vasca, la que medio mundo llama tarta quemada.
 > Euskal gazta-tarta da, mundu erdiak tarta errea deitzen duena.
-Pero se come en Tokio, en Estambul, en Nueva York y en Buenos Aires.
-> Baina Tokion, Istanbulen, New Yorken eta Buenos Airesen jaten da.
+Y se come en Tokio, en Estambul, en Nueva York y en Buenos Aires.
+> Eta Tokion, Istanbulen, New Yorken eta Buenos Airesen jaten da.
 En diciembre de 2026, Mercadona vende una versión congelada, con turrón y en tarrina. {En diciembre de dos mil veintiséis, Mercadona vende una versión congelada, con turrón y en tarrina.}
 > 2026ko abenduan, Mercadonak bertsio izoztu bat saltzen du, turroiarekin eta ontzi txikian.
 Cuesta 5,70 euros. {Cuesta cinco euros con setenta.}
@@ -96,8 +96,8 @@ Lo normal es hornear una tarta de queso con calor suave.
 > Normalena gazta-tarta bat bero leunarekin labekatzea da.
 Esta recibe un golpe de calor mucho más fuerte.
 > Honek askoz bero-kolpe handiagoa jasotzen du.
-Porque el calor entra desde fuera.
-> Beroa kanpotik sartzen delako.
+Y el calor entra desde fuera.
+> Eta beroa kanpotik sartzen da.
 Arriba y en los bordes, el azúcar y las proteínas se doran.
 > Goian eta ertzetan, azukrea eta proteinak gorritu egiten dira.
 En el centro, el huevo apenas empieza a cuajar.
