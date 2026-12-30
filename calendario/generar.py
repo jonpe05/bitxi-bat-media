@@ -10,6 +10,7 @@ TZ = ZoneInfo("Europe/Madrid")
 CHECK_DELAY = 5            # minutes after each post
 STORY_LEAD = 15            # minutes of notice before each story
 MORNING, EVENING = "08:45", "21:00"
+RAW = "https://raw.githubusercontent.com/jonpe05/bitxi-bat-media/main/"
 
 
 def read(name, required):
@@ -68,22 +69,28 @@ def build():
 
     for p in read("publicaciones.csv", ["fecha", "hora", "titulo", "redes"]):
         kind = p.get("tipo") or "Publicación"
-        days[p["at"].date()].append((p["at"], f"{p['hora']} {kind}: {p['titulo']} ({p['redes']})"))
+        days[p["at"].date()].append((p["at"], f"{p['hora']} {p['titulo']}",
+                                     f"{p['hora']} {kind}: {p['titulo']} ({p['redes']})", p.get("video")))
         add("post", p["at"] + timedelta(minutes=CHECK_DELAY),
             f"✅ ¿Se ha subido? {p['titulo']}", f"{kind} de las {p['hora']} en {p['redes']}.")
 
     for h in read("historias.csv", ["fecha", "hora", "titulo"]):
         auto = h.get("modo", "").lower() == "auto"
+        image = h.get("boceto") or h.get("archivo")
         days[h["at"].date()].append(
-            (h["at"], f"{h['hora']} Historia{' (sale sola)' if auto else ' A MANO'}: {h['titulo']}"))
+            (h["at"], f"{h['hora']} Historia: {h['titulo']}",
+             f"{h['hora']} Historia{' (sale sola)' if auto else ' A MANO'}: {h['titulo']}",
+             RAW + image if image else ""))
         add("story", h["at"], ("✅ Historia programada, sale sola: " if auto else "📲 SUBE LA HISTORIA: ") + h["titulo"],
             "\n".join(x for x in (h.get("archivo"), h.get("nota")) if x), STORY_LEAD)
 
     for day, items in days.items():
-        text = "\n".join(t for _, t in sorted(items))
+        items.sort(key=lambda i: i[0])
+        text = "\n".join(i[2] for i in items)
+        links = "\n\n".join("\n".join(x for x in i[2:] if x) for i in items)
         add("today", local(str(day), MORNING), f"☀️ Bitxi Bat hoy: {len(items)} por salir", text)
         add("review", local(str(day - timedelta(days=1)), EVENING),
-            f"🔎 Revisa lo de mañana: {len(items)} por salir", text)
+            f"🔎 Revisa lo de mañana ({len(items)}): " + " · ".join(i[1] for i in items), links)
 
     head = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Bitxi Bat//Calendario//ES",
             "CALSCALE:GREGORIAN", "X-WR-CALNAME:Bitxi Bat", "X-WR-TIMEZONE:Europe/Madrid",
