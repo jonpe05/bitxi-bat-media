@@ -861,6 +861,20 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:post-20270128-2050@bitxibat
+DTSTAMP:20270128T195000Z
+DTSTART:20270128T195000Z
+DTEND:20270128T200000Z
+SUMMARY:✅ ¿Se ha subido? Un cesto de fruta y una pelota a 302 km/h
+DESCRIPTION:Reel de las 20:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Un cesto de fruta y una pelota a 302 km/h
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:post-20270201-1150@bitxibat
 DTSTAMP:20270201T105000Z
 DTSTART:20270201T105000Z
@@ -871,6 +885,21 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:✅ ¿Se ha subido? Los hombres que despiertan la tierra
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20261230-1300@bitxibat
+DTSTAMP:20261230T120000Z
+DTSTART:20261230T120000Z
+DTEND:20261230T121000Z
+SUMMARY:📲 SUBE LA HISTORIA: Tarta de queso: líquida o cuajada
+DESCRIPTION:calendario/imagenes/1-tarta.jpg\nEncuesta: ¿Cómo te gusta? 
+ / Líquida por dentro / Bien cuajada
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: Tarta de queso: líquida o cuajada
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -889,50 +918,92 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:story-20261231-1500@bitxibat
+DTSTAMP:20261231T140000Z
+DTSTART:20261231T140000Z
+DTEND:20261231T141000Z
+SUMMARY:📲 SUBE LA HISTORIA: ¿Cuál salvas?
+DESCRIPTION:calendario/imagenes/4-encuesta.jpg\nEncuesta: ¿Con cuál te 
+ quedas? / El euskera / El kalimotxo / Los pintxos / La cuadrilla
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: ¿Cuál salvas?
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20261231-1900@bitxibat
+DTSTAMP:20261231T180000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T181000Z
+SUMMARY:📲 SUBE LA HISTORIA: El agua nueva de Nochevieja (5 seguidas)
+DESCRIPTION:calendario/imagenes/2-agua-1.jpg\nSin sticker. Subir en orden
+  de 2-agua-1.jpg a 2-agua-5.jpg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: El agua nueva de Nochevieja (5 seguida
+ s)
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270101-1300@bitxibat
+DTSTAMP:20270101T120000Z
+DTSTART:20270101T120000Z
+DTEND:20270101T121000Z
+SUMMARY:📲 SUBE LA HISTORIA: Habéis salvado…
+DESCRIPTION:calendario/imagenes/5-salvado.jpg\nRellenar los 5 huecos con 
+ comentarios del reel. Caja de preguntas: ¿Cuál falta?
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: Habéis salvado…
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270102-1230@bitxibat
+DTSTAMP:20270102T113000Z
+DTSTART:20270102T113000Z
+DTEND:20270102T114000Z
+SUMMARY:📲 SUBE LA HISTORIA: Ocho apellidos vascos: la pregunta
+DESCRIPTION:calendario/imagenes/3-apellidos-1.jpg\nEncuesta: ¿Tú qué d
+ ices? / Verdad / Cuento
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: Ocho apellidos vascos: la pregunta
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270102-1850@bitxibat
+DTSTAMP:20270102T175000Z
+DTSTART:20270102T175000Z
+DTEND:20270102T180000Z
+SUMMARY:📲 SUBE LA HISTORIA: Ocho apellidos vascos: el veredicto
+DESCRIPTION:calendario/imagenes/3-apellidos-2.jpg\nSticker de enlace al r
+ eel. Texto: Ver el reel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: Ocho apellidos vascos: el veredicto
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:today-20261230-0845@bitxibat
 DTSTAMP:20261230T074500Z
 DTSTART:20261230T074500Z
 DTEND:20261230T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
-DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
- 4:30 Short: La semana que tenía tres días (YouTube)\n18:45 Reel: La ta
- rta de queso que copió el mundo (Instagram + TikTok)\n20:30 Short: Si t
- e llamas Javier\, tu nombre es vasco (YouTube)
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:review-20261229-2100@bitxibat
-DTSTAMP:20261229T200000Z
-DTSTART:20261229T200000Z
-DTEND:20261229T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 4 por salir
-DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
- 4:30 Short: La semana que tenía tres días (YouTube)\n18:45 Reel: La ta
- rta de queso que copió el mundo (Instagram + TikTok)\n20:30 Short: Si t
- e llamas Javier\, tu nombre es vasco (YouTube)
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:today-20261231-0845@bitxibat
-DTSTAMP:20261231T074500Z
-DTSTART:20261231T074500Z
-DTEND:20261231T075500Z
 SUMMARY:☀️ Bitxi Bat hoy: 5 por salir
-DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
- kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
-  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n18:45 R
- eel: El kalimotxo nació de un desastre (Instagram + TikTok)\n20:30 Shor
- t: La tarta de queso que copió el mundo (YouTube)
+DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
+ 3:00 Historia A MANO: Tarta de queso: líquida o cuajada\n14:30 Short: L
+ a semana que tenía tres días (YouTube)\n18:45 Reel: La tarta de queso 
+ que copió el mundo (Instagram + TikTok)\n20:30 Short: Si te llamas Javi
+ er\, tu nombre es vasco (YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -941,16 +1012,16 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:review-20261230-2100@bitxibat
-DTSTAMP:20261230T200000Z
-DTSTART:20261230T200000Z
-DTEND:20261230T201000Z
+UID:review-20261229-2100@bitxibat
+DTSTAMP:20261229T200000Z
+DTSTART:20261229T200000Z
+DTEND:20261229T201000Z
 SUMMARY:🔎 Revisa lo de mañana: 5 por salir
-DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
- kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
-  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n18:45 R
- eel: El kalimotxo nació de un desastre (Instagram + TikTok)\n20:30 Shor
- t: La tarta de queso que copió el mundo (YouTube)
+DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
+ 3:00 Historia A MANO: Tarta de queso: líquida o cuajada\n14:30 Short: L
+ a semana que tenía tres días (YouTube)\n18:45 Reel: La tarta de queso 
+ que copió el mundo (Instagram + TikTok)\n20:30 Short: Si te llamas Javi
+ er\, tu nombre es vasco (YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -959,19 +1030,60 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:today-20261231-0845@bitxibat
+DTSTAMP:20261231T074500Z
+DTSTART:20261231T074500Z
+DTEND:20261231T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 7 por salir
+DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
+ kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
+  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n15:00 H
+ istoria A MANO: ¿Cuál salvas?\n18:45 Reel: El kalimotxo nació de un d
+ esastre (Instagram + TikTok)\n19:00 Historia A MANO: El agua nueva de No
+ chevieja (5 seguidas)\n20:30 Short: La tarta de queso que copió el mund
+ o (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 7 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20261230-2100@bitxibat
+DTSTAMP:20261230T200000Z
+DTSTART:20261230T200000Z
+DTEND:20261230T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 7 por salir
+DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
+ kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
+  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n15:00 H
+ istoria A MANO: ¿Cuál salvas?\n18:45 Reel: El kalimotxo nació de un d
+ esastre (Instagram + TikTok)\n19:00 Historia A MANO: El agua nueva de No
+ chevieja (5 seguidas)\n20:30 Short: La tarta de queso que copió el mund
+ o (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 7 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:today-20270101-0845@bitxibat
 DTSTAMP:20270101T074500Z
 DTSTART:20270101T074500Z
 DTEND:20270101T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 5 por salir
 DESCRIPTION:11:45 Reel: «Silueta» es un apellido vasco (Instagram + Tik
- Tok)\n14:30 Short: El kalimotxo nació de un desastre (YouTube)\n18:45 R
- eel: Una mano de bronce de hace 2.000 años (Instagram + TikTok)\n20:30 
- Short: Una mano de bronce de hace 2.000 años (YouTube)
+ Tok)\n13:00 Historia A MANO: Habéis salvado…\n14:30 Short: El kalimot
+ xo nació de un desastre (YouTube)\n18:45 Reel: Una mano de bronce de ha
+ ce 2.000 años (Instagram + TikTok)\n20:30 Short: Una mano de bronce de 
+ hace 2.000 años (YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 5 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -980,15 +1092,16 @@ UID:review-20261231-2100@bitxibat
 DTSTAMP:20261231T200000Z
 DTSTART:20261231T200000Z
 DTEND:20261231T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 4 por salir
+SUMMARY:🔎 Revisa lo de mañana: 5 por salir
 DESCRIPTION:11:45 Reel: «Silueta» es un apellido vasco (Instagram + Tik
- Tok)\n14:30 Short: El kalimotxo nació de un desastre (YouTube)\n18:45 R
- eel: Una mano de bronce de hace 2.000 años (Instagram + TikTok)\n20:30 
- Short: Una mano de bronce de hace 2.000 años (YouTube)
+ Tok)\n13:00 Historia A MANO: Habéis salvado…\n14:30 Short: El kalimot
+ xo nació de un desastre (YouTube)\n18:45 Reel: Una mano de bronce de ha
+ ce 2.000 años (Instagram + TikTok)\n20:30 Short: Una mano de bronce de 
+ hace 2.000 años (YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
+DESCRIPTION:🔎 Revisa lo de mañana: 5 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -997,14 +1110,15 @@ UID:today-20270102-0845@bitxibat
 DTSTAMP:20270102T074500Z
 DTSTART:20270102T074500Z
 DTEND:20270102T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
 DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
- k + YouTube)\n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instag
- ram + TikTok + YouTube)
+ k + YouTube)\n12:30 Historia A MANO: Ocho apellidos vascos: la pregunta\
+ n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instagram + TikTok 
+ + YouTube)\n18:50 Historia A MANO: Ocho apellidos vascos: el veredicto
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1013,14 +1127,15 @@ UID:review-20270101-2100@bitxibat
 DTSTAMP:20270101T200000Z
 DTSTART:20270101T200000Z
 DTEND:20270101T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana: 4 por salir
 DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
- k + YouTube)\n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instag
- ram + TikTok + YouTube)
+ k + YouTube)\n12:30 Historia A MANO: Ocho apellidos vascos: la pregunta\
+ n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instagram + TikTok 
+ + YouTube)\n18:50 Historia A MANO: Ocho apellidos vascos: el veredicto
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1803,6 +1918,36 @@ DTSTART:20270126T200000Z
 DTEND:20270126T201000Z
 SUMMARY:🔎 Revisa lo de mañana: 1 por salir
 DESCRIPTION:11:45 Reel: La monja alférez (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270128-0845@bitxibat
+DTSTAMP:20270128T074500Z
+DTSTART:20270128T074500Z
+DTEND:20270128T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:20:45 Reel: Un cesto de fruta y una pelota a 302 km/h (Instag
+ ram + TikTok)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270127-2100@bitxibat
+DTSTAMP:20270127T200000Z
+DTSTART:20270127T200000Z
+DTEND:20270127T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:20:45 Reel: Un cesto de fruta y una pelota a 302 km/h (Instag
+ ram + TikTok)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
