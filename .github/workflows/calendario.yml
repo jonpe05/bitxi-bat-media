@@ -1,0 +1,35 @@
+name: Calendario Bitxi Bat
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "calendario/*.csv"
+      - "calendario/generar.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendario
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # Only the calendar folder: the repo is full of videos.
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: calendario
+      - run: python3 calendario/generar.py
+      - name: Save the calendar if it changed
+        run: |
+          git add calendario/bitxi-bat.ics
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiza el calendario"
+          git pull --rebase origin main
+          git push

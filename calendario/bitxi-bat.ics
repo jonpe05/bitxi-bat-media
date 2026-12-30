@@ -1,0 +1,1843 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bitxi Bat//Calendario//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Bitxi Bat
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:post-20261230-1150@bitxibat
+DTSTAMP:20261230T105000Z
+DTSTART:20261230T105000Z
+DTEND:20261230T110000Z
+SUMMARY:✅ ¿Se ha subido? De dónde viene «guiri»
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? De dónde viene «guiri»
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261230-1435@bitxibat
+DTSTAMP:20261230T133500Z
+DTSTART:20261230T133500Z
+DTEND:20261230T134500Z
+SUMMARY:✅ ¿Se ha subido? La semana que tenía tres días
+DESCRIPTION:Short de las 14:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La semana que tenía tres días
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261230-1850@bitxibat
+DTSTAMP:20261230T175000Z
+DTSTART:20261230T175000Z
+DTEND:20261230T180000Z
+SUMMARY:✅ ¿Se ha subido? La tarta de queso que copió el mundo
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La tarta de queso que copió el mundo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261230-2035@bitxibat
+DTSTAMP:20261230T193500Z
+DTSTART:20261230T193500Z
+DTEND:20261230T194500Z
+SUMMARY:✅ ¿Se ha subido? Si te llamas Javier\, tu nombre es vasco
+DESCRIPTION:Short de las 20:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Si te llamas Javier\, tu nombre es vasco
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261231-1150@bitxibat
+DTSTAMP:20261231T105000Z
+DTSTART:20261231T105000Z
+DTEND:20261231T110000Z
+SUMMARY:✅ ¿Se ha subido? Solo puedes salvar una cosa vasca
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Solo puedes salvar una cosa vasca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261231-1435@bitxibat
+DTSTAMP:20261231T133500Z
+DTSTART:20261231T133500Z
+DTEND:20261231T134500Z
+SUMMARY:✅ ¿Se ha subido? El hombre que levantó 329 kilos
+DESCRIPTION:Short de las 14:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El hombre que levantó 329 kilos
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261231-1850@bitxibat
+DTSTAMP:20261231T175000Z
+DTSTART:20261231T175000Z
+DTEND:20261231T180000Z
+SUMMARY:✅ ¿Se ha subido? El kalimotxo nació de un desastre
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El kalimotxo nació de un desastre
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20261231-2035@bitxibat
+DTSTAMP:20261231T193500Z
+DTSTART:20261231T193500Z
+DTEND:20261231T194500Z
+SUMMARY:✅ ¿Se ha subido? La tarta de queso que copió el mundo
+DESCRIPTION:Short de las 20:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La tarta de queso que copió el mundo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270101-1150@bitxibat
+DTSTAMP:20270101T105000Z
+DTSTART:20270101T105000Z
+DTEND:20270101T110000Z
+SUMMARY:✅ ¿Se ha subido? «Silueta» es un apellido vasco
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? «Silueta» es un apellido vasco
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270101-1435@bitxibat
+DTSTAMP:20270101T133500Z
+DTSTART:20270101T133500Z
+DTEND:20270101T134500Z
+SUMMARY:✅ ¿Se ha subido? El kalimotxo nació de un desastre
+DESCRIPTION:Short de las 14:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El kalimotxo nació de un desastre
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270101-1850@bitxibat
+DTSTAMP:20270101T175000Z
+DTSTART:20270101T175000Z
+DTEND:20270101T180000Z
+SUMMARY:✅ ¿Se ha subido? Una mano de bronce de hace 2.000 años
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Una mano de bronce de hace 2.000 años
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270101-2035@bitxibat
+DTSTAMP:20270101T193500Z
+DTSTART:20270101T193500Z
+DTEND:20270101T194500Z
+SUMMARY:✅ ¿Se ha subido? Una mano de bronce de hace 2.000 años
+DESCRIPTION:Short de las 20:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Una mano de bronce de hace 2.000 años
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270102-1150@bitxibat
+DTSTAMP:20270102T105000Z
+DTSTART:20270102T105000Z
+DTEND:20270102T110000Z
+SUMMARY:✅ ¿Se ha subido? El pintxo con nombre de actriz
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El pintxo con nombre de actriz
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270102-1850@bitxibat
+DTSTAMP:20270102T175000Z
+DTSTART:20270102T175000Z
+DTEND:20270102T180000Z
+SUMMARY:✅ ¿Se ha subido? ¿Todos tenemos ocho apellidos vascos?
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? ¿Todos tenemos ocho apellidos vascos?
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270103-1150@bitxibat
+DTSTAMP:20270103T105000Z
+DTSTART:20270103T105000Z
+DTEND:20270103T110000Z
+SUMMARY:✅ ¿Se ha subido? La cascada más alta de España no tiene agua
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La cascada más alta de España no tiene 
+ agua
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270103-1850@bitxibat
+DTSTAMP:20270103T175000Z
+DTSTART:20270103T175000Z
+DTEND:20270103T180000Z
+SUMMARY:✅ ¿Se ha subido? El barco que vuelve a Canadá
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El barco que vuelve a Canadá
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270104-1435@bitxibat
+DTSTAMP:20270104T133500Z
+DTSTART:20270104T133500Z
+DTEND:20270104T134500Z
+SUMMARY:✅ ¿Se ha subido? «Silueta» es un apellido vasco
+DESCRIPTION:Short de las 14:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? «Silueta» es un apellido vasco
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270104-1850@bitxibat
+DTSTAMP:20270104T175000Z
+DTSTART:20270104T175000Z
+DTEND:20270104T180000Z
+SUMMARY:✅ ¿Se ha subido? El diablo que quiso aprender euskera
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El diablo que quiso aprender euskera
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270105-1850@bitxibat
+DTSTAMP:20270105T175000Z
+DTSTART:20270105T175000Z
+DTEND:20270105T180000Z
+SUMMARY:✅ ¿Se ha subido? El exitazo de Beethoven sobre Vitoria
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El exitazo de Beethoven sobre Vitoria
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270106-1150@bitxibat
+DTSTAMP:20270106T105000Z
+DTSTART:20270106T105000Z
+DTEND:20270106T110000Z
+SUMMARY:✅ ¿Se ha subido? De pistolas a bicicletas
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? De pistolas a bicicletas
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270106-1850@bitxibat
+DTSTAMP:20270106T175000Z
+DTSTART:20270106T175000Z
+DTEND:20270106T180000Z
+SUMMARY:✅ ¿Se ha subido? Por qué el Athletic es rojiblanco
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Por qué el Athletic es rojiblanco
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270107-1150@bitxibat
+DTSTAMP:20270107T105000Z
+DTSTART:20270107T105000Z
+DTEND:20270107T110000Z
+SUMMARY:✅ ¿Se ha subido? Quemaron Donostia los que venían a liberarla
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Quemaron Donostia los que venían a liber
+ arla
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270107-1605@bitxibat
+DTSTAMP:20270107T150500Z
+DTSTART:20270107T150500Z
+DTEND:20270107T151500Z
+SUMMARY:✅ ¿Se ha subido? La ciudad que quemaron sus propios aliados | 
+ San Sebastián 1813
+DESCRIPTION:Vídeo largo de las 16:00 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La ciudad que quemaron sus propios aliado
+ s | San Sebastián 1813
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270107-1850@bitxibat
+DTSTAMP:20270107T175000Z
+DTSTART:20270107T175000Z
+DTEND:20270107T180000Z
+SUMMARY:✅ ¿Se ha subido? Basajaun y el robo del trigo
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Basajaun y el robo del trigo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270108-1150@bitxibat
+DTSTAMP:20270108T105000Z
+DTSTART:20270108T105000Z
+DTEND:20270108T110000Z
+SUMMARY:✅ ¿Se ha subido? El puente de Bilbao que resbala
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El puente de Bilbao que resbala
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270108-1850@bitxibat
+DTSTAMP:20270108T175000Z
+DTSTART:20270108T175000Z
+DTEND:20270108T180000Z
+SUMMARY:✅ ¿Se ha subido? El acantilado que cuenta el fin de los dinosa
+ urios
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El acantilado que cuenta el fin de los di
+ nosaurios
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270109-1150@bitxibat
+DTSTAMP:20270109T105000Z
+DTSTART:20270109T105000Z
+DTEND:20270109T110000Z
+SUMMARY:✅ ¿Se ha subido? La palabra que vacía una sidrería
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La palabra que vacía una sidrería
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270109-1850@bitxibat
+DTSTAMP:20270109T175000Z
+DTSTART:20270109T175000Z
+DTEND:20270109T180000Z
+SUMMARY:✅ ¿Se ha subido? De dónde viene «guiri»
+DESCRIPTION:Short de las 18:45 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? De dónde viene «guiri»
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270110-1150@bitxibat
+DTSTAMP:20270110T105000Z
+DTSTART:20270110T105000Z
+DTEND:20270110T110000Z
+SUMMARY:✅ ¿Se ha subido? Los árboles que hablan euskera
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Los árboles que hablan euskera
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270110-1850@bitxibat
+DTSTAMP:20270110T175000Z
+DTSTART:20270110T175000Z
+DTEND:20270110T180000Z
+SUMMARY:✅ ¿Se ha subido? La flor que frena a las brujas
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La flor que frena a las brujas
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270111-1850@bitxibat
+DTSTAMP:20270111T175000Z
+DTSTART:20270111T175000Z
+DTEND:20270111T180000Z
+SUMMARY:✅ ¿Se ha subido? El idioma vasco-islandés
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El idioma vasco-islandés
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270112-1850@bitxibat
+DTSTAMP:20270112T175000Z
+DTSTART:20270112T175000Z
+DTEND:20270112T180000Z
+SUMMARY:✅ ¿Se ha subido? ¿En Bilbao siempre llueve?
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? ¿En Bilbao siempre llueve?
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270113-1150@bitxibat
+DTSTAMP:20270113T105000Z
+DTSTART:20270113T105000Z
+DTEND:20270113T110000Z
+SUMMARY:✅ ¿Se ha subido? Los clubes de la cocina vasca
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Los clubes de la cocina vasca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270113-1850@bitxibat
+DTSTAMP:20270113T175000Z
+DTSTART:20270113T175000Z
+DTEND:20270113T180000Z
+SUMMARY:✅ ¿Se ha subido? Había que avisar a las abejas
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Había que avisar a las abejas
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270114-1605@bitxibat
+DTSTAMP:20270114T150500Z
+DTSTART:20270114T150500Z
+DTEND:20270114T151500Z
+SUMMARY:✅ ¿Se ha subido? Inventó la tarta que copia medio mundo… y 
+ prefiere otra
+DESCRIPTION:Vídeo largo de las 16:00 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Inventó la tarta que copia medio mundo
+ … y prefiere otra
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270114-1850@bitxibat
+DTSTAMP:20270114T175000Z
+DTSTART:20270114T175000Z
+DTEND:20270114T180000Z
+SUMMARY:✅ ¿Se ha subido? La mentira del bacalao al pil-pil
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La mentira del bacalao al pil-pil
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270114-2050@bitxibat
+DTSTAMP:20270114T195000Z
+DTSTART:20270114T195000Z
+DTEND:20270114T200000Z
+SUMMARY:✅ ¿Se ha subido? El inventor que no quería su tarta
+DESCRIPTION:Reel de las 20:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El inventor que no quería su tarta
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270115-1150@bitxibat
+DTSTAMP:20270115T105000Z
+DTSTART:20270115T105000Z
+DTEND:20270115T110000Z
+SUMMARY:✅ ¿Se ha subido? Las brujas que no eran brujas
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Las brujas que no eran brujas
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270115-1850@bitxibat
+DTSTAMP:20270115T175000Z
+DTSTART:20270115T175000Z
+DTEND:20270115T180000Z
+SUMMARY:✅ ¿Se ha subido? Una pelota a 305 km/h
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Una pelota a 305 km/h
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270116-1150@bitxibat
+DTSTAMP:20270116T105000Z
+DTSTART:20270116T105000Z
+DTEND:20270116T110000Z
+SUMMARY:✅ ¿Se ha subido? El puente que cruza coches colgando
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El puente que cruza coches colgando
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270116-1850@bitxibat
+DTSTAMP:20270116T175000Z
+DTSTART:20270116T175000Z
+DTEND:20270116T180000Z
+SUMMARY:✅ ¿Se ha subido? ¿Verdad o cuento? Nos lo gastamos todo en co
+ mer
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? ¿Verdad o cuento? Nos lo gastamos todo e
+ n comer
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270117-1150@bitxibat
+DTSTAMP:20270117T105000Z
+DTSTART:20270117T105000Z
+DTEND:20270117T110000Z
+SUMMARY:✅ ¿Se ha subido? Mari\, la dama de Anboto
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Mari\, la dama de Anboto
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270117-1850@bitxibat
+DTSTAMP:20270117T175000Z
+DTSTART:20270117T175000Z
+DTEND:20270117T180000Z
+SUMMARY:✅ ¿Se ha subido? El idioma sin familia
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El idioma sin familia
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270118-1850@bitxibat
+DTSTAMP:20270118T175000Z
+DTSTART:20270118T175000Z
+DTEND:20270118T180000Z
+SUMMARY:✅ ¿Se ha subido? El queso que sabe a humo por accidente
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El queso que sabe a humo por accidente
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270119-1150@bitxibat
+DTSTAMP:20270119T105000Z
+DTSTART:20270119T105000Z
+DTEND:20270119T110000Z
+SUMMARY:✅ ¿Se ha subido? Por qué Donostia toca barriles
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Por qué Donostia toca barriles
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270119-1850@bitxibat
+DTSTAMP:20270119T175000Z
+DTSTART:20270119T175000Z
+DTEND:20270119T180000Z
+SUMMARY:✅ ¿Se ha subido? Lo que pasa esta noche a las 00:00
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Lo que pasa esta noche a las 00:00
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270120-1150@bitxibat
+DTSTAMP:20270120T105000Z
+DTSTART:20270120T105000Z
+DTEND:20270120T110000Z
+SUMMARY:✅ ¿Se ha subido? Angulas a 1.000 € el kilo
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Angulas a 1.000 € el kilo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270120-1850@bitxibat
+DTSTAMP:20270120T175000Z
+DTSTART:20270120T175000Z
+DTEND:20270120T180000Z
+SUMMARY:✅ ¿Se ha subido? ¿Verdad o cuento? Los patateros de Vitoria
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? ¿Verdad o cuento? Los patateros de Vitor
+ ia
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270121-1605@bitxibat
+DTSTAMP:20270121T150500Z
+DTSTART:20270121T150500Z
+DTEND:20270121T151500Z
+SUMMARY:✅ ¿Se ha subido? El pez de 1.000 € que nadie ha visto nacer
+DESCRIPTION:Vídeo largo de las 16:00 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El pez de 1.000 € que nadie ha visto na
+ cer
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270121-1850@bitxibat
+DTSTAMP:20270121T175000Z
+DTSTART:20270121T175000Z
+DTEND:20270121T180000Z
+SUMMARY:✅ ¿Se ha subido? Tartalo\, el cíclope vasco
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Tartalo\, el cíclope vasco
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270121-2050@bitxibat
+DTSTAMP:20270121T195000Z
+DTSTART:20270121T195000Z
+DTEND:20270121T200000Z
+SUMMARY:✅ ¿Se ha subido? Freud abrió 400 anguilas
+DESCRIPTION:Reel de las 20:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Freud abrió 400 anguilas
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270122-1150@bitxibat
+DTSTAMP:20270122T105000Z
+DTSTART:20270122T105000Z
+DTEND:20270122T110000Z
+SUMMARY:✅ ¿Se ha subido? Salieron unos 240 y volvieron 18
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Salieron unos 240 y volvieron 18
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270122-1850@bitxibat
+DTSTAMP:20270122T175000Z
+DTSTART:20270122T175000Z
+DTEND:20270122T180000Z
+SUMMARY:✅ ¿Se ha subido? El verbo que cambia según a quién hablas
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El verbo que cambia según a quién habla
+ s
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270123-1150@bitxibat
+DTSTAMP:20270123T105000Z
+DTSTART:20270123T105000Z
+DTEND:20270123T110000Z
+SUMMARY:✅ ¿Se ha subido? En euskera se cuenta de 20 en 20
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? En euskera se cuenta de 20 en 20
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270123-1850@bitxibat
+DTSTAMP:20270123T175000Z
+DTSTART:20270123T175000Z
+DTEND:20270123T180000Z
+SUMMARY:✅ ¿Se ha subido? La piedra de Urkiola para encontrar pareja
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La piedra de Urkiola para encontrar parej
+ a
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270124-1150@bitxibat
+DTSTAMP:20270124T105000Z
+DTSTART:20270124T105000Z
+DTEND:20270124T110000Z
+SUMMARY:✅ ¿Se ha subido? El suelo que respira en Donostia
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? El suelo que respira en Donostia
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270124-1850@bitxibat
+DTSTAMP:20270124T175000Z
+DTSTART:20270124T175000Z
+DTEND:20270124T180000Z
+SUMMARY:✅ ¿Se ha subido? ¿Verdad o cuento? El agua de Bilbao
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? ¿Verdad o cuento? El agua de Bilbao
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270125-1850@bitxibat
+DTSTAMP:20270125T175000Z
+DTSTART:20270125T175000Z
+DTEND:20270125T180000Z
+SUMMARY:✅ ¿Se ha subido? Tirar de la cuerda fue olímpico
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Tirar de la cuerda fue olímpico
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270126-1850@bitxibat
+DTSTAMP:20270126T175000Z
+DTSTART:20270126T175000Z
+DTEND:20270126T180000Z
+SUMMARY:✅ ¿Se ha subido? La gula se inventó mirando un vídeo
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La gula se inventó mirando un vídeo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270127-1150@bitxibat
+DTSTAMP:20270127T105000Z
+DTSTART:20270127T105000Z
+DTEND:20270127T110000Z
+SUMMARY:✅ ¿Se ha subido? La monja alférez
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La monja alférez
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270201-1150@bitxibat
+DTSTAMP:20270201T105000Z
+DTSTART:20270201T105000Z
+DTEND:20270201T110000Z
+SUMMARY:✅ ¿Se ha subido? Los hombres que despiertan la tierra
+DESCRIPTION:Reel de las 11:45 en Instagram + TikTok + YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Los hombres que despiertan la tierra
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20261231-1150@bitxibat
+DTSTAMP:20261231T105000Z
+DTSTART:20261231T105000Z
+DTEND:20261231T110000Z
+SUMMARY:✅ Historia\, sale sola: Solo puedes salvar una cosa vasca
+DESCRIPTION:historia-79-reel.jpg\nProgramada en Metricool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ Historia\, sale sola: Solo puedes salvar una cosa vasca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20261230-0845@bitxibat
+DTSTAMP:20261230T074500Z
+DTSTART:20261230T074500Z
+DTEND:20261230T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
+DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
+ 4:30 Short: La semana que tenía tres días (YouTube)\n18:45 Reel: La ta
+ rta de queso que copió el mundo (Instagram + TikTok)\n20:30 Short: Si t
+ e llamas Javier\, tu nombre es vasco (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20261229-2100@bitxibat
+DTSTAMP:20261229T200000Z
+DTSTART:20261229T200000Z
+DTEND:20261229T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 4 por salir
+DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
+ 4:30 Short: La semana que tenía tres días (YouTube)\n18:45 Reel: La ta
+ rta de queso que copió el mundo (Instagram + TikTok)\n20:30 Short: Si t
+ e llamas Javier\, tu nombre es vasco (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20261231-0845@bitxibat
+DTSTAMP:20261231T074500Z
+DTSTART:20261231T074500Z
+DTEND:20261231T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 5 por salir
+DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
+ kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
+  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n18:45 R
+ eel: El kalimotxo nació de un desastre (Instagram + TikTok)\n20:30 Shor
+ t: La tarta de queso que copió el mundo (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 5 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20261230-2100@bitxibat
+DTSTAMP:20261230T200000Z
+DTSTART:20261230T200000Z
+DTEND:20261230T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 5 por salir
+DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
+ kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
+  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n18:45 R
+ eel: El kalimotxo nació de un desastre (Instagram + TikTok)\n20:30 Shor
+ t: La tarta de queso que copió el mundo (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 5 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270101-0845@bitxibat
+DTSTAMP:20270101T074500Z
+DTSTART:20270101T074500Z
+DTEND:20270101T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
+DESCRIPTION:11:45 Reel: «Silueta» es un apellido vasco (Instagram + Tik
+ Tok)\n14:30 Short: El kalimotxo nació de un desastre (YouTube)\n18:45 R
+ eel: Una mano de bronce de hace 2.000 años (Instagram + TikTok)\n20:30 
+ Short: Una mano de bronce de hace 2.000 años (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20261231-2100@bitxibat
+DTSTAMP:20261231T200000Z
+DTSTART:20261231T200000Z
+DTEND:20261231T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 4 por salir
+DESCRIPTION:11:45 Reel: «Silueta» es un apellido vasco (Instagram + Tik
+ Tok)\n14:30 Short: El kalimotxo nació de un desastre (YouTube)\n18:45 R
+ eel: Una mano de bronce de hace 2.000 años (Instagram + TikTok)\n20:30 
+ Short: Una mano de bronce de hace 2.000 años (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270102-0845@bitxibat
+DTSTAMP:20270102T074500Z
+DTSTART:20270102T074500Z
+DTEND:20270102T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
+ k + YouTube)\n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instag
+ ram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270101-2100@bitxibat
+DTSTAMP:20270101T200000Z
+DTSTART:20270101T200000Z
+DTEND:20270101T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
+ k + YouTube)\n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instag
+ ram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270103-0845@bitxibat
+DTSTAMP:20270103T074500Z
+DTSTART:20270103T074500Z
+DTEND:20270103T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: La cascada más alta de España no tiene agua (In
+ stagram + TikTok + YouTube)\n18:45 Reel: El barco que vuelve a Canadá (
+ Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270102-2100@bitxibat
+DTSTAMP:20270102T200000Z
+DTSTART:20270102T200000Z
+DTEND:20270102T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: La cascada más alta de España no tiene agua (In
+ stagram + TikTok + YouTube)\n18:45 Reel: El barco que vuelve a Canadá (
+ Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270104-0845@bitxibat
+DTSTAMP:20270104T074500Z
+DTSTART:20270104T074500Z
+DTEND:20270104T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:14:30 Short: «Silueta» es un apellido vasco (YouTube)\n18:4
+ 5 Reel: El diablo que quiso aprender euskera (Instagram + TikTok + YouTu
+ be)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270103-2100@bitxibat
+DTSTAMP:20270103T200000Z
+DTSTART:20270103T200000Z
+DTEND:20270103T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:14:30 Short: «Silueta» es un apellido vasco (YouTube)\n18:4
+ 5 Reel: El diablo que quiso aprender euskera (Instagram + TikTok + YouTu
+ be)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270105-0845@bitxibat
+DTSTAMP:20270105T074500Z
+DTSTART:20270105T074500Z
+DTEND:20270105T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: El exitazo de Beethoven sobre Vitoria (Instagram 
+ + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270104-2100@bitxibat
+DTSTAMP:20270104T200000Z
+DTSTART:20270104T200000Z
+DTEND:20270104T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:18:45 Reel: El exitazo de Beethoven sobre Vitoria (Instagram 
+ + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270106-0845@bitxibat
+DTSTAMP:20270106T074500Z
+DTSTART:20270106T074500Z
+DTEND:20270106T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: De pistolas a bicicletas (Instagram + TikTok + Yo
+ uTube)\n18:45 Reel: Por qué el Athletic es rojiblanco (Instagram + TikT
+ ok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270105-2100@bitxibat
+DTSTAMP:20270105T200000Z
+DTSTART:20270105T200000Z
+DTEND:20270105T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: De pistolas a bicicletas (Instagram + TikTok + Yo
+ uTube)\n18:45 Reel: Por qué el Athletic es rojiblanco (Instagram + TikT
+ ok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270107-0845@bitxibat
+DTSTAMP:20270107T074500Z
+DTSTART:20270107T074500Z
+DTEND:20270107T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 3 por salir
+DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
+ stagram + TikTok)\n16:00 Vídeo largo: La ciudad que quemaron sus propio
+ s aliados | San Sebastián 1813 (YouTube)\n18:45 Reel: Basajaun y el rob
+ o del trigo (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 3 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270106-2100@bitxibat
+DTSTAMP:20270106T200000Z
+DTSTART:20270106T200000Z
+DTEND:20270106T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 3 por salir
+DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
+ stagram + TikTok)\n16:00 Vídeo largo: La ciudad que quemaron sus propio
+ s aliados | San Sebastián 1813 (YouTube)\n18:45 Reel: Basajaun y el rob
+ o del trigo (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 3 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270108-0845@bitxibat
+DTSTAMP:20270108T074500Z
+DTSTART:20270108T074500Z
+DTEND:20270108T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: El puente de Bilbao que resbala (Instagram + TikT
+ ok + YouTube)\n18:45 Reel: El acantilado que cuenta el fin de los dinosa
+ urios (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270107-2100@bitxibat
+DTSTAMP:20270107T200000Z
+DTSTART:20270107T200000Z
+DTEND:20270107T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: El puente de Bilbao que resbala (Instagram + TikT
+ ok + YouTube)\n18:45 Reel: El acantilado que cuenta el fin de los dinosa
+ urios (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270109-0845@bitxibat
+DTSTAMP:20270109T074500Z
+DTSTART:20270109T074500Z
+DTEND:20270109T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: La palabra que vacía una sidrería (Instagram + 
+ TikTok + YouTube)\n18:45 Short: De dónde viene «guiri» (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270108-2100@bitxibat
+DTSTAMP:20270108T200000Z
+DTSTART:20270108T200000Z
+DTEND:20270108T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: La palabra que vacía una sidrería (Instagram + 
+ TikTok + YouTube)\n18:45 Short: De dónde viene «guiri» (YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270110-0845@bitxibat
+DTSTAMP:20270110T074500Z
+DTSTART:20270110T074500Z
+DTEND:20270110T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Los árboles que hablan euskera (Instagram + TikT
+ ok + YouTube)\n18:45 Reel: La flor que frena a las brujas (Instagram + T
+ ikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270109-2100@bitxibat
+DTSTAMP:20270109T200000Z
+DTSTART:20270109T200000Z
+DTEND:20270109T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Los árboles que hablan euskera (Instagram + TikT
+ ok + YouTube)\n18:45 Reel: La flor que frena a las brujas (Instagram + T
+ ikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270111-0845@bitxibat
+DTSTAMP:20270111T074500Z
+DTSTART:20270111T074500Z
+DTEND:20270111T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: El idioma vasco-islandés (Instagram + TikTok + Y
+ ouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270110-2100@bitxibat
+DTSTAMP:20270110T200000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:18:45 Reel: El idioma vasco-islandés (Instagram + TikTok + Y
+ ouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270112-0845@bitxibat
+DTSTAMP:20270112T074500Z
+DTSTART:20270112T074500Z
+DTEND:20270112T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: ¿En Bilbao siempre llueve? (Instagram + TikTok +
+  YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270111-2100@bitxibat
+DTSTAMP:20270111T200000Z
+DTSTART:20270111T200000Z
+DTEND:20270111T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:18:45 Reel: ¿En Bilbao siempre llueve? (Instagram + TikTok +
+  YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270113-0845@bitxibat
+DTSTAMP:20270113T074500Z
+DTSTART:20270113T074500Z
+DTEND:20270113T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Los clubes de la cocina vasca (Instagram + TikTok
+  + YouTube)\n18:45 Reel: Había que avisar a las abejas (Instagram + Tik
+ Tok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270112-2100@bitxibat
+DTSTAMP:20270112T200000Z
+DTSTART:20270112T200000Z
+DTEND:20270112T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Los clubes de la cocina vasca (Instagram + TikTok
+  + YouTube)\n18:45 Reel: Había que avisar a las abejas (Instagram + Tik
+ Tok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270114-0845@bitxibat
+DTSTAMP:20270114T074500Z
+DTSTART:20270114T074500Z
+DTEND:20270114T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 3 por salir
+DESCRIPTION:16:00 Vídeo largo: Inventó la tarta que copia medio mundo
+ … y prefiere otra (YouTube)\n18:45 Reel: La mentira del bacalao al pil
+ -pil (Instagram + TikTok + YouTube)\n20:45 Reel: El inventor que no quer
+ ía su tarta (Instagram + TikTok)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 3 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270113-2100@bitxibat
+DTSTAMP:20270113T200000Z
+DTSTART:20270113T200000Z
+DTEND:20270113T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 3 por salir
+DESCRIPTION:16:00 Vídeo largo: Inventó la tarta que copia medio mundo
+ … y prefiere otra (YouTube)\n18:45 Reel: La mentira del bacalao al pil
+ -pil (Instagram + TikTok + YouTube)\n20:45 Reel: El inventor que no quer
+ ía su tarta (Instagram + TikTok)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 3 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270115-0845@bitxibat
+DTSTAMP:20270115T074500Z
+DTSTART:20270115T074500Z
+DTEND:20270115T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Las brujas que no eran brujas (Instagram + TikTok
+  + YouTube)\n18:45 Reel: Una pelota a 305 km/h (Instagram + TikTok + You
+ Tube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270114-2100@bitxibat
+DTSTAMP:20270114T200000Z
+DTSTART:20270114T200000Z
+DTEND:20270114T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Las brujas que no eran brujas (Instagram + TikTok
+  + YouTube)\n18:45 Reel: Una pelota a 305 km/h (Instagram + TikTok + You
+ Tube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270116-0845@bitxibat
+DTSTAMP:20270116T074500Z
+DTSTART:20270116T074500Z
+DTEND:20270116T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: El puente que cruza coches colgando (Instagram + 
+ TikTok + YouTube)\n18:45 Reel: ¿Verdad o cuento? Nos lo gastamos todo e
+ n comer (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270115-2100@bitxibat
+DTSTAMP:20270115T200000Z
+DTSTART:20270115T200000Z
+DTEND:20270115T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: El puente que cruza coches colgando (Instagram + 
+ TikTok + YouTube)\n18:45 Reel: ¿Verdad o cuento? Nos lo gastamos todo e
+ n comer (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270117-0845@bitxibat
+DTSTAMP:20270117T074500Z
+DTSTART:20270117T074500Z
+DTEND:20270117T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Mari\, la dama de Anboto (Instagram + TikTok + Yo
+ uTube)\n18:45 Reel: El idioma sin familia (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270116-2100@bitxibat
+DTSTAMP:20270116T200000Z
+DTSTART:20270116T200000Z
+DTEND:20270116T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Mari\, la dama de Anboto (Instagram + TikTok + Yo
+ uTube)\n18:45 Reel: El idioma sin familia (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270118-0845@bitxibat
+DTSTAMP:20270118T074500Z
+DTSTART:20270118T074500Z
+DTEND:20270118T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: El queso que sabe a humo por accidente (Instagram
+  + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270117-2100@bitxibat
+DTSTAMP:20270117T200000Z
+DTSTART:20270117T200000Z
+DTEND:20270117T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:18:45 Reel: El queso que sabe a humo por accidente (Instagram
+  + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270119-0845@bitxibat
+DTSTAMP:20270119T074500Z
+DTSTART:20270119T074500Z
+DTEND:20270119T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Por qué Donostia toca barriles (Instagram + TikT
+ ok + YouTube)\n18:45 Reel: Lo que pasa esta noche a las 00:00 (Instagram
+  + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270118-2100@bitxibat
+DTSTAMP:20270118T200000Z
+DTSTART:20270118T200000Z
+DTEND:20270118T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Por qué Donostia toca barriles (Instagram + TikT
+ ok + YouTube)\n18:45 Reel: Lo que pasa esta noche a las 00:00 (Instagram
+  + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270120-0845@bitxibat
+DTSTAMP:20270120T074500Z
+DTSTART:20270120T074500Z
+DTEND:20270120T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Angulas a 1.000 € el kilo (Instagram + TikTok +
+  YouTube)\n18:45 Reel: ¿Verdad o cuento? Los patateros de Vitoria (Inst
+ agram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270119-2100@bitxibat
+DTSTAMP:20270119T200000Z
+DTSTART:20270119T200000Z
+DTEND:20270119T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Angulas a 1.000 € el kilo (Instagram + TikTok +
+  YouTube)\n18:45 Reel: ¿Verdad o cuento? Los patateros de Vitoria (Inst
+ agram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270121-0845@bitxibat
+DTSTAMP:20270121T074500Z
+DTSTART:20270121T074500Z
+DTEND:20270121T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 3 por salir
+DESCRIPTION:16:00 Vídeo largo: El pez de 1.000 € que nadie ha visto na
+ cer (YouTube)\n18:45 Reel: Tartalo\, el cíclope vasco (Instagram + TikT
+ ok + YouTube)\n20:45 Reel: Freud abrió 400 anguilas (Instagram + TikTok
+ )
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 3 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270120-2100@bitxibat
+DTSTAMP:20270120T200000Z
+DTSTART:20270120T200000Z
+DTEND:20270120T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 3 por salir
+DESCRIPTION:16:00 Vídeo largo: El pez de 1.000 € que nadie ha visto na
+ cer (YouTube)\n18:45 Reel: Tartalo\, el cíclope vasco (Instagram + TikT
+ ok + YouTube)\n20:45 Reel: Freud abrió 400 anguilas (Instagram + TikTok
+ )
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 3 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270122-0845@bitxibat
+DTSTAMP:20270122T074500Z
+DTSTART:20270122T074500Z
+DTEND:20270122T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: Salieron unos 240 y volvieron 18 (Instagram + Tik
+ Tok + YouTube)\n18:45 Reel: El verbo que cambia según a quién hablas (
+ Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270121-2100@bitxibat
+DTSTAMP:20270121T200000Z
+DTSTART:20270121T200000Z
+DTEND:20270121T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: Salieron unos 240 y volvieron 18 (Instagram + Tik
+ Tok + YouTube)\n18:45 Reel: El verbo que cambia según a quién hablas (
+ Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270123-0845@bitxibat
+DTSTAMP:20270123T074500Z
+DTSTART:20270123T074500Z
+DTEND:20270123T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: En euskera se cuenta de 20 en 20 (Instagram + Tik
+ Tok + YouTube)\n18:45 Reel: La piedra de Urkiola para encontrar pareja (
+ Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270122-2100@bitxibat
+DTSTAMP:20270122T200000Z
+DTSTART:20270122T200000Z
+DTEND:20270122T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: En euskera se cuenta de 20 en 20 (Instagram + Tik
+ Tok + YouTube)\n18:45 Reel: La piedra de Urkiola para encontrar pareja (
+ Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270124-0845@bitxibat
+DTSTAMP:20270124T074500Z
+DTSTART:20270124T074500Z
+DTEND:20270124T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:11:45 Reel: El suelo que respira en Donostia (Instagram + Tik
+ Tok + YouTube)\n18:45 Reel: ¿Verdad o cuento? El agua de Bilbao (Instag
+ ram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270123-2100@bitxibat
+DTSTAMP:20270123T200000Z
+DTSTART:20270123T200000Z
+DTEND:20270123T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:11:45 Reel: El suelo que respira en Donostia (Instagram + Tik
+ Tok + YouTube)\n18:45 Reel: ¿Verdad o cuento? El agua de Bilbao (Instag
+ ram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270125-0845@bitxibat
+DTSTAMP:20270125T074500Z
+DTSTART:20270125T074500Z
+DTEND:20270125T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: Tirar de la cuerda fue olímpico (Instagram + Tik
+ Tok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270124-2100@bitxibat
+DTSTAMP:20270124T200000Z
+DTSTART:20270124T200000Z
+DTEND:20270124T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:18:45 Reel: Tirar de la cuerda fue olímpico (Instagram + Tik
+ Tok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270126-0845@bitxibat
+DTSTAMP:20270126T074500Z
+DTSTART:20270126T074500Z
+DTEND:20270126T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: La gula se inventó mirando un vídeo (Instagram 
+ + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270125-2100@bitxibat
+DTSTAMP:20270125T200000Z
+DTSTART:20270125T200000Z
+DTEND:20270125T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:18:45 Reel: La gula se inventó mirando un vídeo (Instagram 
+ + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270127-0845@bitxibat
+DTSTAMP:20270127T074500Z
+DTSTART:20270127T074500Z
+DTEND:20270127T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:11:45 Reel: La monja alférez (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270126-2100@bitxibat
+DTSTAMP:20270126T200000Z
+DTSTART:20270126T200000Z
+DTEND:20270126T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:11:45 Reel: La monja alférez (Instagram + TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:today-20270201-0845@bitxibat
+DTSTAMP:20270201T074500Z
+DTSTART:20270201T074500Z
+DTEND:20270201T075500Z
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:11:45 Reel: Los hombres que despiertan la tierra (Instagram +
+  TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:review-20270131-2100@bitxibat
+DTSTAMP:20270131T200000Z
+DTSTART:20270131T200000Z
+DTEND:20270131T201000Z
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:11:45 Reel: Los hombres que despiertan la tierra (Instagram +
+  TikTok + YouTube)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
