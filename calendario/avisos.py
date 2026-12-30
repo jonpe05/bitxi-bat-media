@@ -6,7 +6,7 @@ Needs JIRA_EMAIL, JIRA_TOKEN (scope read:jira-work), GIST_ID and GIST_TOKEN (gis
 import base64
 import json
 import os
-import sys
+import re
 import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta
@@ -32,6 +32,8 @@ def send(service, url, body, authorization, method="POST"):
             return json.load(response)
     except urllib.error.HTTPError as e:
         raise SystemExit(f"ERROR: {service} responde {e.code}") from None
+    except Exception as e:
+        raise SystemExit(f"ERROR: {service}: {type(e).__name__}") from None
 
 
 def tasks(email, token, today):
@@ -69,9 +71,13 @@ def main():
     if missing:
         print("Faltan secretos: " + ", ".join(missing) + ". No se hace nada.")
         return
+    # The secret can hold the whole address of the gist: take the code out of it.
+    gist = re.search(r"(?<![0-9a-f])[0-9a-f]{20,40}(?![0-9a-f])", values["GIST_ID"])
+    if not gist:
+        raise SystemExit("ERROR: GIST_ID no contiene el código del gist (32 letras y números)")
     today = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d")
     text = build(tasks(values["JIRA_EMAIL"], values["JIRA_TOKEN"], today))
-    send("GitHub", "https://api.github.com/gists/" + values["GIST_ID"], {"files": {FILE: {"content": text}}},
+    send("GitHub", "https://api.github.com/gists/" + gist.group(), {"files": {FILE: {"content": text}}},
          "Bearer " + values["GIST_TOKEN"], "PATCH")
     print("Calendario actualizado")
 
