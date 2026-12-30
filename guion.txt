@@ -242,11 +242,11 @@ Se juega dos contra dos: un delantero y un zaguero por equipo.
 > Biko bitan jokatzen da: aurrelari bat eta atzelari bat talde bakoitzeko.
 Gana quien se lleva dos juegos: los dos primeros, a quince tantos; el desempate, a cinco.
 > Bi joko irabazten dituenak irabazten du: lehen biak hamabost tantora; berdinketa haustekoa, bostera.
-En invierno, el gran torneo se juega en Gernika. {En invierno, el gran torneo se juega en Guernica.}
+En invierno, el gran torneo se juega en Gernika. {En invierno, el gran torneo se juega en Ghernika.}
 > Neguan, txapelketa nagusia Gernikan jokatzen da.
-En verano, el circuito recorre Markina, Hondarribia y la costa vascofrancesa. {En verano, el circuito recorre Markina, Ondarribia y la costa vascofrancesa.}
+En verano, el circuito recorre Markina, Hondarribia y la costa vascofrancesa. {En verano, el circuito recorre Markina, Onda rribia y la costa vascofrancesa.}
 > Udan, zirkuituak Markina, Hondarribia eta Ipar Euskal Herriko kostaldea zeharkatzen ditu.
-Y en 2026, Gernika hizo un guiño a América: noches de quiniela, con apuestas de dos euros. {Y en dos mil veintiséis, Guernica hizo un guiño a América: noches de quiniela, con apuestas de dos euros.}
+Y en 2026, Gernika hizo un guiño a América: noches de quiniela, con apuestas de dos euros. {Y en dos mil veintiséis, Ghernika hizo un guiño a América: noches de quiniela, con apuestas de dos euros.}
 > Eta 2026an, Gernikak keinu bat egin zion Amerikari: kiniela-gauak, bi euroko apustuekin.
 Desde 2023, las mujeres tienen también su torneo de invierno, en Durango. {Desde dos mil veintitrés, las mujeres tienen también su torneo de invierno, en Durango.}
 > 2023tik, emakumeek ere badute neguko txapelketa, Durangon.
@@ -261,13 +261,13 @@ Queda la pregunta del principio: ¿sigue siendo la pelota más rápida?
 > Hasierako galdera geratzen da: pilotarik azkarrena al da oraindik?
 En 2007, un golfista lanzó una bola a 328 kilómetros por hora. {En dos mil siete, un golfista lanzó una bola a trescientos veintiocho kilómetros por hora.}
 > 2007an, golflari batek pilota bat 328 kilometro orduko abiaduran jaurti zuen.
-Tres años después, en Hondarribia, se midieron cara a cara el golf y la cesta. {Tres años después, en Ondarribia, se midieron cara a cara el golf y la cesta.}
+Tres años después, en Hondarribia, se midieron cara a cara el golf y la cesta. {Tres años después, en Onda rribia, se midieron cara a cara el golf y la cesta.}
 > Hiru urte geroago, Hondarribian, aurrez aurre neurtu ziren golfa eta zesta.
 Txema Olazabal, 244; el pelotari Imanol López, 243. {Chema Olasábal, doscientos cuarenta y cuatro; el pelotari Imanol López, doscientos cuarenta y tres.}
 > Txema Olazabalek, 244; Imanol López pilotariak, 243.
 Perdió por un solo kilómetro por hora.
 > Orduko kilometro bakar batengatik galdu zuen.
-Aquel pelotari se retiró en febrero de 2026, en el mismo frontón donde había debutado: el de Gernika. {Aquel pelotari se retiró en febrero de dos mil veintiséis, en el mismo frontón donde había debutado: el de Guernica.}
+Aquel pelotari se retiró en febrero de 2026, en el mismo frontón donde había debutado: el de Gernika. {Aquel pelotari se retiró en febrero de dos mil veintiséis, en el mismo frontón donde había debutado: el de Ghernika.}
 > Pilotari hura 2026ko otsailean erretiratu zen, debuta egin zuen frontoi berean: Gernikakoan.
 [1.0]
 Así que no, ya no es la más rápida.

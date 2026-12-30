@@ -13,3 +13,6 @@ Video 04 jai alai. Notas para los chats siguientes:
 - La parte 3 acaba con el mapa Miami -> Gernika y un «?» rojo: la 4 empieza respondiendo «Buscaba jugadores».
 - Parte 4 validada (29-12-2026). En p4.py hay mas dibujos que se pueden importar (from p4 import dolar, boleto, maleta, busto, chapa, galgo, excavadora, cartera): busto = persona de frente sin cara (tipo 'actor', 'actriz' o 'pol'); maleta = maleta con la cesta dentro; derribo(c,t) = fachada del Jai Alai de Gernika con la excavadora (usa los tiempos de la parte 4: copiarla, no importarla).
 - La parte 4 acaba con la cancha negra de Gernika a oscuras, una cesta en el suelo bajo un foco y «¿SE ACABABA TAMBIEN AQUI?»: la 5 empieza con los vecinos diciendo que no.
+- PRONUNCIACION (elegida por Jon el 30-12-2026): escribir «Ghernika» para Gernika (con «Guernica» se oia la u) y «Onda rribia» para Hondarribia. Usar lo mismo en el reel.
+- Voz de la parte 5: las frases 8, 9, 10, 17 y 20 salen de v55-v58.wav (regrabadas). No volver a pasar «yt voz 04 5»: se perderian.
+- Parte 5: el marcador (15-11, 9-15, 5-3) es un ejemplo, no un partido real.
