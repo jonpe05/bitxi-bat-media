@@ -1029,6 +1029,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:story-20270128-1700@bitxibat
+DTSTAMP:20270128T160000Z
+DTSTART:20270128T160000Z
+DTEND:20270128T161000Z
+SUMMARY:✅ Historia programada\, sale sola: Jai alai: de este cesto a 30
+ 2 km/h
+DESCRIPTION:calendario/imagenes/7-jai-alai.jpg\nProgramada en Metricool. 
+ Sin sticker
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ Historia programada\, sale sola: Jai alai: de este cesto 
+ a 302 km/h
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:today-20261230-0845@bitxibat
 DTSTAMP:20261230T074500Z
 DTSTART:20261230T074500Z
@@ -2125,14 +2142,15 @@ UID:today-20270128-0845@bitxibat
 DTSTAMP:20270128T074500Z
 DTSTART:20270128T074500Z
 DTEND:20270128T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 3 por salir
 DESCRIPTION:16:00 Vídeo largo: Un cesto de fruta\, un chaval aburrido y 
- una pelota a 302 km/h (YouTube)\n20:45 Reel: Un cesto de fruta y una pel
- ota a 302 km/h (Instagram + TikTok)
+ una pelota a 302 km/h (YouTube)\n17:00 Historia (sale sola): Jai alai: d
+ e este cesto a 302 km/h\n20:45 Reel: Un cesto de fruta y una pelota a 30
+ 2 km/h (Instagram + TikTok)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 3 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -2141,20 +2159,23 @@ UID:review-20270127-2100@bitxibat
 DTSTAMP:20270127T200000Z
 DTSTART:20270127T200000Z
 DTEND:20270127T201000Z
-SUMMARY:🔎 Revisa lo de mañana (2): 16:00 Un cesto de fruta\, un chava
- l aburrido y una pelota a 302 km/h · 20:45 Un cesto de fruta y una pelo
- ta a 302 km/h
+SUMMARY:🔎 Revisa lo de mañana (3): 16:00 Un cesto de fruta\, un chava
+ l aburrido y una pelota a 302 km/h · 17:00 Historia: Jai alai: de este 
+ cesto a 302 km/h · 20:45 Un cesto de fruta y una pelota a 302 km/h
 DESCRIPTION:16:00 Vídeo largo: Un cesto de fruta\, un chaval aburrido y 
  una pelota a 302 km/h (YouTube)\nhttps://static.metricool.com/planner/20
- 2612/9348152-file-18373015593462873736.mp4\n\n20:45 Reel: Un cesto de fr
- uta y una pelota a 302 km/h (Instagram + TikTok)\nhttps://static.metrico
- ol.com/planner/202612/9348152-file-18039976331178934687.mp4
+ 2612/9348152-file-18373015593462873736.mp4\n\n17:00 Historia (sale sola)
+ : Jai alai: de este cesto a 302 km/h\nhttps://raw.githubusercontent.com/
+ jonpe05/bitxi-bat-media/main/calendario/imagenes/7-jai-alai.jpg\n\n20:45
+  Reel: Un cesto de fruta y una pelota a 302 km/h (Instagram + TikTok)\nh
+ ttps://static.metricool.com/planner/202612/9348152-file-1803997633117893
+ 4687.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana (2): 16:00 Un cesto de fruta\, un c
- haval aburrido y una pelota a 302 km/h · 20:45 Un cesto de fruta y una 
- pelota a 302 km/h
+DESCRIPTION:🔎 Revisa lo de mañana (3): 16:00 Un cesto de fruta\, un c
+ haval aburrido y una pelota a 302 km/h · 17:00 Historia: Jai alai: de e
+ ste cesto a 302 km/h · 20:45 Un cesto de fruta y una pelota a 302 km/h
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
