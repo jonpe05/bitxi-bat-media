@@ -875,6 +875,20 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:post-20270128-2050-2@bitxibat
+DTSTAMP:20270128T195000Z
+DTSTART:20270128T195000Z
+DTEND:20270128T200000Z
+SUMMARY:✅ ¿Se ha subido? Un cesto de fruta y una pelota a 302 km/h
+DESCRIPTION:reel de las 20:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Un cesto de fruta y una pelota a 302 km/h
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:post-20270201-1150@bitxibat
 DTSTAMP:20270201T105000Z
 DTSTART:20270201T105000Z
@@ -1930,13 +1944,14 @@ UID:today-20270128-0845@bitxibat
 DTSTAMP:20270128T074500Z
 DTSTART:20270128T074500Z
 DTEND:20270128T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
 DESCRIPTION:20:45 Reel: Un cesto de fruta y una pelota a 302 km/h (Instag
- ram + TikTok)
+ ram + TikTok)\n20:45 reel: Un cesto de fruta y una pelota a 302 km/h (In
+ stagram + TikTok)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1945,13 +1960,14 @@ UID:review-20270127-2100@bitxibat
 DTSTAMP:20270127T200000Z
 DTSTART:20270127T200000Z
 DTEND:20270127T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana: 2 por salir
 DESCRIPTION:20:45 Reel: Un cesto de fruta y una pelota a 302 km/h (Instag
- ram + TikTok)
+ ram + TikTok)\n20:45 reel: Un cesto de fruta y una pelota a 302 km/h (In
+ stagram + TikTok)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
