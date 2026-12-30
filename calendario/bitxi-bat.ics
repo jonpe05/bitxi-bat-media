@@ -997,10 +997,10 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:story-20270102-1850@bitxibat
-DTSTAMP:20270102T175000Z
-DTSTART:20270102T175000Z
-DTEND:20270102T180000Z
+UID:story-20270102-1905@bitxibat
+DTSTAMP:20270102T180500Z
+DTSTART:20270102T180500Z
+DTEND:20270102T181500Z
 SUMMARY:📲 SUBE LA HISTORIA: Ocho apellidos vascos: el veredicto
 DESCRIPTION:calendario/imagenes/3-apellidos-2.jpg\nSticker de enlace al r
  eel. Texto: Ver el reel
@@ -1012,10 +1012,10 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:story-20270107-1610@bitxibat
-DTSTAMP:20270107T151000Z
-DTSTART:20270107T151000Z
-DTEND:20270107T152000Z
+UID:story-20270107-1620@bitxibat
+DTSTAMP:20270107T152000Z
+DTSTART:20270107T152000Z
+DTEND:20270107T153000Z
 SUMMARY:📲 SUBE LA HISTORIA: San Sebastián 1813: de unas 600 casas que
  daron 36
 DESCRIPTION:calendario/imagenes/6-incendio.jpg\nSticker de enlace al víd
@@ -1190,7 +1190,7 @@ SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
 DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
  k + YouTube)\n12:30 Historia A MANO: Ocho apellidos vascos: la pregunta\
  n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instagram + TikTok 
- + YouTube)\n18:50 Historia A MANO: Ocho apellidos vascos: el veredicto
+ + YouTube)\n19:05 Historia A MANO: Ocho apellidos vascos: el veredicto
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1205,7 +1205,7 @@ DTSTART:20270101T200000Z
 DTEND:20270101T201000Z
 SUMMARY:🔎 Revisa lo de mañana (4): 11:45 El pintxo con nombre de actr
  iz · 12:30 Historia: Ocho apellidos vascos: la pregunta · 18:45 ¿Todo
- s tenemos ocho apellidos vascos? · 18:50 Historia: Ocho apellidos vasco
+ s tenemos ocho apellidos vascos? · 19:05 Historia: Ocho apellidos vasco
  s: el veredicto
 DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
  k + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-3
@@ -1214,7 +1214,7 @@ DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
  ain/calendario/imagenes/3-apellidos-1-boceto.jpg\n\n18:45 Reel: ¿Todos 
  tenemos ocho apellidos vascos? (Instagram + TikTok + YouTube)\nhttps://s
  tatic.metricool.com/planner/202612/9348152-file-1541927688008583689.mp4\
- n\n18:50 Historia A MANO: Ocho apellidos vascos: el veredicto\nhttps://r
+ n\n19:05 Historia A MANO: Ocho apellidos vascos: el veredicto\nhttps://r
  aw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calendario/imagene
  s/3-apellidos-2-boceto.jpg
 TRANSP:TRANSPARENT
@@ -1222,7 +1222,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🔎 Revisa lo de mañana (4): 11:45 El pintxo con nombre de 
  actriz · 12:30 Historia: Ocho apellidos vascos: la pregunta · 18:45 ¿
- Todos tenemos ocho apellidos vascos? · 18:50 Historia: Ocho apellidos v
+ Todos tenemos ocho apellidos vascos? · 19:05 Historia: Ocho apellidos v
  ascos: el veredicto
 TRIGGER:PT0S
 END:VALARM
@@ -1376,7 +1376,7 @@ DTEND:20270107T075500Z
 SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
 DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
  stagram + TikTok)\n16:00 Vídeo largo: La ciudad que quemaron sus propio
- s aliados | San Sebastián 1813 (YouTube)\n16:10 Historia A MANO: San Se
+ s aliados | San Sebastián 1813 (YouTube)\n16:20 Historia A MANO: San Se
  bastián 1813: de unas 600 casas quedaron 36\n18:45 Reel: Basajaun y el 
  robo del trigo (Instagram + TikTok + YouTube)
 TRANSP:TRANSPARENT
@@ -1393,14 +1393,14 @@ DTSTART:20270106T200000Z
 DTEND:20270106T201000Z
 SUMMARY:🔎 Revisa lo de mañana (4): 11:45 Quemaron Donostia los que ve
  nían a liberarla · 16:00 La ciudad que quemaron sus propios aliados | 
- San Sebastián 1813 · 16:10 Historia: San Sebastián 1813: de unas 600 
+ San Sebastián 1813 · 16:20 Historia: San Sebastián 1813: de unas 600 
  casas quedaron 36 · 18:45 Basajaun y el robo del trigo
 DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
  stagram + TikTok)\nhttps://static.metricool.com/planner/202612/9348152-f
  ile-11989983238526288783.mp4\n\n16:00 Vídeo largo: La ciudad que quemar
  on sus propios aliados | San Sebastián 1813 (YouTube)\nhttps://static.m
  etricool.com/planner/202612/9348152-file-11217128499633596297.mp4\n\n16:
- 10 Historia A MANO: San Sebastián 1813: de unas 600 casas quedaron 36\n
+ 20 Historia A MANO: San Sebastián 1813: de unas 600 casas quedaron 36\n
  https://raw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calendari
  o/imagenes/6-incendio-boceto.jpg\n\n18:45 Reel: Basajaun y el robo del t
  rigo (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/planne
@@ -1410,7 +1410,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🔎 Revisa lo de mañana (4): 11:45 Quemaron Donostia los qu
  e venían a liberarla · 16:00 La ciudad que quemaron sus propios aliado
- s | San Sebastián 1813 · 16:10 Historia: San Sebastián 1813: de unas 
+ s | San Sebastián 1813 · 16:20 Historia: San Sebastián 1813: de unas 
  600 casas quedaron 36 · 18:45 Basajaun y el robo del trigo
 TRIGGER:PT0S
 END:VALARM
