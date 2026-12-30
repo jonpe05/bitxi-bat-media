@@ -875,20 +875,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:post-20270128-2050-2@bitxibat
-DTSTAMP:20270128T195000Z
-DTSTART:20270128T195000Z
-DTEND:20270128T200000Z
-SUMMARY:✅ ¿Se ha subido? Un cesto de fruta y una pelota a 302 km/h
-DESCRIPTION:reel de las 20:45 en Instagram + TikTok.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:✅ ¿Se ha subido? Un cesto de fruta y una pelota a 302 km/h
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:post-20270201-1150@bitxibat
 DTSTAMP:20270201T105000Z
 DTSTART:20270201T105000Z
@@ -914,7 +900,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📲 SUBE LA HISTORIA: Tarta de queso: líquida o cuajada
-TRIGGER:PT0S
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -922,13 +908,15 @@ UID:story-20261231-1150@bitxibat
 DTSTAMP:20261231T105000Z
 DTSTART:20261231T105000Z
 DTEND:20261231T110000Z
-SUMMARY:✅ Historia\, sale sola: Solo puedes salvar una cosa vasca
+SUMMARY:✅ Historia programada\, sale sola: Solo puedes salvar una cosa 
+ vasca
 DESCRIPTION:historia-79-reel.jpg\nProgramada en Metricool
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:✅ Historia\, sale sola: Solo puedes salvar una cosa vasca
-TRIGGER:PT0S
+DESCRIPTION:✅ Historia programada\, sale sola: Solo puedes salvar una c
+ osa vasca
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -943,7 +931,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📲 SUBE LA HISTORIA: ¿Cuál salvas?
-TRIGGER:PT0S
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -959,7 +947,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📲 SUBE LA HISTORIA: El agua nueva de Nochevieja (5 seguida
  s)
-TRIGGER:PT0S
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -974,7 +962,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📲 SUBE LA HISTORIA: Habéis salvado…
-TRIGGER:PT0S
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -989,7 +977,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📲 SUBE LA HISTORIA: Ocho apellidos vascos: la pregunta
-TRIGGER:PT0S
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1004,7 +992,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:📲 SUBE LA HISTORIA: Ocho apellidos vascos: el veredicto
-TRIGGER:PT0S
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:story-20270107-1610@bitxibat
+DTSTAMP:20270107T151000Z
+DTSTART:20270107T151000Z
+DTEND:20270107T152000Z
+SUMMARY:📲 SUBE LA HISTORIA: San Sebastián 1813: de unas 600 casas que
+ daron 36
+DESCRIPTION:calendario/imagenes/6-incendio.jpg\nSticker de enlace al víd
+ eo de YouTube de las 16:00. Texto: Ver el vídeo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📲 SUBE LA HISTORIA: San Sebastián 1813: de unas 600 casas
+  quedaron 36
+TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1284,15 +1289,16 @@ UID:today-20270107-0845@bitxibat
 DTSTAMP:20270107T074500Z
 DTSTART:20270107T074500Z
 DTEND:20270107T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 3 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
 DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
  stagram + TikTok)\n16:00 Vídeo largo: La ciudad que quemaron sus propio
- s aliados | San Sebastián 1813 (YouTube)\n18:45 Reel: Basajaun y el rob
- o del trigo (Instagram + TikTok + YouTube)
+ s aliados | San Sebastián 1813 (YouTube)\n16:10 Historia A MANO: San Se
+ bastián 1813: de unas 600 casas quedaron 36\n18:45 Reel: Basajaun y el 
+ robo del trigo (Instagram + TikTok + YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 3 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1301,15 +1307,16 @@ UID:review-20270106-2100@bitxibat
 DTSTAMP:20270106T200000Z
 DTSTART:20270106T200000Z
 DTEND:20270106T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 3 por salir
+SUMMARY:🔎 Revisa lo de mañana: 4 por salir
 DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
  stagram + TikTok)\n16:00 Vídeo largo: La ciudad que quemaron sus propio
- s aliados | San Sebastián 1813 (YouTube)\n18:45 Reel: Basajaun y el rob
- o del trigo (Instagram + TikTok + YouTube)
+ s aliados | San Sebastián 1813 (YouTube)\n16:10 Historia A MANO: San Se
+ bastián 1813: de unas 600 casas quedaron 36\n18:45 Reel: Basajaun y el 
+ robo del trigo (Instagram + TikTok + YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 3 por salir
+DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1944,14 +1951,13 @@ UID:today-20270128-0845@bitxibat
 DTSTAMP:20270128T074500Z
 DTSTART:20270128T074500Z
 DTEND:20270128T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
 DESCRIPTION:20:45 Reel: Un cesto de fruta y una pelota a 302 km/h (Instag
- ram + TikTok)\n20:45 reel: Un cesto de fruta y una pelota a 302 km/h (In
- stagram + TikTok)
+ ram + TikTok)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1960,14 +1966,13 @@ UID:review-20270127-2100@bitxibat
 DTSTAMP:20270127T200000Z
 DTSTART:20270127T200000Z
 DTEND:20270127T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana: 1 por salir
 DESCRIPTION:20:45 Reel: Un cesto de fruta y una pelota a 302 km/h (Instag
- ram + TikTok)\n20:45 reel: Un cesto de fruta y una pelota a 302 km/h (In
- stagram + TikTok)
+ ram + TikTok)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
