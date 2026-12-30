@@ -6,6 +6,7 @@ on:
     paths:
       - "calendario/*.csv"
       - "calendario/generar.py"
+      - "calendario/jira.py"
   workflow_dispatch:
 
 permissions:
@@ -33,3 +34,9 @@ jobs:
           git commit -m "Actualiza el calendario"
           git pull --rebase origin main
           git push
+      # Last, so that a problem with Jira never stops the calendar.
+      - name: Copy the lists to Jira
+        env:
+          JIRA_EMAIL: ${{ secrets.JIRA_EMAIL }}
+          JIRA_TOKEN: ${{ secrets.JIRA_TOKEN }}
+        run: python3 calendario/jira.py
