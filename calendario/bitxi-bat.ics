@@ -35,6 +35,20 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:post-20261230-1850@bitxibat
+DTSTAMP:20261230T175000Z
+DTSTART:20261230T175000Z
+DTEND:20261230T180000Z
+SUMMARY:✅ ¿Se ha subido? La tarta de queso que copió el mundo
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? La tarta de queso que copió el mundo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:post-20261230-2035@bitxibat
 DTSTAMP:20261230T193500Z
 DTSTART:20261230T193500Z
@@ -246,20 +260,6 @@ TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:post-20270105-1150@bitxibat
-DTSTAMP:20270105T105000Z
-DTSTART:20270105T105000Z
-DTEND:20270105T110000Z
-SUMMARY:✅ ¿Se ha subido? La tarta de queso que copió el mundo
-DESCRIPTION:Reel de las 11:45 en Instagram + TikTok.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:✅ ¿Se ha subido? La tarta de queso que copió el mundo
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:post-20270105-1850@bitxibat
 DTSTAMP:20270105T175000Z
 DTSTART:20270105T175000Z
@@ -401,6 +401,34 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:✅ ¿Se ha subido? De dónde viene «guiri»
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270109-1850-2@bitxibat
+DTSTAMP:20270109T175000Z
+DTSTART:20270109T175000Z
+DTEND:20270109T180000Z
+SUMMARY:✅ ¿Se ha subido? Hablas euskera y no lo sabes\, parte 2
+DESCRIPTION:Reel de las 18:45 en Instagram + TikTok.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Hablas euskera y no lo sabes\, parte 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-20270109-2035@bitxibat
+DTSTAMP:20270109T193500Z
+DTSTART:20270109T193500Z
+DTEND:20270109T194500Z
+SUMMARY:✅ ¿Se ha subido? Hablas euskera y no lo sabes\, parte 2
+DESCRIPTION:Short de las 20:30 en YouTube.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✅ ¿Se ha subido? Hablas euskera y no lo sabes\, parte 2
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1050,15 +1078,16 @@ UID:today-20261230-0845@bitxibat
 DTSTAMP:20261230T074500Z
 DTSTART:20261230T074500Z
 DTEND:20261230T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 5 por salir
 DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
  3:00 Historia A MANO: Tarta de queso: líquida o cuajada\n14:30 Short: L
- a semana que tenía tres días (YouTube)\n20:30 Short: Si te llamas Javi
+ a semana que tenía tres días (YouTube)\n18:45 Reel: La tarta de queso 
+ que copió el mundo (Instagram + TikTok)\n20:30 Short: Si te llamas Javi
  er\, tu nombre es vasco (YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 5 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1067,25 +1096,28 @@ UID:review-20261229-2100@bitxibat
 DTSTAMP:20261229T200000Z
 DTSTART:20261229T200000Z
 DTEND:20261229T201000Z
-SUMMARY:🔎 Revisa lo de mañana (4): 11:45 De dónde viene «guiri» ·
+SUMMARY:🔎 Revisa lo de mañana (5): 11:45 De dónde viene «guiri» ·
   13:00 Historia: Tarta de queso: líquida o cuajada · 14:30 La semana q
- ue tenía tres días · 20:30 Si te llamas Javier\, tu nombre es vasco
+ ue tenía tres días · 18:45 La tarta de queso que copió el mundo · 2
+ 0:30 Si te llamas Javier\, tu nombre es vasco
 DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\nh
  ttps://static.metricool.com/planner/202612/9348152-file-4323642957042509
  028.mp4\n\n13:00 Historia A MANO: Tarta de queso: líquida o cuajada\nht
  tps://raw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calendario/
  imagenes/1-tarta-boceto.jpg\n\n14:30 Short: La semana que tenía tres d
  ías (YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file
- -10101596390883538126.mp4\n\n20:30 Short: Si te llamas Javier\, tu nombr
- e es vasco (YouTube)\nhttps://static.metricool.com/planner/202612/934815
- 2-file-16590201982348660727.mp4
+ -10101596390883538126.mp4\n\n18:45 Reel: La tarta de queso que copió el
+  mundo (Instagram + TikTok)\nhttps://static.metricool.com/planner/202612
+ /9348152-file-11797198613328196595.mp4\n\n20:30 Short: Si te llamas Javi
+ er\, tu nombre es vasco (YouTube)\nhttps://static.metricool.com/planner/
+ 202612/9348152-file-16590201982348660727.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana (4): 11:45 De dónde viene «guiri
+DESCRIPTION:🔎 Revisa lo de mañana (5): 11:45 De dónde viene «guiri
  » · 13:00 Historia: Tarta de queso: líquida o cuajada · 14:30 La sem
- ana que tenía tres días · 20:30 Si te llamas Javier\, tu nombre es va
- sco
+ ana que tenía tres días · 18:45 La tarta de queso que copió el mundo
+  · 20:30 Si te llamas Javier\, tu nombre es vasco
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1317,14 +1349,13 @@ UID:today-20270105-0845@bitxibat
 DTSTAMP:20270105T074500Z
 DTSTART:20270105T074500Z
 DTEND:20270105T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
-DESCRIPTION:11:45 Reel: La tarta de queso que copió el mundo (Instagram 
- + TikTok)\n18:45 Reel: El exitazo de Beethoven sobre Vitoria (Instagram 
+SUMMARY:☀️ Bitxi Bat hoy: 1 por salir
+DESCRIPTION:18:45 Reel: El exitazo de Beethoven sobre Vitoria (Instagram 
  + TikTok + YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 1 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1333,18 +1364,16 @@ UID:review-20270104-2100@bitxibat
 DTSTAMP:20270104T200000Z
 DTSTART:20270104T200000Z
 DTEND:20270104T201000Z
-SUMMARY:🔎 Revisa lo de mañana (2): 11:45 La tarta de queso que copió
-  el mundo · 18:45 El exitazo de Beethoven sobre Vitoria
-DESCRIPTION:11:45 Reel: La tarta de queso que copió el mundo (Instagram 
- + TikTok)\nhttps://static.metricool.com/planner/202612/9348152-file-1179
- 7198613328196595.mp4\n\n18:45 Reel: El exitazo de Beethoven sobre Vitori
- a (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/planner/2
- 02612/9348152-file-2826736866588955448.mp4
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 El exitazo de Beethoven sobr
+ e Vitoria
+DESCRIPTION:18:45 Reel: El exitazo de Beethoven sobre Vitoria (Instagram 
+ + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152
+ -file-2826736866588955448.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 La tarta de queso que co
- pió el mundo · 18:45 El exitazo de Beethoven sobre Vitoria
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 El exitazo de Beethoven 
+ sobre Vitoria
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1472,13 +1501,15 @@ UID:today-20270109-0845@bitxibat
 DTSTAMP:20270109T074500Z
 DTSTART:20270109T074500Z
 DTEND:20270109T075500Z
-SUMMARY:☀️ Bitxi Bat hoy: 2 por salir
+SUMMARY:☀️ Bitxi Bat hoy: 4 por salir
 DESCRIPTION:11:45 Reel: La palabra que vacía una sidrería (Instagram + 
- TikTok + YouTube)\n18:45 Short: De dónde viene «guiri» (YouTube)
+ TikTok + YouTube)\n18:45 Short: De dónde viene «guiri» (YouTube)\n18:
+ 45 Reel: Hablas euskera y no lo sabes\, parte 2 (Instagram + TikTok)\n20
+ :30 Short: Hablas euskera y no lo sabes\, parte 2 (YouTube)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:☀️ Bitxi Bat hoy: 2 por salir
+DESCRIPTION:☀️ Bitxi Bat hoy: 4 por salir
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1487,18 +1518,24 @@ UID:review-20270108-2100@bitxibat
 DTSTAMP:20270108T200000Z
 DTSTART:20270108T200000Z
 DTEND:20270108T201000Z
-SUMMARY:🔎 Revisa lo de mañana (2): 11:45 La palabra que vacía una si
- drería · 18:45 De dónde viene «guiri»
+SUMMARY:🔎 Revisa lo de mañana (4): 11:45 La palabra que vacía una si
+ drería · 18:45 De dónde viene «guiri» · 18:45 Hablas euskera y no 
+ lo sabes\, parte 2 · 20:30 Hablas euskera y no lo sabes\, parte 2
 DESCRIPTION:11:45 Reel: La palabra que vacía una sidrería (Instagram + 
  TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-f
  ile-12983535044382168459.mp4\n\n18:45 Short: De dónde viene «guiri» (
  YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-43236
- 42957042509028.mp4
+ 42957042509028.mp4\n\n18:45 Reel: Hablas euskera y no lo sabes\, parte 2
+  (Instagram + TikTok)\nhttps://static.metricool.com/planner/202612/93481
+ 52-file-3655865233328166880.mp4\n\n20:30 Short: Hablas euskera y no lo s
+ abes\, parte 2 (YouTube)\nhttps://static.metricool.com/planner/202612/93
+ 48152-file-1299459685388846455.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 La palabra que vacía un
- a sidrería · 18:45 De dónde viene «guiri»
+DESCRIPTION:🔎 Revisa lo de mañana (4): 11:45 La palabra que vacía un
+ a sidrería · 18:45 De dónde viene «guiri» · 18:45 Hablas euskera y
+  no lo sabes\, parte 2 · 20:30 Hablas euskera y no lo sabes\, parte 2
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
