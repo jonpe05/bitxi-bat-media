@@ -222,7 +222,7 @@ El sueño americano se apagaba.
 > Amets amerikarra itzaltzen ari zen.
 Y el golpe se notó también en casa.
 > Eta kolpea etxean ere nabaritu zen.
-A comienzos de este siglo, hasta la Catedral de Gernika estuvo amenazada de derribo. {A comienzos de este siglo, hasta la Catedral de Guernica estuvo amenazada de derribo.}
+A comienzos de este siglo, hasta la Catedral de Gernika estuvo amenazada de derribo. {A comienzos de este siglo, hasta la Catedral de Ghernika estuvo amenazada de derribo.}
 > Mende honen hasieran, Gernikako Katedrala bera ere eraisteko arriskuan egon zen.
 ¿Y si el jai alai se acababa también donde había nacido?
 > Eta jai alaia jaio zen lekuan ere amaitzen bazen?
