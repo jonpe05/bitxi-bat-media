@@ -24,7 +24,7 @@ NAMES = ("JIRA_EMAIL", "JIRA_TOKEN", "GIST_ID", "GIST_TOKEN")
 
 
 def send(service, url, body, authorization, method="POST"):
-    request = urllib.request.Request(url, data=json.dumps(body).encode(), method=method, headers={
+    request = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, method=method, headers={
         "Authorization": authorization, "Content-Type": "application/json", "Accept": "application/json",
         "User-Agent": "calendario"})
     try:
@@ -75,10 +75,13 @@ def main():
     gist = re.search(r"(?<![0-9a-f])[0-9a-f]{20,40}(?![0-9a-f])", values["GIST_ID"])
     if not gist:
         raise SystemExit("ERROR: GIST_ID no contiene el código del gist (32 letras y números)")
+    address, token = "https://api.github.com/gists/" + gist.group(), "Bearer " + values["GIST_TOKEN"]
+    # Titles are private: write only to a gist that says it is secret.
+    if send("GitHub", address, None, token, "GET").get("public") is not False:
+        raise SystemExit("ERROR: el gist es público. No se guarda nada: bórralo y crea uno secreto")
     today = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d")
     text = build(tasks(values["JIRA_EMAIL"], values["JIRA_TOKEN"], today))
-    send("GitHub", "https://api.github.com/gists/" + gist.group(), {"files": {FILE: {"content": text}}},
-         "Bearer " + values["GIST_TOKEN"], "PATCH")
+    send("GitHub", address, {"files": {FILE: {"content": text}}}, token, "PATCH")
     print("Calendario actualizado")
 
 
