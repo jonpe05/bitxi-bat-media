@@ -1051,16 +1051,28 @@ UID:review-20261229-2100@bitxibat
 DTSTAMP:20261229T200000Z
 DTSTART:20261229T200000Z
 DTEND:20261229T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 5 por salir
-DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\n1
- 3:00 Historia A MANO: Tarta de queso: líquida o cuajada\n14:30 Short: L
- a semana que tenía tres días (YouTube)\n18:45 Reel: La tarta de queso 
- que copió el mundo (Instagram + TikTok)\n20:30 Short: Si te llamas Javi
- er\, tu nombre es vasco (YouTube)
+SUMMARY:🔎 Revisa lo de mañana (5): 11:45 De dónde viene «guiri» ·
+  13:00 Historia: Tarta de queso: líquida o cuajada · 14:30 La semana q
+ ue tenía tres días · 18:45 La tarta de queso que copió el mundo · 2
+ 0:30 Si te llamas Javier\, tu nombre es vasco
+DESCRIPTION:11:45 Reel: De dónde viene «guiri» (Instagram + TikTok)\nh
+ ttps://static.metricool.com/planner/202612/9348152-file-4323642957042509
+ 028.mp4\n\n13:00 Historia A MANO: Tarta de queso: líquida o cuajada\nht
+ tps://raw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calendario/
+ imagenes/1-tarta-boceto.jpg\n\n14:30 Short: La semana que tenía tres d
+ ías (YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file
+ -10101596390883538126.mp4\n\n18:45 Reel: La tarta de queso que copió el
+  mundo (Instagram + TikTok)\nhttps://static.metricool.com/planner/202612
+ /9348152-file-11797198613328196595.mp4\n\n20:30 Short: Si te llamas Javi
+ er\, tu nombre es vasco (YouTube)\nhttps://static.metricool.com/planner/
+ 202612/9348152-file-16590201982348660727.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 5 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (5): 11:45 De dónde viene «guiri
+ » · 13:00 Historia: Tarta de queso: líquida o cuajada · 14:30 La sem
+ ana que tenía tres días · 18:45 La tarta de queso que copió el mundo
+  · 20:30 Si te llamas Javier\, tu nombre es vasco
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1089,18 +1101,35 @@ UID:review-20261230-2100@bitxibat
 DTSTAMP:20261230T200000Z
 DTSTART:20261230T200000Z
 DTEND:20261230T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 7 por salir
+SUMMARY:🔎 Revisa lo de mañana (7): 11:45 Solo puedes salvar una cosa 
+ vasca · 11:50 Historia: Solo puedes salvar una cosa vasca · 14:30 El h
+ ombre que levantó 329 kilos · 15:00 Historia: ¿Cuál salvas? · 18:45
+  El kalimotxo nació de un desastre · 19:00 Historia: El agua nueva de 
+ Nochevieja (5 seguidas) · 20:30 La tarta de queso que copió el mundo
 DESCRIPTION:11:45 Reel: Solo puedes salvar una cosa vasca (Instagram + Ti
- kTok + YouTube)\n11:50 Historia (sale sola): Solo puedes salvar una cosa
-  vasca\n14:30 Short: El hombre que levantó 329 kilos (YouTube)\n15:00 H
- istoria A MANO: ¿Cuál salvas?\n18:45 Reel: El kalimotxo nació de un d
- esastre (Instagram + TikTok)\n19:00 Historia A MANO: El agua nueva de No
- chevieja (5 seguidas)\n20:30 Short: La tarta de queso que copió el mund
- o (YouTube)
+ kTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-fil
+ e-12198142993629471713.mp4\n\n11:50 Historia (sale sola): Solo puedes sa
+ lvar una cosa vasca\nhttps://raw.githubusercontent.com/jonpe05/bitxi-bat
+ -media/main/historia-79-reel.jpg\n\n14:30 Short: El hombre que levantó 
+ 329 kilos (YouTube)\nhttps://static.metricool.com/planner/202612/9348152
+ -file-10882162793039029801.mp4\n\n15:00 Historia A MANO: ¿Cuál salvas?
+ \nhttps://raw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calenda
+ rio/imagenes/4-encuesta-boceto.jpg\n\n18:45 Reel: El kalimotxo nació de
+  un desastre (Instagram + TikTok)\nhttps://static.metricool.com/planner/
+ 202612/9348152-file-6281098351408284875.mp4\n\n19:00 Historia A MANO: El
+  agua nueva de Nochevieja (5 seguidas)\nhttps://raw.githubusercontent.co
+ m/jonpe05/bitxi-bat-media/main/calendario/imagenes/2-agua-boceto.jpg\n\n
+ 20:30 Short: La tarta de queso que copió el mundo (YouTube)\nhttps://st
+ atic.metricool.com/planner/202612/9348152-file-12295159761655317714.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 7 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (7): 11:45 Solo puedes salvar una c
+ osa vasca · 11:50 Historia: Solo puedes salvar una cosa vasca · 14:30 
+ El hombre que levantó 329 kilos · 15:00 Historia: ¿Cuál salvas? · 1
+ 8:45 El kalimotxo nació de un desastre · 19:00 Historia: El agua nueva
+  de Nochevieja (5 seguidas) · 20:30 La tarta de queso que copió el mun
+ do
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1127,16 +1156,28 @@ UID:review-20261231-2100@bitxibat
 DTSTAMP:20261231T200000Z
 DTSTART:20261231T200000Z
 DTEND:20261231T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 5 por salir
+SUMMARY:🔎 Revisa lo de mañana (5): 11:45 «Silueta» es un apellido v
+ asco · 13:00 Historia: Habéis salvado… · 14:30 El kalimotxo nació 
+ de un desastre · 18:45 Una mano de bronce de hace 2.000 años · 20:30 
+ Una mano de bronce de hace 2.000 años
 DESCRIPTION:11:45 Reel: «Silueta» es un apellido vasco (Instagram + Tik
- Tok)\n13:00 Historia A MANO: Habéis salvado…\n14:30 Short: El kalimot
- xo nació de un desastre (YouTube)\n18:45 Reel: Una mano de bronce de ha
- ce 2.000 años (Instagram + TikTok)\n20:30 Short: Una mano de bronce de 
- hace 2.000 años (YouTube)
+ Tok)\nhttps://static.metricool.com/planner/202612/9348152-file-473551382
+ 9438479163.mp4\n\n13:00 Historia A MANO: Habéis salvado…\nhttps://raw
+ .githubusercontent.com/jonpe05/bitxi-bat-media/main/calendario/imagenes/
+ 5-salvado-boceto.jpg\n\n14:30 Short: El kalimotxo nació de un desastre 
+ (YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-8888
+ 648435002677288.mp4\n\n18:45 Reel: Una mano de bronce de hace 2.000 año
+ s (Instagram + TikTok)\nhttps://static.metricool.com/planner/202612/9348
+ 152-file-11048411140666530496.mp4\n\n20:30 Short: Una mano de bronce de 
+ hace 2.000 años (YouTube)\nhttps://static.metricool.com/planner/202612/
+ 9348152-file-3522810718468046474.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 5 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (5): 11:45 «Silueta» es un apelli
+ do vasco · 13:00 Historia: Habéis salvado… · 14:30 El kalimotxo nac
+ ió de un desastre · 18:45 Una mano de bronce de hace 2.000 años · 20
+ :30 Una mano de bronce de hace 2.000 años
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1162,15 +1203,27 @@ UID:review-20270101-2100@bitxibat
 DTSTAMP:20270101T200000Z
 DTSTART:20270101T200000Z
 DTEND:20270101T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 4 por salir
+SUMMARY:🔎 Revisa lo de mañana (4): 11:45 El pintxo con nombre de actr
+ iz · 12:30 Historia: Ocho apellidos vascos: la pregunta · 18:45 ¿Todo
+ s tenemos ocho apellidos vascos? · 18:50 Historia: Ocho apellidos vasco
+ s: el veredicto
 DESCRIPTION:11:45 Reel: El pintxo con nombre de actriz (Instagram + TikTo
- k + YouTube)\n12:30 Historia A MANO: Ocho apellidos vascos: la pregunta\
- n18:45 Reel: ¿Todos tenemos ocho apellidos vascos? (Instagram + TikTok 
- + YouTube)\n18:50 Historia A MANO: Ocho apellidos vascos: el veredicto
+ k + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-3
+ 980597104424519836.mp4\n\n12:30 Historia A MANO: Ocho apellidos vascos: 
+ la pregunta\nhttps://raw.githubusercontent.com/jonpe05/bitxi-bat-media/m
+ ain/calendario/imagenes/3-apellidos-1-boceto.jpg\n\n18:45 Reel: ¿Todos 
+ tenemos ocho apellidos vascos? (Instagram + TikTok + YouTube)\nhttps://s
+ tatic.metricool.com/planner/202612/9348152-file-1541927688008583689.mp4\
+ n\n18:50 Historia A MANO: Ocho apellidos vascos: el veredicto\nhttps://r
+ aw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calendario/imagene
+ s/3-apellidos-2-boceto.jpg
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (4): 11:45 El pintxo con nombre de 
+ actriz · 12:30 Historia: Ocho apellidos vascos: la pregunta · 18:45 ¿
+ Todos tenemos ocho apellidos vascos? · 18:50 Historia: Ocho apellidos v
+ ascos: el veredicto
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1195,14 +1248,18 @@ UID:review-20270102-2100@bitxibat
 DTSTAMP:20270102T200000Z
 DTSTART:20270102T200000Z
 DTEND:20270102T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 La cascada más alta de Espa
+ ña no tiene agua · 18:45 El barco que vuelve a Canadá
 DESCRIPTION:11:45 Reel: La cascada más alta de España no tiene agua (In
- stagram + TikTok + YouTube)\n18:45 Reel: El barco que vuelve a Canadá (
- Instagram + TikTok + YouTube)
+ stagram + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612
+ /9348152-file-12240833489907564365.mp4\n\n18:45 Reel: El barco que vuelv
+ e a Canadá (Instagram + TikTok + YouTube)\nhttps://static.metricool.com
+ /planner/202612/9348152-file-12549094700157181703.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 La cascada más alta de 
+ España no tiene agua · 18:45 El barco que vuelve a Canadá
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1227,14 +1284,18 @@ UID:review-20270103-2100@bitxibat
 DTSTAMP:20270103T200000Z
 DTSTART:20270103T200000Z
 DTEND:20270103T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
-DESCRIPTION:14:30 Short: «Silueta» es un apellido vasco (YouTube)\n18:4
- 5 Reel: El diablo que quiso aprender euskera (Instagram + TikTok + YouTu
- be)
+SUMMARY:🔎 Revisa lo de mañana (2): 14:30 «Silueta» es un apellido v
+ asco · 18:45 El diablo que quiso aprender euskera
+DESCRIPTION:14:30 Short: «Silueta» es un apellido vasco (YouTube)\nhttp
+ s://static.metricool.com/planner/202612/9348152-file-9218420520572562492
+ .mp4\n\n18:45 Reel: El diablo que quiso aprender euskera (Instagram + Ti
+ kTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-fil
+ e-5501256705961250192.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 14:30 «Silueta» es un apelli
+ do vasco · 18:45 El diablo que quiso aprender euskera
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1258,13 +1319,16 @@ UID:review-20270104-2100@bitxibat
 DTSTAMP:20270104T200000Z
 DTSTART:20270104T200000Z
 DTEND:20270104T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 El exitazo de Beethoven sobr
+ e Vitoria
 DESCRIPTION:18:45 Reel: El exitazo de Beethoven sobre Vitoria (Instagram 
- + TikTok + YouTube)
+ + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152
+ -file-2826736866588955448.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 El exitazo de Beethoven 
+ sobre Vitoria
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1289,14 +1353,18 @@ UID:review-20270105-2100@bitxibat
 DTSTAMP:20270105T200000Z
 DTSTART:20270105T200000Z
 DTEND:20270105T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 De pistolas a bicicletas · 
+ 18:45 Por qué el Athletic es rojiblanco
 DESCRIPTION:11:45 Reel: De pistolas a bicicletas (Instagram + TikTok + Yo
- uTube)\n18:45 Reel: Por qué el Athletic es rojiblanco (Instagram + TikT
- ok + YouTube)
+ uTube)\nhttps://static.metricool.com/planner/202612/9348152-file-6574617
+ 368694806552.mp4\n\n18:45 Reel: Por qué el Athletic es rojiblanco (Inst
+ agram + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9
+ 348152-file-13953789928366954024.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 De pistolas a bicicletas
+  · 18:45 Por qué el Athletic es rojiblanco
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1323,16 +1391,27 @@ UID:review-20270106-2100@bitxibat
 DTSTAMP:20270106T200000Z
 DTSTART:20270106T200000Z
 DTEND:20270106T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 4 por salir
+SUMMARY:🔎 Revisa lo de mañana (4): 11:45 Quemaron Donostia los que ve
+ nían a liberarla · 16:00 La ciudad que quemaron sus propios aliados | 
+ San Sebastián 1813 · 16:10 Historia: San Sebastián 1813: de unas 600 
+ casas quedaron 36 · 18:45 Basajaun y el robo del trigo
 DESCRIPTION:11:45 Reel: Quemaron Donostia los que venían a liberarla (In
- stagram + TikTok)\n16:00 Vídeo largo: La ciudad que quemaron sus propio
- s aliados | San Sebastián 1813 (YouTube)\n16:10 Historia A MANO: San Se
- bastián 1813: de unas 600 casas quedaron 36\n18:45 Reel: Basajaun y el 
- robo del trigo (Instagram + TikTok + YouTube)
+ stagram + TikTok)\nhttps://static.metricool.com/planner/202612/9348152-f
+ ile-11989983238526288783.mp4\n\n16:00 Vídeo largo: La ciudad que quemar
+ on sus propios aliados | San Sebastián 1813 (YouTube)\nhttps://static.m
+ etricool.com/planner/202612/9348152-file-11217128499633596297.mp4\n\n16:
+ 10 Historia A MANO: San Sebastián 1813: de unas 600 casas quedaron 36\n
+ https://raw.githubusercontent.com/jonpe05/bitxi-bat-media/main/calendari
+ o/imagenes/6-incendio-boceto.jpg\n\n18:45 Reel: Basajaun y el robo del t
+ rigo (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/planne
+ r/202612/9348152-file-79957026990551495.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 4 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (4): 11:45 Quemaron Donostia los qu
+ e venían a liberarla · 16:00 La ciudad que quemaron sus propios aliado
+ s | San Sebastián 1813 · 16:10 Historia: San Sebastián 1813: de unas 
+ 600 casas quedaron 36 · 18:45 Basajaun y el robo del trigo
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1357,14 +1436,18 @@ UID:review-20270107-2100@bitxibat
 DTSTAMP:20270107T200000Z
 DTSTART:20270107T200000Z
 DTEND:20270107T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 El puente de Bilbao que resb
+ ala · 18:45 El acantilado que cuenta el fin de los dinosaurios
 DESCRIPTION:11:45 Reel: El puente de Bilbao que resbala (Instagram + TikT
- ok + YouTube)\n18:45 Reel: El acantilado que cuenta el fin de los dinosa
- urios (Instagram + TikTok + YouTube)
+ ok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-
+ 7613873825946746036.mp4\n\n18:45 Reel: El acantilado que cuenta el fin d
+ e los dinosaurios (Instagram + TikTok + YouTube)\nhttps://static.metrico
+ ol.com/planner/202612/9348152-file-8739362755443147542.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 El puente de Bilbao que 
+ resbala · 18:45 El acantilado que cuenta el fin de los dinosaurios
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1388,13 +1471,18 @@ UID:review-20270108-2100@bitxibat
 DTSTAMP:20270108T200000Z
 DTSTART:20270108T200000Z
 DTEND:20270108T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 La palabra que vacía una si
+ drería · 18:45 De dónde viene «guiri»
 DESCRIPTION:11:45 Reel: La palabra que vacía una sidrería (Instagram + 
- TikTok + YouTube)\n18:45 Short: De dónde viene «guiri» (YouTube)
+ TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-f
+ ile-12983535044382168459.mp4\n\n18:45 Short: De dónde viene «guiri» (
+ YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-43236
+ 42957042509028.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 La palabra que vacía un
+ a sidrería · 18:45 De dónde viene «guiri»
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1419,14 +1507,18 @@ UID:review-20270109-2100@bitxibat
 DTSTAMP:20270109T200000Z
 DTSTART:20270109T200000Z
 DTEND:20270109T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Los árboles que hablan eusk
+ era · 18:45 La flor que frena a las brujas
 DESCRIPTION:11:45 Reel: Los árboles que hablan euskera (Instagram + TikT
- ok + YouTube)\n18:45 Reel: La flor que frena a las brujas (Instagram + T
- ikTok + YouTube)
+ ok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-
+ 14895753134497818726.mp4\n\n18:45 Reel: La flor que frena a las brujas (
+ Instagram + TikTok + YouTube)\nhttps://static.metricool.com/planner/2026
+ 12/9348152-file-3759809177403358107.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Los árboles que hablan 
+ euskera · 18:45 La flor que frena a las brujas
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1450,13 +1542,15 @@ UID:review-20270110-2100@bitxibat
 DTSTAMP:20270110T200000Z
 DTSTART:20270110T200000Z
 DTEND:20270110T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 El idioma vasco-islandés
 DESCRIPTION:18:45 Reel: El idioma vasco-islandés (Instagram + TikTok + Y
- ouTube)
+ ouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-140397
+ 96525722674157.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 El idioma vasco-islandé
+ s
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1480,13 +1574,15 @@ UID:review-20270111-2100@bitxibat
 DTSTAMP:20270111T200000Z
 DTSTART:20270111T200000Z
 DTEND:20270111T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 ¿En Bilbao siempre llueve?
 DESCRIPTION:18:45 Reel: ¿En Bilbao siempre llueve? (Instagram + TikTok +
-  YouTube)
+  YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-2629
+ 584233956989606.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 ¿En Bilbao siempre llue
+ ve?
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1511,14 +1607,18 @@ UID:review-20270112-2100@bitxibat
 DTSTAMP:20270112T200000Z
 DTSTART:20270112T200000Z
 DTEND:20270112T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Los clubes de la cocina vasc
+ a · 18:45 Había que avisar a las abejas
 DESCRIPTION:11:45 Reel: Los clubes de la cocina vasca (Instagram + TikTok
-  + YouTube)\n18:45 Reel: Había que avisar a las abejas (Instagram + Tik
- Tok + YouTube)
+  + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-85
+ 6882072439531408.mp4\n\n18:45 Reel: Había que avisar a las abejas (Inst
+ agram + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9
+ 348152-file-9576956234205474559.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Los clubes de la cocina 
+ vasca · 18:45 Había que avisar a las abejas
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1544,15 +1644,22 @@ UID:review-20270113-2100@bitxibat
 DTSTAMP:20270113T200000Z
 DTSTART:20270113T200000Z
 DTEND:20270113T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 3 por salir
+SUMMARY:🔎 Revisa lo de mañana (3): 16:00 Inventó la tarta que copia 
+ medio mundo… y prefiere otra · 18:45 La mentira del bacalao al pil-pi
+ l · 20:45 El inventor que no quería su tarta
 DESCRIPTION:16:00 Vídeo largo: Inventó la tarta que copia medio mundo
- … y prefiere otra (YouTube)\n18:45 Reel: La mentira del bacalao al pil
- -pil (Instagram + TikTok + YouTube)\n20:45 Reel: El inventor que no quer
- ía su tarta (Instagram + TikTok)
+ … y prefiere otra (YouTube)\nhttps://static.metricool.com/planner/2026
+ 12/9348152-file-2237700228740446292.mp4\n\n18:45 Reel: La mentira del ba
+ calao al pil-pil (Instagram + TikTok + YouTube)\nhttps://static.metricoo
+ l.com/planner/202612/9348152-file-3133589028942267417.mp4\n\n20:45 Reel:
+  El inventor que no quería su tarta (Instagram + TikTok)\nhttps://stati
+ c.metricool.com/planner/202612/9348152-file-14734110055922223532.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 3 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (3): 16:00 Inventó la tarta que co
+ pia medio mundo… y prefiere otra · 18:45 La mentira del bacalao al pi
+ l-pil · 20:45 El inventor que no quería su tarta
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1577,14 +1684,18 @@ UID:review-20270114-2100@bitxibat
 DTSTAMP:20270114T200000Z
 DTSTART:20270114T200000Z
 DTEND:20270114T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Las brujas que no eran bruja
+ s · 18:45 Una pelota a 305 km/h
 DESCRIPTION:11:45 Reel: Las brujas que no eran brujas (Instagram + TikTok
-  + YouTube)\n18:45 Reel: Una pelota a 305 km/h (Instagram + TikTok + You
- Tube)
+  + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-15
+ 809429851053063388.mp4\n\n18:45 Reel: Una pelota a 305 km/h (Instagram +
+  TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-
+ file-12046206134303136328.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Las brujas que no eran b
+ rujas · 18:45 Una pelota a 305 km/h
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1609,14 +1720,18 @@ UID:review-20270115-2100@bitxibat
 DTSTAMP:20270115T200000Z
 DTSTART:20270115T200000Z
 DTEND:20270115T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 El puente que cruza coches c
+ olgando · 18:45 ¿Verdad o cuento? Nos lo gastamos todo en comer
 DESCRIPTION:11:45 Reel: El puente que cruza coches colgando (Instagram + 
- TikTok + YouTube)\n18:45 Reel: ¿Verdad o cuento? Nos lo gastamos todo e
- n comer (Instagram + TikTok + YouTube)
+ TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-f
+ ile-13833634180646814286.mp4\n\n18:45 Reel: ¿Verdad o cuento? Nos lo ga
+ stamos todo en comer (Instagram + TikTok + YouTube)\nhttps://static.metr
+ icool.com/planner/202612/9348152-file-14253674159424524772.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 El puente que cruza coch
+ es colgando · 18:45 ¿Verdad o cuento? Nos lo gastamos todo en comer
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1640,13 +1755,18 @@ UID:review-20270116-2100@bitxibat
 DTSTAMP:20270116T200000Z
 DTSTART:20270116T200000Z
 DTEND:20270116T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Mari\, la dama de Anboto · 
+ 18:45 El idioma sin familia
 DESCRIPTION:11:45 Reel: Mari\, la dama de Anboto (Instagram + TikTok + Yo
- uTube)\n18:45 Reel: El idioma sin familia (Instagram + TikTok + YouTube)
+ uTube)\nhttps://static.metricool.com/planner/202612/9348152-file-3781975
+ 080140049510.mp4\n\n18:45 Reel: El idioma sin familia (Instagram + TikTo
+ k + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-1
+ 211413916681069226.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Mari\, la dama de Anboto
+  · 18:45 El idioma sin familia
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1670,13 +1790,16 @@ UID:review-20270117-2100@bitxibat
 DTSTAMP:20270117T200000Z
 DTSTART:20270117T200000Z
 DTEND:20270117T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 El queso que sabe a humo por
+  accidente
 DESCRIPTION:18:45 Reel: El queso que sabe a humo por accidente (Instagram
-  + TikTok + YouTube)
+  + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/934815
+ 2-file-16963796552504181544.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 El queso que sabe a humo
+  por accidente
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1701,14 +1824,18 @@ UID:review-20270118-2100@bitxibat
 DTSTAMP:20270118T200000Z
 DTSTART:20270118T200000Z
 DTEND:20270118T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Por qué Donostia toca barri
+ les · 18:45 Lo que pasa esta noche a las 00:00
 DESCRIPTION:11:45 Reel: Por qué Donostia toca barriles (Instagram + TikT
- ok + YouTube)\n18:45 Reel: Lo que pasa esta noche a las 00:00 (Instagram
-  + TikTok + YouTube)
+ ok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-
+ 15589196880729226061.mp4\n\n18:45 Reel: Lo que pasa esta noche a las 00:
+ 00 (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/planner/
+ 202612/9348152-file-5232691231603051617.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Por qué Donostia toca b
+ arriles · 18:45 Lo que pasa esta noche a las 00:00
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1733,14 +1860,18 @@ UID:review-20270119-2100@bitxibat
 DTSTAMP:20270119T200000Z
 DTSTART:20270119T200000Z
 DTEND:20270119T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Angulas a 1.000 € el kilo 
+ · 18:45 ¿Verdad o cuento? Los patateros de Vitoria
 DESCRIPTION:11:45 Reel: Angulas a 1.000 € el kilo (Instagram + TikTok +
-  YouTube)\n18:45 Reel: ¿Verdad o cuento? Los patateros de Vitoria (Inst
- agram + TikTok + YouTube)
+  YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-8454
+ 06426731498444.mp4\n\n18:45 Reel: ¿Verdad o cuento? Los patateros de Vi
+ toria (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/plann
+ er/202612/9348152-file-1208008325696702436.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Angulas a 1.000 € el k
+ ilo · 18:45 ¿Verdad o cuento? Los patateros de Vitoria
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1766,15 +1897,22 @@ UID:review-20270120-2100@bitxibat
 DTSTAMP:20270120T200000Z
 DTSTART:20270120T200000Z
 DTEND:20270120T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 3 por salir
+SUMMARY:🔎 Revisa lo de mañana (3): 16:00 El pez de 1.000 € que nadi
+ e ha visto nacer · 18:45 Tartalo\, el cíclope vasco · 20:45 Freud abr
+ ió 400 anguilas
 DESCRIPTION:16:00 Vídeo largo: El pez de 1.000 € que nadie ha visto na
- cer (YouTube)\n18:45 Reel: Tartalo\, el cíclope vasco (Instagram + TikT
- ok + YouTube)\n20:45 Reel: Freud abrió 400 anguilas (Instagram + TikTok
- )
+ cer (YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file-
+ 6524995115438427657.mp4\n\n18:45 Reel: Tartalo\, el cíclope vasco (Inst
+ agram + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9
+ 348152-file-6332713944223594472.mp4\n\n20:45 Reel: Freud abrió 400 angu
+ ilas (Instagram + TikTok)\nhttps://static.metricool.com/planner/202612/9
+ 348152-file-4535067364448719087.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 3 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (3): 16:00 El pez de 1.000 € que 
+ nadie ha visto nacer · 18:45 Tartalo\, el cíclope vasco · 20:45 Freud
+  abrió 400 anguilas
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1799,14 +1937,18 @@ UID:review-20270121-2100@bitxibat
 DTSTAMP:20270121T200000Z
 DTSTART:20270121T200000Z
 DTEND:20270121T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 Salieron unos 240 y volviero
+ n 18 · 18:45 El verbo que cambia según a quién hablas
 DESCRIPTION:11:45 Reel: Salieron unos 240 y volvieron 18 (Instagram + Tik
- Tok + YouTube)\n18:45 Reel: El verbo que cambia según a quién hablas (
- Instagram + TikTok + YouTube)
+ Tok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file
+ -6280344421678006184.mp4\n\n18:45 Reel: El verbo que cambia según a qui
+ én hablas (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/
+ planner/202612/9348152-file-8201081538702148927.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 Salieron unos 240 y volv
+ ieron 18 · 18:45 El verbo que cambia según a quién hablas
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1831,14 +1973,18 @@ UID:review-20270122-2100@bitxibat
 DTSTAMP:20270122T200000Z
 DTSTART:20270122T200000Z
 DTEND:20270122T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 En euskera se cuenta de 20 e
+ n 20 · 18:45 La piedra de Urkiola para encontrar pareja
 DESCRIPTION:11:45 Reel: En euskera se cuenta de 20 en 20 (Instagram + Tik
- Tok + YouTube)\n18:45 Reel: La piedra de Urkiola para encontrar pareja (
- Instagram + TikTok + YouTube)
+ Tok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file
+ -1574756802952651642.mp4\n\n18:45 Reel: La piedra de Urkiola para encont
+ rar pareja (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/
+ planner/202612/9348152-file-15679945327858363067.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 En euskera se cuenta de 
+ 20 en 20 · 18:45 La piedra de Urkiola para encontrar pareja
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1863,14 +2009,18 @@ UID:review-20270123-2100@bitxibat
 DTSTAMP:20270123T200000Z
 DTSTART:20270123T200000Z
 DTEND:20270123T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 11:45 El suelo que respira en Dono
+ stia · 18:45 ¿Verdad o cuento? El agua de Bilbao
 DESCRIPTION:11:45 Reel: El suelo que respira en Donostia (Instagram + Tik
- Tok + YouTube)\n18:45 Reel: ¿Verdad o cuento? El agua de Bilbao (Instag
- ram + TikTok + YouTube)
+ Tok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file
+ -6829586822247978535.mp4\n\n18:45 Reel: ¿Verdad o cuento? El agua de Bi
+ lbao (Instagram + TikTok + YouTube)\nhttps://static.metricool.com/planne
+ r/202612/9348152-file-3646749945061532216.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 11:45 El suelo que respira en 
+ Donostia · 18:45 ¿Verdad o cuento? El agua de Bilbao
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1894,13 +2044,16 @@ UID:review-20270124-2100@bitxibat
 DTSTAMP:20270124T200000Z
 DTSTART:20270124T200000Z
 DTEND:20270124T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 Tirar de la cuerda fue olím
+ pico
 DESCRIPTION:18:45 Reel: Tirar de la cuerda fue olímpico (Instagram + Tik
- Tok + YouTube)
+ Tok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-file
+ -9105500270265921220.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 Tirar de la cuerda fue o
+ límpico
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1924,13 +2077,16 @@ UID:review-20270125-2100@bitxibat
 DTSTAMP:20270125T200000Z
 DTSTART:20270125T200000Z
 DTEND:20270125T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 18:45 La gula se inventó mirando 
+ un vídeo
 DESCRIPTION:18:45 Reel: La gula se inventó mirando un vídeo (Instagram 
- + TikTok + YouTube)
+ + TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152
+ -file-16839938277525931766.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 18:45 La gula se inventó mira
+ ndo un vídeo
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1953,12 +2109,14 @@ UID:review-20270126-2100@bitxibat
 DTSTAMP:20270126T200000Z
 DTSTART:20270126T200000Z
 DTEND:20270126T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
-DESCRIPTION:11:45 Reel: La monja alférez (Instagram + TikTok + YouTube)
+SUMMARY:🔎 Revisa lo de mañana (1): 11:45 La monja alférez
+DESCRIPTION:11:45 Reel: La monja alférez (Instagram + TikTok + YouTube)\
+ nhttps://static.metricool.com/planner/202612/9348152-file-12964290696723
+ 042785.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 11:45 La monja alférez
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -1983,14 +2141,20 @@ UID:review-20270127-2100@bitxibat
 DTSTAMP:20270127T200000Z
 DTSTART:20270127T200000Z
 DTEND:20270127T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 2 por salir
+SUMMARY:🔎 Revisa lo de mañana (2): 16:00 Un cesto de fruta\, un chava
+ l aburrido y una pelota a 302 km/h · 20:45 Un cesto de fruta y una pelo
+ ta a 302 km/h
 DESCRIPTION:16:00 Vídeo largo: Un cesto de fruta\, un chaval aburrido y 
- una pelota a 302 km/h (YouTube)\n20:45 Reel: Un cesto de fruta y una pel
- ota a 302 km/h (Instagram + TikTok)
+ una pelota a 302 km/h (YouTube)\nhttps://static.metricool.com/planner/20
+ 2612/9348152-file-18373015593462873736.mp4\n\n20:45 Reel: Un cesto de fr
+ uta y una pelota a 302 km/h (Instagram + TikTok)\nhttps://static.metrico
+ ol.com/planner/202612/9348152-file-18039976331178934687.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 2 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (2): 16:00 Un cesto de fruta\, un c
+ haval aburrido y una pelota a 302 km/h · 20:45 Un cesto de fruta y una 
+ pelota a 302 km/h
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
@@ -2014,13 +2178,16 @@ UID:review-20270131-2100@bitxibat
 DTSTAMP:20270131T200000Z
 DTSTART:20270131T200000Z
 DTEND:20270131T201000Z
-SUMMARY:🔎 Revisa lo de mañana: 1 por salir
+SUMMARY:🔎 Revisa lo de mañana (1): 11:45 Los hombres que despiertan l
+ a tierra
 DESCRIPTION:11:45 Reel: Los hombres que despiertan la tierra (Instagram +
-  TikTok + YouTube)
+  TikTok + YouTube)\nhttps://static.metricool.com/planner/202612/9348152-
+ file-12536138625551593762.mp4
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔎 Revisa lo de mañana: 1 por salir
+DESCRIPTION:🔎 Revisa lo de mañana (1): 11:45 Los hombres que despiert
+ an la tierra
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
